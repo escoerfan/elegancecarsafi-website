@@ -1541,5 +1541,9 @@
   "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS GmbH bei Hannover": "Używana biała ciężarówka z zabudową kontenerową na placu ECS GmbH pod Hanowerem",
 
   /* ---- Handel-Seiten schwarzer MP3 (21.11.) ---- */
-  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Używany czarny ciągnik siodłowy z przodu na placu ECS GmbH pod Hanowerem"
+  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Używany czarny ciągnik siodłowy z przodu na placu ECS GmbH pod Hanowerem",
+
+  /* ---- Fotos Linienbus + Baumaschinenhandel (29.11.) ---- */
+  "Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf": "Używany żółty autobus międzymiastowy Mercedes-Benz Integro, typowy autobus miejski w skupie",
+  "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "Używana ładowarka kołowa Kubota R090 z lampą ostrzegawczą i reflektorami roboczymi, widok z tyłu"
 };

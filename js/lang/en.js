@@ -1557,5 +1557,9 @@
   "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS GmbH bei Hannover": "Used white box truck in the ECS GmbH yard near Hanover",
 
   /* ---- Handel-Seiten schwarzer MP3 (21.11.) ---- */
-  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Used black tractor unit from the front in the ECS GmbH yard near Hanover"
+  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Used black tractor unit from the front in the ECS GmbH yard near Hanover",
+
+  /* ---- Fotos Linienbus + Baumaschinenhandel (29.11.) ---- */
+  "Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf": "Used yellow Mercedes-Benz Integro intercity bus, a typical city bus we buy",
+  "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "Used Kubota R090 wheel loader with beacon light and work lights, rear view"
 };

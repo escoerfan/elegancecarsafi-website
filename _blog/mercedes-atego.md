@@ -75,6 +75,8 @@ Beim aktuellen Atego gibt es vier Fahrerhäuser in drei Längen:
 
 Das Fahrerhaus sagt viel über den bisherigen Einsatz. Ein S-Fahrerhaus mit Koffer und Ladebordwand kommt meist aus dem Verteilerverkehr, ein L-Fahrerhaus eher aus dem regionalen Fernverkehr.
 
+![Blauer Mercedes-Benz Atego 1624 mit kurzem S-Fahrerhaus und Kühlkoffer, das Kühlaggregat sitzt über dem Fahrerhaus](blog-atego-1624-kuehlkoffer-front.jpg "Ein Atego 1624 mit kurzem S-Fahrerhaus, rund 16 Tonnen und rund 240 PS. Das Kühlaggregat sitzt vorne am Koffer über dem Fahrerhaus.")
+
 ## 7,5 Tonnen: Warum diese Grenze so wichtig ist
 
 Dass so viele Atego auf 7,49 Tonnen zugelassen sind, hat zwei Gründe.
@@ -94,6 +96,8 @@ Oft weniger, als Verkäufer erwarten. Der Atego ist zuverlässig und beliebt, ab
 - **Der Aufbau.** Ein Koffer mit Ladebordwand, ein Kühlaufbau oder ein Kipper passt nur zu Käufern, die genau das brauchen. Je spezieller der Aufbau, desto kleiner der Kreis der Interessenten.
 - **Inseratspreise sind keine Verkaufspreise.** Was in Online-Börsen steht, ist der Wunsch des Verkäufers. Der tatsächlich erzielte Preis liegt nach der Verhandlung meist darunter, und viele Fahrzeuge stehen dort monatelang.
 - **Der Weg ins Ausland kostet.** Ältere Atego finden ihre Käufer oft im Ausland. Transport, Papiere und Zoll kosten Geld, das in jeden Ankaufspreis einfließt.
+
+![Blauer Mercedes-Benz Atego 1624 mit Kühlkoffer und seitlicher Ladetür, schräg von vorne auf einer Straße](blog-atego-1624-kuehlkoffer.jpg "Ein Atego mit Kühlkoffer. Solche Aufbauten suchen vor allem Betriebe aus der Lebensmittel- und Kühllogistik.")
 
 Trotzdem lohnt sich ein Verkauf fast immer. Ein Atego, der nicht mehr gebraucht wird, kostet jeden Monat Steuer, Versicherung und Stellplatz und verliert weiter an Wert. Wer ihn verkauft, solange er noch im Einsatz ist, erzielt in der Regel das bessere Ergebnis.
 

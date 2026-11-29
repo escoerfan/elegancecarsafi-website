@@ -50,6 +50,8 @@ Beim Boden gibt es zwei Bauarten:
 
 Wichtig ist das Thema Tempo. Wenn kein Sitzplatz mehr frei ist und Fahrgäste stehen, darf ein Bus auch außerorts nur 60 km/h fahren (§ 3 Abs. 3 StVO). Wenn alle sitzen, gelten die normalen Grenzen für Busse: außerorts 80 km/h, auf der Autobahn mit Tempo-100-Zulassung 100 km/h (§ 18 Abs. 5 StVO).
 
+![Gelber Mercedes-Benz Integro Überlandbus mit Hochboden, schräg von vorne auf einer Straße](linienbus-integro-gelb.jpg "Ein Mercedes-Benz Integro, ein Überlandbus mit Hochboden. Die Fahrgäste steigen über Stufen ein, darunter liegen die Gepäckräume.")
+
 ## Der Reisebus für lange Strecken
 
 Beim Reisebus ist alles auf Komfort über viele Stunden ausgelegt. Stehplätze gibt es keine. Jeder Fahrgast hat einen eigenen Sitz, bei neueren Bussen mit Gurt, oft auch mit Fußstütze und Leselampe.
@@ -66,6 +68,8 @@ Für besonders viele Sitzplätze gibt es Doppeldecker mit zwei Fahrgastebenen. B
 ## Und der Kleinbus?
 
 Bis 22 Fahrgäste gelten andere Klassen. Kleinbusse wie der Mercedes-Benz Sprinter werden für Shuttle, Rufbus und Vereinsfahrten eingesetzt. Was einen Kleinbus ausmacht und welcher Führerschein nötig ist, erklären wir im Beitrag über den [Mercedes-Benz Sprinter 519 als Bus](blog-mercedes-sprinter-519-bus).
+
+![Weißer Mercedes-Benz Sprinter Kleinbus mit geöffneter Einstiegstür vorne rechts und durchgehender Fensterreihe](blog-sprinter-kleinbus-cibro.jpg "Ein Mercedes-Benz Sprinter als Kleinbus mit Einstiegstür vorne rechts und Zwillingsbereifung an der Hinterachse.")
 
 ## Was alle drei gemeinsam haben
 

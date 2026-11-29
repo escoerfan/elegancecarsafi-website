@@ -64,6 +64,12 @@ PHOTOS = {
     'blog-kuehlauflieger.jpeg': [720, 960, 1320],         # Blog „Nutzfahrzeuge im Alltag“: Kühlauflieger (IMG_2082)
     'antos-1836-blau.webp': [720, 960, 1536],             # Unsere Arbeit: „Wie wir Ihr Fahrzeug bewerten“ + Blog Antos (blauer Antos 1836, Chat 17.11.)
     'man-tgm-koffer-orange.jpeg': [720, 960, 1600],       # Gebrauchte Nutzfahrzeuge „Mittelschwere LKW“ + Blog MAN 12-Tonner (TGM 15.290, Chat 05.11.)
+    # Chat-Fotos 29.11.2026, Originaldateien unbearbeitet (2000 px)
+    'linienbus-integro-gelb.jpg': [720, 960, 1600],          # Linienbus verkaufen „Was wir ankaufen“ + Blog Linienbus/Überlandbus (Integro)
+    'baumaschinen-kubota-radlader.jpg': [720, 960, 1600],    # Baumaschinenhandel: Bildkasten oben (Kubota R090)
+    'blog-atego-1624-kuehlkoffer-front.jpg': [720, 960, 1600],  # Blog Atego: Fahrerhäuser
+    'blog-atego-1624-kuehlkoffer.jpg': [720, 960, 1600],     # Blog Atego: Wert/Aufbau
+    'blog-sprinter-kleinbus-cibro.jpg': [720, 960, 1600],    # Blog Linienbus/Überlandbus: „Und der Kleinbus?“
 }
 # Hochformat-Ausschnitte für Handys: Datei -> (Seitenverhältnis B/H, Anker X, Breiten).
 # Anker X = object-position im CSS; so bleibt bei object-fit: cover auf Bildschirmen
