@@ -42,6 +42,8 @@ Ein halbes Jahr nach dem Start folgte ein schwerer Atego für 18 bis 26 Tonnen. 
 
 Diese Baureihe ist auf dem Gebrauchtmarkt noch sehr präsent. Wie beim Actros gilt: Zwei Fahrzeuge aus demselben Jahr können sich je nach Abgasnorm in ihren Einsatzmöglichkeiten deutlich unterscheiden.
 
+![Roter Mercedes-Benz Atego 815 mit Kipperaufbau aus der Baureihe 2004 bis 2013, schräg von vorne auf einer Straße am Feld](blog-atego-815-kipper.jpg "Ein Atego 815 mit Kipper aus der Baureihe von 2004 bis 2013. Die 815 an der Tür steht für rund 8 Tonnen und rund 150 PS.")
+
 ### Seit 2013: Der Atego mit Euro VI
 
 2013 stellte Mercedes-Benz den neuen Atego vor, mit Euro-VI-Motoren aus der neuen Motorenfamilie: dem Vierzylinder OM 934 und dem Sechszylinder OM 936, zusammen 156 bis 299 PS. Das Cockpit wurde an Actros, Antos und Arocs angeglichen, das automatisierte Getriebe PowerShift 3 und das Stabilitätsprogramm ESP wurden Serie. Diese Motoren treiben den Atego bis heute an.

@@ -1545,5 +1545,8 @@
 
   /* ---- Fotos Linienbus + Baumaschinenhandel (29.11.) ---- */
   "Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf": "حافلة مرسيدس-بنز إنتيغرو صفراء مستعملة للخطوط بين المدن، حافلة نقل عام نموذجية نشتريها",
-  "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "لودر بعجلات كوبوتا R090 مستعمل مع ضوء تحذيري دوّار وأضواء عمل، منظر من الخلف"
+  "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "لودر بعجلات كوبوتا R090 مستعمل مع ضوء تحذيري دوّار وأضواء عمل، منظر من الخلف",
+
+  /* ---- Foto Transporter (29.11.) ---- */
+  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "فولكس فاغن كرافتر بيضاء مستعملة بصندوق مغلق، شاحنة نقل خفيفة نموذجية نشتريها"
 };

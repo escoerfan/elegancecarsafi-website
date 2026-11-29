@@ -79,6 +79,8 @@ Für beide reicht der Führerschein C. Wie Kipper, Betonmischer und Absetzkipper
 
 Der 40-Tonner ist der LKW, den jeder von der Autobahn kennt: meist eine Sattelzugmaschine mit dreiachsigem Auflieger, zusammen fünf Achsen. Für Züge mit mehr als vier Achsen erlaubt § 34 StVZO bis zu **40 Tonnen**. Mit nur vier Achsen sind es je nach Kombination 35 bis 38 Tonnen.
 
+![Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne](blog-volvo-fh-sattelzug.jpg "Eine Volvo FH Sattelzugmaschine mit zwei Achsen. Mit einem dreiachsigen Auflieger kommt der Zug auf fünf Achsen und darf bis zu 40 Tonnen wiegen.")
+
 Eine Ausnahme gibt es im kombinierten Verkehr: Fährt ein Sattelzug mit dreiachsiger Zugmaschine Container oder Wechselbrücken zum Bahnhof oder Hafen oder holt sie dort ab, darf er bis zu **44 Tonnen** wiegen ([§ 34 StVZO](https://www.gesetze-im-internet.de/stvzo_2012/__34.html)).
 
 Neben dem Gewicht gelten feste Maße ([§ 32 StVZO](https://www.gesetze-im-internet.de/stvzo_2012/__32.html)):

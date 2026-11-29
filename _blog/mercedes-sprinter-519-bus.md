@@ -55,6 +55,8 @@ Der 519 nutzt diese Grenze aus. Er hat genug Zuladung für eine volle Bestuhlung
 
 Viele Sprinter-Busse hat Mercedes-Benz nicht selbst als Bus verkauft, sondern umbauen lassen. Werkseitig übernimmt das die Mercedes-Benz Minibus GmbH in Dortmund, mit Baureihen wie Sprinter Travel für Reisen, Transfer für Shuttle- und Schülerverkehr, City für den Linienverkehr und Mobility für Fahrgäste im Rollstuhl. Dazu kommen zahlreiche freie Ausbauer.
 
+![Weißer Mercedes-Benz Sprinter Kleinbus der Baureihe W906 mit Einstiegstür vorne rechts und getönten Seitenscheiben](blog-sprinter-kleinbus-w906.jpg "Ein Sprinter als Kleinbus mit eigener Einstiegstür für die Fahrgäste. Solche Busse entstehen meist als Umbau eines Kastenwagens.")
+
 ## Welcher Führerschein für den Sprinter 519 Bus?
 
 Wer mehr als acht Fahrgäste befördert, braucht einen Busführerschein. Für den Sprinter heißt das:
@@ -82,6 +84,8 @@ Oft weniger, als Verkäufer erwarten. Der Sprinter ist gefragt, aber diese Punkt
 - **Der Führerschein.** Mehr als 16 Fahrgastplätze heißt Klasse D. Damit fallen viele private und ehrenamtliche Käufer weg.
 - **Inseratspreise sind keine Verkaufspreise.** Was in Online-Börsen steht, ist der Wunsch des Verkäufers. Der tatsächlich erzielte Preis liegt nach der Verhandlung meist darunter.
 - **Der Weg ins Ausland kostet.** Viele gebrauchte Sprinter-Busse finden ihre Käufer im Ausland. Transport, Papiere und Zoll fließen in jeden Ankaufspreis ein.
+
+![Roter Mercedes-Benz Sprinter mit weißem Aufbau, geöffneter Schiebetür und Fahrgastsitzen mit Haltegriffen](blog-sprinter-kombi-rot.jpg "Ein Sprinter mit Bestuhlung hinter der Schiebetür. Wie ein Kleinbus ausgebaut ist, entscheidet mit darüber, wer ihn kaufen will.")
 
 Trotzdem lohnt sich der Verkauf fast immer. Ein Bus, der nicht mehr fährt, kostet jeden Monat Steuer, Versicherung und Stellplatz, und auch die Hauptuntersuchung ist bei Bussen jedes Jahr fällig. Wer verkauft, solange der Bus noch im Einsatz ist, erzielt in der Regel das bessere Ergebnis.
 

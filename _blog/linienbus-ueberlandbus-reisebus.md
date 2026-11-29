@@ -91,6 +91,8 @@ Für alle drei Typen zählen Baujahr, Laufleistung, Euro-Norm und Wartungshistor
 
 Je genauer Sie diese Angaben machen, desto genauer kann ein Angebot ausfallen.
 
+![Silberner Mercedes-Benz Tourino Reisebus, schräg von vorne an einem Zaun](blog-mercedes-tourino.jpg "Ein Mercedes-Benz Tourino, ein kurzer Reisebus. Bei Reisebussen zählen für den Wert vor allem Sitzplätze, Ausstattung und die Tempo-100-Zulassung.")
+
 ## Wir kaufen Busse jeder Bauart an
 
 Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und kaufen Stadtbusse, Gelenkbusse, Überlandbusse, Reisebusse und Kleinbusse an, einzeln oder als ganze Serie. Mehr dazu finden Sie auf unseren Seiten [Linienbus verkaufen](linienbus-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen). Wenn Sie viele Busse auf einmal abgeben, lesen Sie unseren Beitrag über den [Verkauf einer ganzen Flotte](blog-flottenverkauf-im-paket).

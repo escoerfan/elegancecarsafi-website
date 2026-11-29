@@ -70,6 +70,7 @@ PHOTOS = {
     'blog-atego-1624-kuehlkoffer-front.jpg': [720, 960, 1600],  # Blog Atego: Fahrerhäuser
     'blog-atego-1624-kuehlkoffer.jpg': [720, 960, 1600],     # Blog Atego: Wert/Aufbau
     'blog-sprinter-kleinbus-cibro.jpg': [720, 960, 1600],    # Blog Linienbus/Überlandbus: „Und der Kleinbus?“
+    'transporter-crafter-koffer.jpg': [720, 960, 1448],      # Transporter verkaufen „Was wir ankaufen“ (VW Crafter Koffer, Chat 29.11.)
 }
 # Hochformat-Ausschnitte für Handys: Datei -> (Seitenverhältnis B/H, Anker X, Breiten).
 # Anker X = object-position im CSS; so bleibt bei object-fit: cover auf Bildschirmen

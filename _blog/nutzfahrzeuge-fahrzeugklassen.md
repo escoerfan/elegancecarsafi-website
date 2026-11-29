@@ -72,6 +72,8 @@ Busse der Klassen M2 und M3 werden zusätzlich nach ihrem Einsatz eingeteilt. Bi
 
 Wie sich die drei großen Bustypen im Alltag unterscheiden, erklären wir im Beitrag [Linienbus, Überlandbus, Reisebus](blog-linienbus-ueberlandbus-reisebus).
 
+![Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter](blog-sprinter-kleinbus-winter.jpg "Ein Sprinter als Kleinbus. Mit bis zu 22 Fahrgästen gehört er zur Klasse A oder B, je nachdem, ob es Stehplätze gibt.")
+
 ### Was heißt eigentlich Omnibus?
 
 „Omnibus“ kommt aus dem Lateinischen und heißt „für alle“. Im deutschen Recht heißt der Bus bis heute Kraftomnibus. Das Personenbeförderungsgesetz beschreibt ihn als Fahrzeug, das nach Bauart und Ausstattung für mehr als neun Personen einschließlich Fahrer geeignet und bestimmt ist ([§ 4 Abs. 4 PBefG](https://www.gesetze-im-internet.de/pbefg/__4.html)). Das passt genau zur Grenze zwischen M1 und M2: Ab dem zehnten Platz ist ein Fahrzeug kein PKW mehr, sondern ein Omnibus.

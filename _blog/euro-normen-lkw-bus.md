@@ -68,6 +68,8 @@ In alten Fahrzeugscheinen, die vor Oktober 2005 ausgestellt wurden, steht die Nu
 
 Wenn Sie sich unsicher sind: Ein Foto des Fahrzeugscheins reicht einem Händler in der Regel, um die Schadstoffklasse zu bestimmen.
 
+![Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6](blog-iveco-stralis-480.jpg "Bei Iveco steht die Norm oft an der Tür: E6 hinter der 480 steht für Euro VI. Verbindlich ist aber immer der Fahrzeugschein.")
+
 ## Was die Euro-Norm im Alltag bedeutet
 
 ### LKW-Maut
@@ -139,6 +141,8 @@ Oft weniger, als Verkäufer erwarten. Verkäufer schauen meist auf Baujahr und A
 - **Das Angebot.** Wenn Flotten auf Euro VI umstellen, kommen ihre Euro-5-Fahrzeuge gleichzeitig auf den Markt. Käufer haben die Wahl.
 - **Inseratspreise sind keine Verkaufspreise.** Was in Online-Börsen steht, ist der Wunschpreis des Verkäufers.
 - **Der Weg ins Ausland kostet.** Ältere Stufen finden ihre Käufer meist im Ausland. Transport, Papiere und Zoll fließen in jeden Ankaufspreis ein, und nicht jedes Land lässt jede Norm zu.
+
+![Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand](blog-axor-1840-flotte.jpg "Mehrere Axor 1840 aus einer Flotte. Stellt eine Flotte um, kommen oft viele gleiche Fahrzeuge auf einmal auf den Markt.")
 
 Ein Verkauf lohnt sich trotzdem fast immer. Ein LKW, der auf dem Hof steht, verdient kein Geld, kostet aber Versicherung, Steuer und Stellplatz. Und mit Euro 7 kommt die nächste Stufe, die ältere Fahrzeuge weiter nach hinten rückt.
 

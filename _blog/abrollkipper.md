@@ -5,9 +5,9 @@ beschreibung: Wie funktioniert ein Abrollkipper? Hakenarm, Kipplager und Abrollb
 datum: 2026-11-22
 zeit: 19:30
 kategorie: Wissen
-bild: bau-arocs-kipper.webp
-bild_alt: Silberner Mercedes-Benz Arocs Dreiachser mit weit angehobener Kippmulde auf einem Betriebshof, seitlich von vorne
-bild_text: Ein dreiachsiger Mercedes-Benz Arocs mit angehobener Kippmulde. Ein Abrollkipper fährt auf einem vergleichbaren Fahrgestell, trägt statt der festen Mulde aber einen Hakenarm für wechselnde Behälter.
+bild: blog-man-tgs-abrollkipper.jpg
+bild_alt: Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne
+bild_text: Ein MAN TGS 33.440 mit Hakengerät auf drei Achsen. Die 33 steht für rund 33 Tonnen Gesamtgewicht, die 440 für die Leistung in PS.
 bildnachweis: Fotos und Grafiken: ECS GmbH
 anriss: Ein Haken, ein Arm, ein Container: wie ein Abrollkipper seinen Behälter aufnimmt, transportiert und kippt, was die Zahlen in Typen wie RS 26.70 bedeuten und worauf Käufer und Verkäufer achten sollten.
 stichworte: Abrollkipper, Abrollkipper Funktion, Abrollkipper Aufbau, Abrollkipper gebraucht, Abrollkipper kaufen, Abrollkipper verkaufen, Abrollkipper Ankauf, Hakenlift, Hakenliftsystem, Abrollcontainer, Abrollbehälter, DIN 30722, Bügelhöhe 1570, Abrollkipper mit Anhänger, Abrollkipper 3 Achser, Abrollkipper 26 t, Meiller Abrollkipper, Palfinger Abrollkipper, Multilift, Wechsellader, Containerfahrzeug verkaufen, LKW Ankauf
@@ -90,6 +90,8 @@ Bei einem Abrollkipper prüft man immer zwei Dinge: das Fahrgestell und den Aufb
 - **Prüfnachweise.** Fahrzeuge mit Hakengerät müssen regelmäßig von einem Sachkundigen geprüft werden. Ein lückenloses Prüfbuch zeigt, dass der Aufbau gepflegt wurde.
 
 Zum Fahrgestell zählen wie bei jedem LKW Laufleistung, Schadstoffklasse, Achsen und der Zustand von Rahmen und Antrieb. Wie die Euro-Norm den Wert beeinflusst, erklären wir unter [Euro 3 bis Euro 6](blog-euro-normen-lkw-bus).
+
+![Zwei Männer prüfen das Hakengerät eines blauen MAN TGS Abrollkippers mit ausgefahrenem Arm, Seitenansicht](blog-man-tgs-abrollkipper-besichtigung.jpg "Bei der Besichtigung wird der Hakenarm ausgefahren. So zeigen sich undichte Zylinder und Spiel in den Gelenken am ehesten.")
 
 ## Was ist ein gebrauchter Abrollkipper heute wert?
 

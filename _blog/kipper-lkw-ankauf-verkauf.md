@@ -75,6 +75,8 @@ Die Fahrgestelle der meisten Kipper in Deutschland kommen von Mercedes-Benz, MAN
 
 Die Kippaufbauten stammen von spezialisierten Herstellern, in Deutschland zum Beispiel von Meiller. Beim Kippauflieger sind Hersteller wie Schmitz Cargobull, Langendorf und Carnehl verbreitet. Für die Bewertung zählen der Hersteller des Aufbaus, sein Baujahr und das Material: **Aluminium** ist leichter und bringt mehr Nutzlast, **Stahl** verträgt grobes Material wie Bruchsteine besser.
 
+![Roter Mercedes-Benz Atego 923 Kipper der aktuellen Baureihe mit Sonnenblende, schräg von vorne](blog-atego-923-kipper.jpg "Ein Atego 923 mit Kippaufbau. Für leichte Kipper ist der Atego bei Mercedes-Benz heute das typische Fahrgestell.")
+
 ## Was gilt für Kipper bei Maut, Ladung und Kran?
 
 - **Maut:** Kipper über 3,5 Tonnen sind mautpflichtig, für Handwerksbetriebe gibt es bei Fahrzeugen unter 7,5 Tonnen eine Ausnahme. Die Höhe hängt unter anderem von der [Euro-Norm](blog-euro-normen-lkw-bus) und der CO2-Klasse ab.

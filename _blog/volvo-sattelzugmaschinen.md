@@ -40,6 +40,8 @@ Wie viele Generationen der FH hat, zählen die Quellen unterschiedlich. Wir glie
 - **Ab 2020: die aktuelle Optik.** Im Februar 2020 brachte Volvo FH, FH16, FM und FMX gleichzeitig neu heraus, nach eigenen Angaben rund zwei Drittel seiner Auslieferungen ([VerkehrsRundschau](https://www.verkehrsrundschau.de/nachrichten/volvo-trucks-stellt-sein-neues-lkw-programm-vor-2549004.html)). Gut zu erkennen ist diese Baureihe an den neuen Scheinwerfern. Die Vorgänger liefen eine Zeit lang als „FH Classic“ weiter.
 - **Ab 2024: FH Aero.** Eine längere, stärker gerundete Front für weniger Luftwiderstand, auf Wunsch Kameras statt Außenspiegeln. Der FH16 bekam dazu einen neuen 17-Liter-Motor mit bis zu 780 PS ([Volvo Trucks](https://www.volvotrucks.co.uk/en-gb/news/press-releases/2024/volvo-fh-aero-is-here-a-new-benchmark-for-energy-efficient-heavy-duty-trucks.html)).
 
+![Weiße Volvo FH Sattelzugmaschine der Generation ab 2020 mit Lampenbügel, gerade von vorne](blog-volvo-fh-front.jpg "Ein Volvo FH der Generation ab 2020 von vorne. Seit 2024 gibt es daneben den FH Aero mit längerer Front.")
+
 Den Mercedes-Benz Actros, den wichtigsten Konkurrenten im Fernverkehr, haben wir in einem eigenen Beitrag erklärt: [Actros MP1 bis MP5](blog-actros-mp1-bis-mp5).
 
 ## Was bedeuten 460, 500 oder 4x2T?
@@ -57,6 +59,8 @@ Danach folgt die Radformel. Die erste Zahl zählt die Räder, genauer die Radpos
 - **4x2:** zwei Achsen, eine angetrieben. Die Standard-Sattelzugmaschine im Fernverkehr.
 - **6x2:** drei Achsen, eine angetrieben. Die zusätzliche Achse trägt mehr Gewicht und lässt sich oft anheben.
 - **6x4:** drei Achsen, zwei angetrieben. Für schwere Züge, Baustelle und Schwertransport.
+
+![Weiße Volvo FH Sattelzugmaschine von hinten mit Sattelkupplung und zwei Achsen](blog-volvo-fh-heck.jpg "Eine Volvo FH als 4x2: zwei Achsen, die hintere ist angetrieben. Dahinter sitzt die Sattelkupplung für den Auflieger.")
 
 Das T in Angaben wie „4x2T“ steht für Tractor, also Sattelzugmaschine. Ganz sicher sind Sie mit den Papieren: In der Zulassungsbescheinigung Teil I steht unter D.3 die Handelsbezeichnung und unter P.2 die Leistung in Kilowatt.
 
