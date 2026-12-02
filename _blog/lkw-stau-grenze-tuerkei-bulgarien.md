@@ -1,6 +1,6 @@
 ---
 titel: LKW-Stau an der Grenze Türkei–Bulgarien: Was dahintersteckt
-seitentitel: LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH
+seitentitel: LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS GmbH
 beschreibung: Tausende LKW warten an der Grenze Türkei–Bulgarien. Die Gründe: Umbau in Kapitan Andreevo, die Schengen-Regel 90/180 und Proteste der Fahrer.
 datum: 2026-11-04
 kategorie: Aktuelles

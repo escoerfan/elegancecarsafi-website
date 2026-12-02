@@ -1,6 +1,6 @@
 ---
 titel: Betonpumpe kaufen oder verkaufen: Was beim Gebrauchtkauf zählt
-seitentitel: Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS Exclusive Commerce Services GmbH
+seitentitel: Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS GmbH
 beschreibung: Autobetonpumpe gebraucht kaufen oder verkaufen: was 36-5 bedeutet, welche Unterlagen zählen, warum Pumpen meist mautfrei sind und was den Wert bestimmt.
 datum: 2026-11-17
 zeit: 10:00

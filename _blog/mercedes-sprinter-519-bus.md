@@ -1,6 +1,6 @@
 ---
 titel: Mercedes-Benz Sprinter 519 als Bus: Was den Kleinbus ausmacht
-seitentitel: Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH
+seitentitel: Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS GmbH
 beschreibung: Sprinter 519 CDI als Kleinbus: was die Zahl bedeutet, warum 5 Tonnen so wichtig sind, welcher Führerschein nötig ist und was Tempo 100 und Maut für Busse heißt.
 datum: 2026-11-05
 zeit: 14:00

@@ -1,6 +1,6 @@
 ---
 titel: Euro 3 bis Euro 6: Schadstoffklassen bei LKW und Bus erklärt
-seitentitel: Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS Exclusive Commerce Services GmbH
+seitentitel: Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS GmbH
 beschreibung: Euro 3, 4, 5 oder 6: Welche Schadstoffklasse Ihr LKW oder Bus hat, wo sie im Fahrzeugschein steht und was sie bei Maut und Umweltzone bedeutet.
 datum: 2026-11-08
 kategorie: Wissen

@@ -1,6 +1,6 @@
 ---
 titel: Nutzfahrzeug verkaufen: Was Sie beachten müssen
-seitentitel: Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS Exclusive Commerce Services GmbH
+seitentitel: Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS GmbH
 beschreibung: Nutzfahrzeug oder LKW verkaufen: fünf Verkaufswege im Vergleich und was Sie bei Maut-Gerät, Fahrtenschreiber, Halterwechsel und Kaufvertrag beachten.
 datum: 2026-11-09
 zeit: 12:00

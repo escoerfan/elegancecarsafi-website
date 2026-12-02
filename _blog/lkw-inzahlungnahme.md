@@ -1,6 +1,6 @@
 ---
 titel: LKW Inzahlungnahme: Wann sie sich lohnt und wann nicht
-seitentitel: LKW Inzahlungnahme: LKW in Zahlung geben | ECS Exclusive Commerce Services GmbH
+seitentitel: LKW Inzahlungnahme: LKW in Zahlung geben | ECS GmbH
 beschreibung: LKW Inzahlungnahme erklärt: wie der Anrechnungswert entsteht, wann sich der getrennte Verkauf mehr lohnt und was bei Nutzfahrzeugen in den Vertrag gehört.
 datum: 2026-11-09
 zeit: 11:00

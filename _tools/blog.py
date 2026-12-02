@@ -25,7 +25,7 @@ Aufruf:  python3 _tools/blog.py
 Danach:  Übersetzungen prüfen (python3 _tools/i18n_check.py blog.html) – der
 Beitragstext selbst bleibt bewusst deutsch (data-no-i18n), wie die Fahrzeugtexte.
 """
-import datetime, glob, html, os, re, sys
+import datetime, glob, html, math, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://elegancecarsafi.com/'
@@ -234,7 +234,7 @@ def set_meta(src, attr, key, value):
 
 def build_post(shell, p, others):
     url = BASE + 'blog-' + p['name']
-    title = p.get('seitentitel') or '%s | Blog der ECS Exclusive Commerce Services GmbH' % p['titel']
+    title = p.get('seitentitel') or '%s | ECS GmbH' % p['titel']
     stem, widths, _, _ = ensure_image(p['bild'])
     cover_url = BASE + 'assets/img/opt/%s-%d.jpg' % (stem, widths[-1])
 
@@ -335,6 +335,25 @@ def fill(path, posts, empty):
     return new
 
 
+STOP = {'und', 'oder', 'der', 'die', 'das', 'mit', 'für', 'bei', 'was', 'wie', 'ist', 'ein', 'eine', 'im',
+        'in', 'von', 'zum', 'zur', 'den', 'des', 'auf', 'an', 'aus', 'bis', 'ohne', 'nach', 'gebraucht'}
+
+
+def topic_terms(p):
+    """Suchbegriffe eines Beitrags als Wortmenge (aus Titel, Seitentitel und Stichworten)"""
+    text = ' '.join((p['titel'], p.get('seitentitel', '').split(' | ')[0], p.get('stichworte', '')))
+    words = re.findall(r'[0-9a-zäöüß]+(?:[.,-][0-9a-zäöüß]+)*', text.lower())
+    return {w for w in words if w not in STOP and len(w) > 1}
+
+
+def relatedness(p, o, terms, df, n):
+    """Ähnlichkeit zweier Beiträge: gemeinsame Begriffe, gewichtet nach Seltenheit (IDF)"""
+    score = sum(math.log(n / df[t]) for t in terms[p['name']] & terms[o['name']])
+    if 'blog-' + o['name'] in p['body'] or 'blog-' + p['name'] in o['body']:
+        score += 3                                            # verlinken sich schon im Text
+    return round(score, 6)
+
+
 def main():
     posts = []
     for path in sorted(glob.glob(os.path.join(SRC_DIR, '*.md'))):
@@ -356,9 +375,17 @@ def main():
 
     # Beitragsseiten
     written = set()
+    terms = {p['name']: topic_terms(p) for p in posts}
+    df = {}
+    for ts in terms.values():
+        for t in ts:
+            df[t] = df.get(t, 0) + 1
     for p in posts:
         others = [o for o in posts if o is not p]
-        others.sort(key=lambda o: is_news(o) != is_news(p))      # erst aus derselben Übersicht (stabil: neueste zuerst)
+        # „Weitere Beiträge“: erst aus derselben Übersicht, dann die thematisch nächsten
+        # (gemeinsame Suchbegriffe, seltene zählen mehr), bei Gleichstand die neuesten
+        others.sort(key=lambda o: (is_news(o) != is_news(p),
+                                   -relatedness(p, o, terms, df, len(posts))))
         out, _ = build_post(new_shell, p, others)
         target = os.path.join(ROOT, 'blog-%s.html' % p['name'])
         old = open(target, encoding='utf-8').read() if os.path.exists(target) else ''

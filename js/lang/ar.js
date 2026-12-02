@@ -6,13 +6,13 @@
   "Elegance Car Safi | ECS GmbH – Nutzfahrzeughandel": "Elegance Car Safi | ECS GmbH – تجارة المركبات التجارية",
   "Über uns | Elegance Car Safi": "من نحن | Elegance Car Safi",
   "Fahrzeuge im Bestand | Elegance Car Safi": "المركبات المتوفرة | Elegance Car Safi",
-  "Fahrzeug | ECS Exclusive Commerce Services GmbH": "مركبة | ECS Exclusive Commerce Services GmbH",
+  "Fahrzeug | ECS GmbH": "مركبة | ECS GmbH",
   "Unsere Arbeit | Elegance Car Safi": "طريقة عملنا | Elegance Car Safi",
   "Export | Elegance Car Safi": "التصدير | Elegance Car Safi",
   "Kontakt | Elegance Car Safi": "اتصل بنا | Elegance Car Safi",
   "FAQ | Elegance Car Safi": "الأسئلة الشائعة | Elegance Car Safi",
-  "Impressum | ECS Exclusive Commerce Services GmbH": "البيانات القانونية | ECS Exclusive Commerce Services GmbH",
-  "Datenschutz | ECS Exclusive Commerce Services GmbH": "الخصوصية | ECS Exclusive Commerce Services GmbH",
+  "Impressum | ECS GmbH": "البيانات القانونية | ECS GmbH",
+  "Datenschutz | ECS GmbH": "الخصوصية | ECS GmbH",
   "Elegance Car Safi – Startseite": "Elegance Car Safi – الصفحة الرئيسية",
   "Über uns": "من نحن",
   "Fahrzeuge": "المركبات",
@@ -245,7 +245,7 @@
   "Quelle Bilder: Unsplash+": "مصدر الصور: Unsplash+",
 
   /* ---- 404-Seite ---- */
-  "Seite nicht gefunden (404) | ECS Exclusive Commerce Services GmbH": "الصفحة غير موجودة (404) | ECS Exclusive Commerce Services GmbH",
+  "Seite nicht gefunden (404) | ECS GmbH": "الصفحة غير موجودة (404) | ECS GmbH",
   "Fehler 404": "خطأ 404",
   "Seite nicht gefunden.": "الصفحة غير موجودة.",
   "Die aufgerufene Seite gibt es nicht oder nicht mehr. Vielleicht hilft Ihnen eine dieser Seiten weiter.": "الصفحة المطلوبة غير موجودة أو لم تعد متاحة. ربما تساعدك إحدى هذه الصفحات.",
@@ -260,8 +260,8 @@
   "Gebrauchte Nutzfahrzeuge kaufen: Bestand | ECS GmbH": "شراء مركبات تجارية مستعملة: المتوفر | ECS GmbH",
   "So arbeiten wir: Ankauf, Verkauf, Export | ECS GmbH": "كيف نعمل: الشراء والبيع والتصدير | ECS GmbH",
   "Nutzfahrzeug Export inkl. Verzollung | ECS GmbH": "تصدير المركبات التجارية مع التخليص الجمركي | ECS GmbH",
-  "Kontakt: Fahrzeug anbieten oder anfragen | ECS Exclusive Commerce Services GmbH": "اتصل بنا: اعرض مركبتك أو اطلب مركبة | ECS Exclusive Commerce Services GmbH",
-  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS Exclusive Commerce Services GmbH": "الأسئلة الشائعة حول شراء المركبات التجارية والتصدير | ECS Exclusive Commerce Services GmbH",
+  "Kontakt: Fahrzeug anbieten oder anfragen | ECS GmbH": "اتصل بنا: اعرض مركبتك أو اطلب مركبة | ECS GmbH",
+  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS GmbH": "الأسئلة الشائعة حول شراء المركبات التجارية والتصدير | ECS GmbH",
   "Ankauf und Verkauf von Nutzfahrzeugen": "شراء وبيع المركبات التجارية",
   "Gebrauchte Nutzfahrzeuge im Bestand": "مركبات تجارية مستعملة متوفرة",
 
@@ -408,7 +408,7 @@
   "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "في المخزون ترون لكل مركبة معروضة بسعر السعر الصافي والسعر الإجمالي شاملًا ضريبة القيمة المضافة بنسبة 19 %.",
   "Weiterlesen": "اقرأ المزيد",
   "Ankauf nach Fahrzeugart": "الشراء حسب نوع المركبة",
-  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "بيع الأسطول: مركبات الشركة في صفقة واحدة | ECS Exclusive Commerce Services GmbH",
+  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS GmbH": "بيع الأسطول: مركبات الشركة في صفقة واحدة | ECS GmbH",
   "Ankauf Fuhrpark": "شراء الأساطيل",
   "Sie möchten mehrere Firmenfahrzeuge oder einen ganzen Fuhrpark abgeben? Wir übernehmen Flotten in einem Paket – mit einer Bewertung für alle Fahrzeuge, einem Vertrag und einer Abholung nach Ihrem Zeitplan.": "هل تريدون بيع عدة مركبات للشركة أو أسطولًا كاملًا؟ نشتري الأساطيل في صفقة واحدة – بتقييم واحد لجميع المركبات وعقد واحد واستلام وفق جدولكم الزمني.",
   "Für Unternehmen": "للشركات",
@@ -621,7 +621,7 @@
   "In den meisten Fällen noch am selben Tag, sobald uns die wichtigsten Daten und einige Fotos vorliegen.": "في معظم الحالات في اليوم نفسه، بمجرد توفر البيانات الأساسية وبعض الصور لدينا.",
   "Muss ich den Transporter selbst bringen?": "هل يجب أن أحضر فان النقل بنفسي؟",
   "Nein. Unsere eigenen Fahrer holen ihn an Ihrem Standort ab.": "لا. يستلمه سائقونا من موقعكم.",
-  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS Exclusive Commerce Services GmbH": "الخطوات: كيف تبيعون مركبتكم التجارية | ECS Exclusive Commerce Services GmbH",
+  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS GmbH": "الخطوات: كيف تبيعون مركبتكم التجارية | ECS GmbH",
   "So verkaufen Sie": "هكذا تبيعون",
   "Ihr Nutzfahrzeug.": "مركبتكم التجارية.",
   "Fünf Schritte vom ersten Anruf bis zur Abholung – für einzelne Fahrzeuge genauso wie für ganze Flotten. Sie haben dabei einen festen Ansprechpartner.": "خمس خطوات من أول اتصال حتى الاستلام – للمركبات المنفردة تمامًا كما للأساطيل الكاملة. ولديكم جهة اتصال ثابتة طوال الوقت.",
@@ -767,14 +767,14 @@
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "جهّزوا شهادة التسجيل بجزأيها الأول والثاني وجميع المفاتيح وتقارير الفحص. وقبل التسليم ألغوا تسجيل جهاز رسوم الطرق، واقرؤوا بيانات جهاز التاكوغراف، وأوقفوا بطاقات الوقود وأنظمة التتبع. ستجدون قائمة التحقق المفصّلة في أعلى هذه الصفحة.",
   "Kaufen Sie LKW auch für den Export an?": "هل تشترون الشاحنات للتصدير أيضًا؟",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "نعم. نشتري ونبيع ونصدّر المركبات التجارية – بما في ذلك إلى أوروبا وآسيا وأفريقيا. لا يتغير شيء بالنسبة لكم: تبيعون لنا في ألمانيا، ونتولى نحن أوراق التصدير والتخليص الجمركي والنقل.",
-  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "بيع حافلة سياحية – شراء الحافلات قرب هانوفر | ECS Exclusive Commerce Services GmbH",
+  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS GmbH": "بيع حافلة سياحية – شراء الحافلات قرب هانوفر | ECS GmbH",
   "Bus Ankauf": "شراء الحافلات",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "يقع مركز شراء الحافلات لدينا بالقرب من هانوفر. نشتري الحافلات السياحية في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك. سواء كنتم تبيعون حافلة واحدة أو تقلّصون أسطولكم: نشتري المركبات المفردة كما نشتري عدة حافلات دفعة واحدة.",
   "Kaufen Sie Busse auch für den Export an?": "هل تشترون الحافلات للتصدير أيضًا؟",
-  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "بيع حافلة نقل عام – شراء لشركات النقل | ECS Exclusive Commerce Services GmbH",
+  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS GmbH": "بيع حافلة نقل عام – شراء لشركات النقل | ECS GmbH",
   "Linienbus Ankauf": "شراء حافلات النقل العام",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "نتعامل مع شركات النقل العام وشركات الحافلات الخاصة العاملة بتكليف من الجهات العامة والشركات التي لديها نقل خاص لموظفيها. ومن مقرنا بالقرب من هانوفر نشتري في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك.",
-  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "شراء الفانات: Sprinter وCrafter وTransit | ECS Exclusive Commerce Services GmbH",
+  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS GmbH": "شراء الفانات: Sprinter وCrafter وTransit | ECS GmbH",
   "Transporter Ankauf": "شراء الفانات",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "يقع مركز شراء الفانات لدينا بالقرب من هانوفر. نشتري في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك. ومع عدة فانات يسعدنا تقييم جميع المركبات معًا.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "هل تشترون أيضًا مرسيدس سبرينتر؟",
@@ -790,8 +790,8 @@
   /* ---- Unsere Arbeit ---- */
   /* ---- Fotos Ankaufseiten und Export ---- */
   /* ---- Keyword-Runde 25.10.2026 ---- */
-  "Nutzfahrzeug Export: Busexport & LKW Export | ECS Exclusive Commerce Services GmbH": "تصدير المركبات التجارية: الحافلات والشاحنات | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS Exclusive Commerce Services GmbH": "مركبات تجارية مستعملة للبيع: حافلات وشاحنات وسبرينتر | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug Export: Busexport & LKW Export | ECS GmbH": "تصدير المركبات التجارية: الحافلات والشاحنات | ECS GmbH",
+  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS GmbH": "مركبات تجارية مستعملة للبيع: حافلات وشاحنات وسبرينتر | ECS GmbH",
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "بصفتنا تاجر مركبات تجارية من منطقة هانوفر، نبيع الحافلات السياحية وحافلات المدن والشاحنات والقاطرات وسيارات النقل المستعملة، وكذلك للتصدير. اتصلوا بنا اليوم. يسعد فريقنا مساعدتكم في العثور على المركبة المناسبة أو بيع مركباتكم الحالية. كما يمكننا قبول مركبتكم كجزء من الثمن.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | تجارة المركبات التجارية والشراء والتصدير بالقرب من هانوفر",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit über 250 Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "يقع مقرنا في منطقة هانوفر بولاية سكسونيا السفلى. من هنا نعمل مع أكثر من 250 شريكًا ونمارس تجارة المركبات التجارية والاستيراد والتصدير في جميع أنحاء أوروبا وخارجها.",
@@ -819,7 +819,7 @@
   "mobile.de Bewertung": "تقييم على mobile.de",
 
   /* ---- Export EU und Export Drittland ---- */
-  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS Exclusive Commerce Services GmbH Hannover": "تصدير المركبات التجارية إلى الاتحاد الأوروبي: المستندات وخطوات العمل | ECS Exclusive Commerce Services GmbH هانوفر",
+  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS GmbH": "تصدير المركبات التجارية إلى الاتحاد الأوروبي: المستندات وخطوات العمل | ECS GmbH",
   "Export im Überblick": "التصدير – نظرة عامة",
   "Export in die EU": "التصدير إلى الاتحاد الأوروبي",
   "Export in Drittländer": "التصدير إلى دول خارج الاتحاد الأوروبي",
@@ -876,7 +876,7 @@
   "Was passiert, wenn Unterlagen fehlen?": "ماذا يحدث إذا نقصت المستندات؟",
   "Fehlen Nachweise über die Unternehmereigenschaft oder die Vertretungsbefugnis, erheben wir eine Kaution. Sie wird erstattet, sobald Sie die Unterlagen nachreichen.": "إذا لم يتوفر إثبات صفة المنشأة التجارية أو صلاحية التمثيل، نأخذ مبلغ تأمين. ويُعاد فور تقديمك للمستندات.",
   "Weitere Seiten zum Export": "صفحات أخرى حول التصدير",
-  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS Exclusive Commerce Services GmbH Hannover": "تصدير المركبات التجارية إلى دول خارج الاتحاد الأوروبي: التصدير والجمارك | ECS Exclusive Commerce Services GmbH هانوفر",
+  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS GmbH": "تصدير المركبات التجارية إلى دول خارج الاتحاد الأوروبي: التصدير والجمارك | ECS GmbH",
   "Export Drittland": "التصدير خارج الاتحاد الأوروبي",
   "Nutzfahrzeug Export in Drittländer": "تصدير المركبات التجارية إلى دول خارج الاتحاد الأوروبي",
   "Ihr Bus, LKW oder Transporter soll in ein Land außerhalb der EU? Die ECS Exclusive Commerce Services GmbH bei Hannover übernimmt Ausfuhrpapiere und Zollabwicklung in Deutschland, von der Ausfuhranmeldung bis zum Ausgangsvermerk.": "هل ستذهب حافلتك أو شاحنتك أو مركبة النقل إلى بلد خارج الاتحاد الأوروبي؟ تتولى ECS Exclusive Commerce Services GmbH قرب هانوفر أوراق التصدير والتخليص الجمركي في ألمانيا، من بيان التصدير حتى مصادقة الخروج.",
@@ -930,7 +930,7 @@
   "Fahrzeugtypen": "أنواع المركبات",
   "Aktuellen Bestand ansehen": "عرض المخزون الحالي",
   "Mercedes-Benz Actros": "مرسيدس-بنز أكتروس",
-  "Gebrauchte LKW, Busse und Transporter kaufen | ECS Exclusive Commerce Services GmbH": "شراء شاحنات وحافلات وفانات مستعملة | ECS Exclusive Commerce Services GmbH",
+  "Gebrauchte LKW, Busse und Transporter kaufen | ECS GmbH": "شراء شاحنات وحافلات وفانات مستعملة | ECS GmbH",
   "Regelmäßig im Angebot": "متوفر بانتظام",
   "Gebrauchte LKW, Busse und Transporter": "شاحنات وحافلات وفانات مستعملة",
   "Verteiler-LKW, Sattelzugmaschinen, Kipper, Auflieger, Transporter, Busse und Radlader: Diese Fahrzeuge verkaufen wir immer wieder. Was gerade auf dem Hof bei Hannover steht, zeigt der aktuelle Bestand.": "شاحنات التوزيع والقاطرات والقلابات والمقطورات والفانات والحافلات واللوادر: هذه هي المركبات التي نبيعها باستمرار. أما ما هو متوفر حاليًا في ساحتنا قرب هانوفر فيعرضه المخزون الحالي.",
@@ -959,7 +959,7 @@
   "Kann ich mein altes Fahrzeug in Zahlung geben?": "هل يمكنني تقديم مركبتي القديمة كجزء من الثمن؟",
   "Ja, eine Inzahlungnahme ist möglich. Wir bewerten Ihr Fahrzeug und verrechnen den Wert mit dem Kaufpreis.": "نعم، الاستبدال ممكن. نقيّم مركبتك ونخصم قيمتها من سعر الشراء.",
   "Weitere Seiten zu unseren Fahrzeugen": "صفحات أخرى عن مركباتنا",
-  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS Exclusive Commerce Services GmbH": "شراء المركبات التجارية: شاحنات، حافلات، معدات بناء | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS GmbH": "شراء المركبات التجارية: شاحنات، حافلات، معدات بناء | ECS GmbH",
   "Nutzfahrzeug Ankauf": "شراء المركبات التجارية",
   "Wir kaufen Nutzfahrzeuge an": "نشتري المركبات التجارية",
   "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Die ECS GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an. Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "شاحنات، حافلات، فانات، خلاطات خرسانة، مضخات خرسانة، معدات بناء أو أسطول كامل: تشتري ECS GmbH من منطقة هانوفر المركبات التجارية المستعملة. نقيّم ونقدم عرضًا واضحًا ونستلم المركبة.",
@@ -1173,7 +1173,7 @@
   "Blog": "المدونة",
   "Bereiche": "المجالات",
   "An": "إلى",
-  "Blog der ECS Exclusive Commerce Services GmbH | Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export": "مدونة ECS Exclusive Commerce Services GmbH | دليل المركبات التجارية: الشراء والبيع والتصدير",
+  "Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export | Blog der ECS GmbH": "دليل المركبات التجارية: الشراء والبيع والتصدير | مدونة ECS GmbH",
   "Blog rund um Nutzfahrzeuge": "مدونة عن المركبات التجارية",
   "Wissen zu Ankauf, Verkauf und Export von Nutzfahrzeugen.": "معلومات عن شراء المركبات التجارية وبيعها وتصديرها.",
   "Hier schreiben wir über das, was uns jeden Tag beschäftigt: worauf es beim Verkauf eines LKW oder Busses ankommt, wie ein Export in die EU oder in Drittländer abläuft und was sich im Nutzfahrzeughandel tut – aus über 30 Jahren Erfahrung.": "نكتب هنا عمّا يشغلنا كل يوم: ما المهم عند بيع شاحنة أو حافلة، وكيف يتم التصدير إلى الاتحاد الأوروبي أو إلى دول أخرى، وما الجديد في تجارة المركبات التجارية – من خبرة تزيد على 30 عامًا.",
@@ -1192,7 +1192,7 @@
   "Weiße Koffer-LKW in einer Reihe auf dem Hof der ECS GmbH bei Hannover": "شاحنات صندوقية بيضاء مصطفة في ساحة شركة ECS GmbH قرب هانوفر",
 
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
-  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS Exclusive Commerce Services GmbH": "المركبات التجارية في الحياة اليومية: لماذا لا يعمل شيء بدون الشاحنات والحافلات | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS GmbH": "المركبات التجارية في الحياة اليومية: لماذا لا يعمل شيء بدون الشاحنات والحافلات | ECS GmbH",
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
 
   /* ---- Ankauf: Abschluss ohne Zahlungsart (01.11.2026) ---- */
@@ -1203,46 +1203,46 @@
 
   /* ---- Unsere Arbeit: Bewertung mit Antos-Foto (01.11.2026) ---- */
   /* ---- Blog: Actros MP1 bis MP5 (01.11.2026) ---- */
-  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH": "Actros من MP1 إلى MP5: سنوات الصنع والفروق | ECS Exclusive Commerce Services GmbH",
+  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS GmbH": "Actros من MP1 إلى MP5: سنوات الصنع والفروق | ECS GmbH",
 
   /* ---- Blog: Mercedes Atego ---- */
-  "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "مرسيدس أتيغو: الأجيال والطرازات ورسوم الطرق | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Atego: Generationen, Typen und Maut | ECS GmbH": "مرسيدس أتيغو: الأجيال والطرازات ورسوم الطرق | ECS GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "شاحنة مان 12 طن: TGL و TGM في لمحة | ECS Exclusive Commerce Services GmbH",
+  "MAN 12-Tonner: TGL und TGM im Überblick | ECS GmbH": "شاحنة مان 12 طن: TGL و TGM في لمحة | ECS GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "شراء الشاحنات قرب هانوفر: بيع شاحنتكم، للتصدير أيضًا | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS GmbH": "شراء الشاحنات قرب هانوفر: بيع شاحنتكم، للتصدير أيضًا | ECS GmbH",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "يقع مركز شراء الشاحنات لدينا بالقرب من هانوفر. ومن هنا نشتري الشاحنات في هانوفر وفي جميع أنحاء ساكسونيا السفلى وألمانيا، من هامبورغ وبريمن مرورًا بشمال الراين-وستفاليا حتى بافاريا وبرلين، وكذلك في النمسا وسويسرا والتشيك – من مركبة واحدة حتى الأسطول الكامل لشركة شحن. ولأننا نصدّر بأنفسنا، نشتري أيضًا شاحنات للتصدير.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "يقع مركز شراء الفانات لدينا بالقرب من هانوفر. نشتري في جميع أنحاء ألمانيا، من هامبورغ وبرلين حتى شمال الراين-وستفاليا وبافاريا، وكذلك في النمسا وسويسرا والتشيك. ونشتري أيضًا فانات للتصدير. ومع عدة فانات يسعدنا تقييم جميع المركبات معًا.",
-  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "شراء آلات البناء ومركبات البلديات: قلابات، Unimog | ECS Exclusive Commerce Services GmbH",
+  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS GmbH": "شراء آلات البناء ومركبات البلديات: قلابات، Unimog | ECS GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "من قطاع البناء نشتري، من بين أمور أخرى، القلابات والقلابات ثلاثية الاتجاه، وخلاطات الخرسانة، وشاحنات الحاويات بالخطاف، وشاحنات حاويات السلاسل، والشاحنات المزودة برافعة تحميل، ورؤوس القاطرات للمقطورات المنخفضة. ونشتري أيضًا آلات البناء مثل الحفارات واللوادر ذات العجلات، للتصدير أيضًا.",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse und Omnibusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal. Auch wenn Sie Ihr Busunternehmen aufgeben, kaufen wir alle Busse in einem Paket an.": "يقع مركز شراء الحافلات لدينا بالقرب من هانوفر. نشتري الحافلات السياحية والحافلات في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك. سواء كنتم تبيعون حافلة واحدة أو تقلّصون أسطولكم: نشتري المركبات المفردة كما نشتري عدة حافلات دفعة واحدة. وحتى إذا كنتم تغلقون شركة الحافلات، نشتري جميع الحافلات في صفقة واحدة.",
   "Unser Einkauf ist in allen 16 Bundesländern unterwegs. Ob Ihr Fahrzeug in Hamburg, Berlin, NRW, Stuttgart, München oder auf dem Land steht: Wir bewerten es, machen Ihnen ein klares Angebot und holen es bei Ihnen ab.": "فريق الشراء لدينا يعمل في جميع الولايات الاتحادية الست عشرة. سواء كانت مركبتكم في هامبورغ أو برلين أو شمال الراين-وستفاليا أو شتوتغارت أو ميونخ أو في الريف: نقيّمها ونقدم لكم عرضاً واضحاً ونستلمها من عندكم.",
 
   /* ---- Blog: Arocs oder Actros, Mercedes Antos ---- */
-  "Arocs oder Actros: Was ist der Unterschied? | ECS Exclusive Commerce Services GmbH": "أروكس أم أكتروس: ما الفرق؟ | ECS Exclusive Commerce Services GmbH",
-  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "مرسيدس أنتوس: الطرازات والكبائن والفروق | ECS Exclusive Commerce Services GmbH",
+  "Arocs oder Actros: Was ist der Unterschied? | ECS GmbH": "أروكس أم أكتروس: ما الفرق؟ | ECS GmbH",
+  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS GmbH": "مرسيدس أنتوس: الطرازات والكبائن والفروق | ECS GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "رؤوس القاطرات فولفو: FH وFH16 وFM والأجيال | ECS Exclusive Commerce Services GmbH",
+  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS GmbH": "رؤوس القاطرات فولفو: FH وFH16 وFM والأجيال | ECS GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
-  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "طوابير الشاحنات عند كابيكولي وكابيتان أندرييفو: الأسباب والوضع الحالي | ECS Exclusive Commerce Services GmbH",
+  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS GmbH": "طوابير الشاحنات عند كابيكولي وكابيتان أندرييفو: الأسباب والوضع الحالي | ECS GmbH",
 
   /* ---- Blog: Mercedes Sprinter 519 Bus (05.11.2026) ---- */
-  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH": "حافلة مرسيدس سبرينتر 519: الطرازات ورخصة القيادة وسرعة 100 | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS GmbH": "حافلة مرسيدس سبرينتر 519: الطرازات ورخصة القيادة وسرعة 100 | ECS GmbH",
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "حافلة صغيرة مرسيدس-بنز سبرينتر 519 CDI بنية اللون من سلسلة W906 بسقف مرتفع ونوافذ جانبية داكنة التظليل، منظر جانبي أمام صالة",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "حافلة المدينة أم الحافلة بين المدن أم حافلة الرحلات: الفروق | ECS Exclusive Commerce Services GmbH",
-  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "بيع الأسطول كصفقة واحدة: بيع مركبات الشركة | ECS Exclusive Commerce Services GmbH",
+  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS GmbH": "حافلة المدينة أم الحافلة بين المدن أم حافلة الرحلات: الفروق | ECS GmbH",
+  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS GmbH": "بيع الأسطول كصفقة واحدة: بيع مركبات الشركة | ECS GmbH",
   "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS GmbH": "حافلة رحلات فولفو بيضاء بثلاثة محاور وباب أمامي مفتوح وباب ثانٍ في المنتصف في ساحة ECS GmbH",
 
   /* ---- Blog: Fahrzeugklassen Nutzfahrzeuge (06.11.2026) ---- */
-  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS Exclusive Commerce Services GmbH": "معايير Euro للشاحنات والحافلات: شرح من Euro 3 إلى Euro 6 | ECS Exclusive Commerce Services GmbH",
+  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS GmbH": "معايير Euro للشاحنات والحافلات: شرح من Euro 3 إلى Euro 6 | ECS GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus und grüner Umweltplakette an der Windschutzscheibe, schräg von vorne": "شاحنة جرّ MAN TGX 18.500 سوداء بمقصورة عالية وملصق بيئي أخضر على الزجاج الأمامي، منظر أمامي جانبي",
-  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH": "فئات المركبات N1 وN2 وN3 وM2 وM3: شرح المركبات التجارية | ECS Exclusive Commerce Services GmbH",
+  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS GmbH": "فئات المركبات N1 وN2 وN3 وM2 وM3: شرح المركبات التجارية | ECS GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus vor einer Gewerbehalle, ein LKW der Fahrzeugklasse N3": "شاحنة جرّ MAN TGX 18.500 سوداء بمقصورة عالية أمام مبنى تجاري، شاحنة من فئة المركبات N3",
 
   /* ---- Blog: Alt-Texte Titelbilder (05.11.2026) ---- */
@@ -1342,11 +1342,11 @@
   "Ständig „Was ist letzte Preis?“ anhören": "سماع «كم آخر سعر؟» باستمرار",
 
   /* ---- Blog: Ankauf, Inzahlungnahme, Nutzfahrzeug verkaufen ---- */
-  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS Exclusive Commerce Services GmbH": "شراء الشاحنات: الخطوات والقيمة والمشترون الموثوقون | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS GmbH": "شراء الشاحنات: الخطوات والقيمة والمشترون الموثوقون | ECS GmbH",
   "Blauer Mercedes-Benz Axor mit Pritsche und Ladekran hinter dem Fahrerhaus, ein gebrauchter Dreiachser beim LKW Ankauf, schräg von vorne": "شاحنة مرسيدس-بنز أكسور زرقاء بصندوق مسطح ورافعة خلف المقصورة، شاحنة مستعملة بثلاثة محاور عند الشراء، منظر أمامي جانبي",
-  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS Exclusive Commerce Services GmbH": "استبدال الشاحنة: احتساب شاحنتك القديمة من الثمن | ECS Exclusive Commerce Services GmbH",
+  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS GmbH": "استبدال الشاحنة: احتساب شاحنتك القديمة من الثمن | ECS GmbH",
   "Schwarzer Mercedes-Benz Actros mit Planenaufbau und großem Fahrerhaus, ein gebrauchter LKW für die Inzahlungnahme, schräg von vorne auf einer Straße im Gewerbegebiet": "شاحنة مرسيدس-بنز أكتروس سوداء بهيكل مغطى بقماش ومقصورة كبيرة، شاحنة مستعملة للاستبدال، منظر أمامي جانبي في شارع بمنطقة صناعية",
-  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS Exclusive Commerce Services GmbH": "بيع المركبات التجارية: الطرق والالتزامات وقائمة التحقق | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS GmbH": "بيع المركبات التجارية: الطرق والالتزامات وقائمة التحقق | ECS GmbH",
   "Weißer MAN TGX Dreiachser mit Pritsche, Ladekran und Pritschen-Anhänger, ein gebrauchtes Nutzfahrzeug vor dem Verkauf auf einem gepflasterten Platz": "شاحنة MAN TGX بيضاء بثلاثة محاور بصندوق مسطح ورافعة ومقطورة مسطحة، مركبة تجارية مستعملة قبل البيع في ساحة مرصوفة",
   "EU-Land": "دولة في الاتحاد الأوروبي",
   "Drittland": "دولة ثالثة",
@@ -1358,7 +1358,7 @@
   "LKW Handel": "تجارة الشاحنات",
   "Omnibushandel": "تجارة الحافلات",
   "Baumaschinenhandel": "تجارة معدات البناء",
-  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "تجارة معدات البناء: شراء وبيع معدات البناء | ECS Exclusive Commerce Services GmbH",
+  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS GmbH": "تجارة معدات البناء: شراء وبيع معدات البناء | ECS GmbH",
   "Baumaschinen Händler bei Hannover": "تاجر معدات بناء قرب هانوفر",
   "Baumaschinen Ankauf, Verkauf und Export.": "شراء وبيع وتصدير معدات البناء.",
   "Gebrauchte Baumaschinen kaufen": "شراء معدات بناء مستعملة",
@@ -1375,7 +1375,7 @@
   "Häufige Fragen zum Baumaschinenhandel": "أسئلة شائعة حول تجارة معدات البناء",
   "Weitere Handelsbereiche": "مجالات تجارية أخرى",
   "DAF": "DAF",
-  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS Exclusive Commerce Services GmbH": "تجارة الشاحنات: شراء الشاحنات وبيع الشاحنات | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS GmbH": "تجارة الشاحنات: شراء الشاحنات وبيع الشاحنات | ECS GmbH",
   "LKW Händler bei Hannover": "تاجر شاحنات قرب هانوفر",
   "LKW Ankauf, LKW Verkauf und Export.": "شراء الشاحنات وبيع الشاحنات والتصدير.",
   "LKW Verkauf: gebrauchte LKW kaufen": "بيع الشاحنات: شراء شاحنات مستعملة",
@@ -1389,7 +1389,7 @@
   "Häufige Fragen zum LKW Handel": "أسئلة شائعة حول تجارة الشاحنات",
   "Was ist der Unterschied zwischen LKW Ankauf und LKW Verkauf?": "ما الفرق بين شراء الشاحنات وبيع الشاحنات؟",
   "Beim LKW Ankauf verkaufen Sie Ihren LKW an uns. Beim LKW Verkauf kaufen Sie einen gebrauchten LKW aus unserem Bestand. Als LKW Händler bieten wir beides an.": "في شراء الشاحنات تبيعون شاحنتكم لنا. وفي بيع الشاحنات تشترون شاحنة مستعملة من مخزوننا. وبصفتنا تاجر شاحنات نقدم الخدمتين.",
-  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS Exclusive Commerce Services GmbH": "تجارة المركبات التجارية: شراء وبيع وتصدير | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS GmbH": "تجارة المركبات التجارية: شراء وبيع وتصدير | ECS GmbH",
   "Nutzfahrzeughändler bei Hannover": "تاجر مركبات تجارية قرب هانوفر",
   "Ankauf, Verkauf und Export gebrauchter Nutzfahrzeuge.": "شراء وبيع وتصدير المركبات التجارية المستعملة.",
   "Gebrauchte Nutzfahrzeuge kaufen": "شراء مركبات تجارية مستعملة",
@@ -1403,7 +1403,7 @@
   "Häufige Fragen zum Nutzfahrzeughandel": "أسئلة شائعة حول تجارة المركبات التجارية",
   "Was macht ein Nutzfahrzeughandel?": "ما عمل شركة تجارة المركبات التجارية؟",
   "Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter und Baumaschinen. Die ECS GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.": "شركة تجارة المركبات التجارية تشتري وتبيع المركبات المستخدمة لأغراض تجارية، مثل الشاحنات والحافلات وعربات النقل ومعدات البناء. تتولى ECS GmbH الشراء والبيع والتصدير من جهة واحدة.",
-  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "تجارة الحافلات: شراء وبيع الحافلات | ECS Exclusive Commerce Services GmbH",
+  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS GmbH": "تجارة الحافلات: شراء وبيع الحافلات | ECS GmbH",
   "Bushändler bei Hannover": "تاجر حافلات قرب هانوفر",
   "Bushandel mit Ankauf, Verkauf und Export.": "تجارة الحافلات: شراء وبيع وتصدير.",
   "Gebrauchte Busse kaufen": "شراء حافلات مستعملة",
@@ -1440,7 +1440,7 @@
   "Alle Neuigkeiten": "كل الأخبار",
   "Aktuelles | Neuigkeiten der ECS Exclusive Commerce Services GmbH zu Nutzfahrzeugen": "الأخبار | أخبار ECS Exclusive Commerce Services GmbH عن المركبات التجارية",
   "Neuigkeiten von der ECS GmbH und Meldungen aus dem Nutzfahrzeugmarkt.": "أخبار من ECS GmbH وتقارير من سوق المركبات التجارية.",
-  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS Exclusive Commerce Services GmbH": "بيع مركبتك التجارية مع نهاية عام 2026 وبداية 2027: نحن نشتري | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS GmbH": "بيع مركبتك التجارية مع نهاية عام 2026 وبداية 2027: نحن نشتري | ECS GmbH",
   "Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS GmbH": "صف من شاحنات التوزيع البيضاء Mercedes-Benz Atego بصندوق مغلق في ساحة مرصوفة، وفي المقدمة Atego 1522 – شراء المركبات مع نهاية العام لدى ECS GmbH",
 
   /* ---- mobile.de-Link Menü/Footer ---- */
@@ -1488,25 +1488,25 @@
   "Wir exportieren Reisebusse, Linienbusse, LKW, Sattelzugmaschinen, Transporter sowie Bau- und Kommunalfahrzeuge in Länder außerhalb der EU: in europäische Drittländer, nach Asien und Afrika, darunter in die Vereinigten Arabischen Emirate, nach Saudi-Arabien und in weitere Golfstaaten. Sanktionierte Staaten beliefern wir nicht.": "نصدّر الحافلات السياحية وحافلات النقل العام والشاحنات والقاطرات والفانات ومركبات البناء والبلديات إلى دول خارج الاتحاد الأوروبي: إلى دول أوروبية من خارج الاتحاد وإلى آسيا وأفريقيا، ومنها الإمارات العربية المتحدة والمملكة العربية السعودية ودول خليجية أخرى. لا نورّد إلى الدول الخاضعة للعقوبات.",
 
   /* ---- Blog Betonpumpe, Betonmischer, Kipper (17.11.2026) ---- */
-  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS Exclusive Commerce Services GmbH": "مضخة خرسانة مستعملة: الشراء والبيع | ECS Exclusive Commerce Services GmbH",
-  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "شاحنة خلط خرسانة مستعملة: الشراء والبيع | ECS Exclusive Commerce Services GmbH",
-  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "شاحنة قلاب مستعملة: الأنواع والشراء والبيع | ECS Exclusive Commerce Services GmbH",
+  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS GmbH": "مضخة خرسانة مستعملة: الشراء والبيع | ECS GmbH",
+  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS GmbH": "شاحنة خلط خرسانة مستعملة: الشراء والبيع | ECS GmbH",
+  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS GmbH": "شاحنة قلاب مستعملة: الأنواع والشراء والبيع | ECS GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "مرسيدس-بنز أروكس خضراء بثلاثة محاور وشبك أمامي مخصص لمواقع البناء، هيكل ثقيل من النوع الذي تُركَّب عليه أيضًا مضخات الخرسانة",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "شاحنة خلط خرسانة مرسيدس-بنز أكتروس 2641 حمراء بثلاثة محاور وخلاطة مخططة بالأحمر والأبيض، منظر جانبي كامل في ساحة مبللة",
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "قلاب مرسيدس-بنز أكتروس 2646 فضي بثلاثة محاور وصندوق ألومنيوم مرفوع عاليًا في ساحة شركة، منظر جانبي أمامي",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "المثبط (Retarder) في الشاحنات: طريقة العمل والأنواع والفرق عن فرامل المحرك | ECS Exclusive Commerce Services GmbH",
+  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS GmbH": "المثبط (Retarder) في الشاحنات: طريقة العمل والأنواع والفرق عن فرامل المحرك | ECS GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "رأس قاطرة Volvo FH بيضاء 4x2 بكابينة عالية، شاحنة للنقل لمسافات طويلة تقدم لها Volvo مثبطًا هيدروليكيًا على ناقل الحركة",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
-  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH": "شاحنة الحاويات بالخطاف: طريقة العمل والتركيب والحاويات والشراء | ECS Exclusive Commerce Services GmbH",
+  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS GmbH": "شاحنة الحاويات بالخطاف: طريقة العمل والتركيب والحاويات والشراء | ECS GmbH",
   "Silberner Mercedes-Benz Arocs Dreiachser mit weit angehobener Kippmulde auf einem Betriebshof, seitlich von vorne": "شاحنة Mercedes-Benz Arocs فضية بثلاثة محاور مع صندوق قلّاب مرفوع عاليًا في ساحة شركة، منظر أمامي جانبي",
-  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH": "شاحنة الحاويات بالسلاسل: طريقة العمل والتركيب والحاويات والشراء | ECS Exclusive Commerce Services GmbH",
+  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS GmbH": "شاحنة الحاويات بالسلاسل: طريقة العمل والتركيب والحاويات والشراء | ECS GmbH",
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "شاحنة حاويات بالسلاسل MAN TGM 18.330 خضراء بأذرع مرفوعة وسلاسل متدلية في ساحة مغطاة بالثلج، منظر أمامي جانبي",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "فئات أوزان الشاحنات من 3.5 طن إلى 40 طنًا ورخص القيادة والنقل الثقيل | ECS Exclusive Commerce Services GmbH",
+  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS GmbH": "فئات أوزان الشاحنات من 3.5 طن إلى 40 طنًا ورخص القيادة والنقل الثقيل | ECS GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "رأس قاطرة Mercedes-Benz Arocs 1843 حمراء مع نصف مقطورة قلّابة من الألمنيوم بثلاثة محاور، شاحنة من فئة 40 طنًا، منظر أمامي جانبي في ساحة تجارية",
 
   /* ---- Direkter Formularversand (18.11.) ---- */

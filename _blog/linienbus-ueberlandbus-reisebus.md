@@ -1,6 +1,6 @@
 ---
 titel: Linienbus, Überlandbus, Reisebus: Die Unterschiede erklärt
-seitentitel: Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH
+seitentitel: Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS GmbH
 beschreibung: Stadtbus, Überlandbus, Reisebus: wie sich die drei Bustypen bei Boden, Türen, Stehplätzen, Tempo und Ausstattung unterscheiden und was das für den Verkauf heißt.
 datum: 2026-11-05
 zeit: 15:00

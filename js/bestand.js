@@ -933,7 +933,7 @@
     var desc = cleanText(v.description);
     var pageUrl = window.location.href;
 
-    document.title = title + ' | ECS Exclusive Commerce Services GmbH';
+    document.title = title + ' | ECS GmbH';
     if (titleEl) titleEl.textContent = title;
     if (catEl) catEl.textContent = cat;
 

@@ -1,6 +1,6 @@
 ---
 titel: Fahrzeugklassen N1, N2, N3 und M2, M3: Nutzfahrzeuge erklärt
-seitentitel: Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH
+seitentitel: Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS GmbH
 beschreibung: Was ist ein Nutzfahrzeug? LKW, Transporter, Omnibus und Reisebus nach den Fahrzeugklassen N1 bis N3, M2, M3 und O erklärt, mit Führerschein und Maut.
 datum: 2026-11-06
 kategorie: Wissen

@@ -1,6 +1,6 @@
 ---
 titel: Fahrzeugeinkauf zum Jahreswechsel 2026/2027: Wir kaufen an
-seitentitel: Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS Exclusive Commerce Services GmbH
+seitentitel: Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS GmbH
 beschreibung: Zum Jahreswechsel 2026/2027 kauft die ECS GmbH aus der Region Hannover gebrauchte LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge und ganze Fuhrparks an.
 datum: 2026-11-15
 kategorie: Aktuelles

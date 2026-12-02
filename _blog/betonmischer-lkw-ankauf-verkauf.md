@@ -1,6 +1,6 @@
 ---
 titel: Betonmischer-LKW: Wie viel m³, welches Gewicht, was zählt beim Kauf
-seitentitel: Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH
+seitentitel: Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS GmbH
 beschreibung: Betonmischer-LKW gebraucht kaufen oder verkaufen: wie viel m³ ein Fahrmischer fasst, was er wiegt, welche Varianten es gibt und was den Wert bestimmt.
 datum: 2026-11-17
 zeit: 11:00

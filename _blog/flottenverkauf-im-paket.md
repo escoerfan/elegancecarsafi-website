@@ -1,7 +1,7 @@
 ---
 titel: Flottenverkauf im Paket: Warum er sich für Firmen lohnt
-seitentitel: Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH
-beschreibung: Fuhrpark verkaufen im Paket: warum ein Paketverkauf Zeit und laufende Kosten spart, wann der Einzelverkauf mehr bringt und worauf Sie bei der Wahl des Käufers achten.
+seitentitel: Flottenverkauf im Paket: Fuhrpark verkaufen | ECS GmbH
+beschreibung: Fuhrpark verkaufen im Paket: warum ein Paketverkauf Zeit und laufende Kosten spart, wann der Einzelverkauf mehr bringt und worauf Sie beim Käufer achten.
 datum: 2026-11-05
 zeit: 16:00
 kategorie: Ankauf

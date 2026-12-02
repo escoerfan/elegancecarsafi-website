@@ -1,6 +1,6 @@
 ---
 titel: LKW Ankauf: So läuft er ab und darauf sollten Sie achten
-seitentitel: LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS Exclusive Commerce Services GmbH
+seitentitel: LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS GmbH
 beschreibung: LKW Ankauf erklärt: wer gebrauchte LKW kauft, wie das Angebot entsteht, welche Angaben Sie brauchen und woran Sie einen seriösen Ankäufer erkennen.
 datum: 2026-11-09
 zeit: 10:00

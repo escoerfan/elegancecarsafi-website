@@ -1,6 +1,6 @@
 ---
 titel: Kipper-LKW: Arten, Aufbauten und was beim Kauf und Verkauf zählt
-seitentitel: Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH
+seitentitel: Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS GmbH
 beschreibung: Dreiseitenkipper, Hinterkipper, Absetz- oder Abrollkipper? Die Kipper-Arten im Überblick und worauf es beim Kauf und Verkauf eines gebrauchten Kipper-LKW ankommt.
 datum: 2026-11-17
 zeit: 12:00
