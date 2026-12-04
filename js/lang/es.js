@@ -1562,5 +1562,18 @@
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Camión portacontenedores de cadenas MAN TGS 18.420 rojo con parachoques blanco, vista frontal oblicua, con los brazos y cadenas tras la cabina, en un patio con hojas de otoño",
 
   /* ---- Abrollkipper Titelbild MAN TGS blau (04.12.) ---- */
-  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Camión portacontenedores de gancho MAN TGS 33.440 azul con tres ejes y brazo de gancho extendido, vista frontal oblicua"
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Camión portacontenedores de gancho MAN TGS 33.440 azul con tres ejes y brazo de gancho extendido, vista frontal oblicua",
+
+  /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "Autocar Mercedes-Benz Tourismo negro, recortado: venda vehículos industriales a ECS GmbH",
+  "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Mercedes-Benz Axor verde usado con caja cerrada, vista frontal, ejemplo de camiones en stock",
+  "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Cargadora de ruedas Cat amarilla sobre una góndola durante el transporte al país de destino",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Autocar Mercedes-Benz Tourismo negro de frente: vender su autocar cerca de Hannover",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Cabeza tractora Mercedes-Benz Actros 4x2 gris de frente: compra de camiones",
+  "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Autobús urbano de piso bajo Mercedes-Benz Citaro rojo: vender su autobús urbano",
+  "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Furgoneta Mercedes-Benz Sprinter naranja de techo alto: compra de furgonetas",
+  "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Camión hormigonera Mercedes-Benz Actros verde de cuatro ejes: compra de vehículos industriales",
+  "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Cuatro camiones de caja Mercedes-Benz Atego blancos en fila: vender su flota en paquete",
+  "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Excavadora de cadenas Cat 320 amarilla con cazo retro: compra de maquinaria de construcción",
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "Camión de caja Mercedes-Benz Antos de frente, vehículo industrial usado de ECS GmbH"
 };

@@ -1562,5 +1562,18 @@
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Красный бункеровоз MAN TGS 18.420 с белым бампером, вид спереди сбоку, за кабиной поворотные рычаги с цепями, на площадке с осенней листвой",
 
   /* ---- Abrollkipper Titelbild MAN TGS blau (04.12.) ---- */
-  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Синий мультилифт MAN TGS 33.440 с тремя осями и выдвинутым крюковым рычагом, вид спереди сбоку"
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Синий мультилифт MAN TGS 33.440 с тремя осями и выдвинутым крюковым рычагом, вид спереди сбоку",
+
+  /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "Чёрный туристический автобус Mercedes-Benz Tourismo без фона: продайте коммерческий транспорт компании ECS GmbH",
+  "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Подержанный зелёный Mercedes-Benz Axor с фургоном, вид спереди, пример грузовиков в наличии",
+  "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Жёлтый фронтальный погрузчик Cat на низкорамном трале при перевозке в страну назначения",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Чёрный туристический автобус Mercedes-Benz Tourismo спереди: продать автобус под Ганновером",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Серый седельный тягач Mercedes-Benz Actros 4x2 спереди: выкуп грузовиков",
+  "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Красный низкопольный городской автобус Mercedes-Benz Citaro: продать городской автобус",
+  "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Оранжевый цельнометаллический фургон Mercedes-Benz Sprinter с высокой крышей: выкуп фургонов",
+  "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Зелёный четырёхосный бетоносмеситель Mercedes-Benz Actros: выкуп коммерческого транспорта",
+  "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Четыре белых грузовика-фургона Mercedes-Benz Atego в ряд: продажа автопарка целиком",
+  "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Жёлтый гусеничный экскаватор Cat 320 с обратной лопатой: выкуп строительной техники",
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "Грузовик-фургон Mercedes-Benz Antos спереди, подержанный коммерческий транспорт ECS GmbH"
 };

@@ -44,6 +44,10 @@ SAME_AS = [
     'https://www.tiktok.com/@elegancecarsafi',
     'https://www.google.com/search?kgmid=/g/11xt2n0_th',   # Google-Unternehmensprofil
     'https://home.mobile.de/ELEGANCECARSAFI',               # Händlerseite bei mobile.de
+    'https://www.mobile.de/bewertungen/ELEGANCECARSAFI',    # Bewertungen bei mobile.de
+    # Registereinträge (04.12.2026): helfen Google und KI-Suchen, die Firma eindeutig zuzuordnen
+    'https://www.northdata.de/ECS%20Exclusive%20Commerce%20Services%20GmbH,%20Gehrden/Amtsgericht%20Hannover%20HRB%20228497',
+    'https://firmeneintrag.creditreform.de/30989/2190889920/ECS_EXCLUSIVE_COMMERCE_SERVICES_GMBH',
 ]
 # beide Nummern wie auf der Website (die zweite steht auch im Google-Profil)
 PHONES = ['+49 1514 0315387']

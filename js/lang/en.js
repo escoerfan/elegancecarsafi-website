@@ -1578,5 +1578,18 @@
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Red MAN TGS 18.420 skip loader with a white bumper, front side view, with the swing arms and chains behind the cab, in a yard with autumn leaves",
 
   /* ---- Abrollkipper Titelbild MAN TGS blau (04.12.) ---- */
-  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Blue MAN TGS 33.440 hook loader with three axles and extended hook arm, front side view"
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Blue MAN TGS 33.440 hook loader with three axles and extended hook arm, front side view",
+
+  /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "Black Mercedes-Benz Tourismo coach, cut out: sell commercial vehicles to ECS GmbH",
+  "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Used green Mercedes-Benz Axor box truck from the front, example of trucks in stock",
+  "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Yellow Cat wheel loader on a low-loader during transport to the destination country",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Black Mercedes-Benz Tourismo coach from the front: sell your coach near Hanover",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Grey Mercedes-Benz Actros 4x2 tractor unit from the front: truck purchase",
+  "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Red Mercedes-Benz Citaro low-floor city bus: sell your city bus",
+  "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Orange Mercedes-Benz Sprinter high-roof panel van: van purchase",
+  "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Green four-axle Mercedes-Benz Actros concrete mixer: commercial vehicle purchase",
+  "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Four white Mercedes-Benz Atego box trucks in a row: sell your fleet as a package",
+  "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Yellow Cat 320 crawler excavator with backhoe bucket: construction machinery purchase",
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "Mercedes-Benz Antos box truck from the front, used commercial vehicle from ECS GmbH"
 };

@@ -1562,5 +1562,18 @@
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "شاحنة حاويات بأذرع مان TGS 18.420 حمراء بمصد أبيض، منظر أمامي جانبي، وخلف الكابينة الأذرع المتأرجحة بالسلاسل، في ساحة عليها أوراق الخريف",
 
   /* ---- Abrollkipper Titelbild MAN TGS blau (04.12.) ---- */
-  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "شاحنة حاويات بخطاف مان TGS 33.440 زرقاء بثلاثة محاور وذراع خطاف ممدود، منظر أمامي جانبي"
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "شاحنة حاويات بخطاف مان TGS 33.440 زرقاء بثلاثة محاور وذراع خطاف ممدود، منظر أمامي جانبي",
+
+  /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "حافلة سياحية مرسيدس-بنز توريزمو سوداء بدون خلفية: بيع المركبات التجارية لشركة ECS GmbH",
+  "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "شاحنة مرسيدس-بنز أكسور خضراء مستعملة بصندوق مغلق من الأمام، مثال على الشاحنات المتوفرة",
+  "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "لودر بعجلات Cat أصفر على مقطورة منخفضة أثناء النقل إلى بلد الوجهة",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "حافلة سياحية مرسيدس-بنز توريزمو سوداء من الأمام: بيع الحافلة السياحية قرب هانوفر",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "رأس قاطرة مرسيدس-بنز أكتروس 4x2 رمادي من الأمام: شراء الشاحنات",
+  "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "حافلة مدينة مرسيدس-بنز سيتارو حمراء منخفضة الأرضية: بيع حافلة النقل العام",
+  "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "فان مرسيدس-بنز سبرينتر برتقالي مغلق بسقف مرتفع: شراء الفانات",
+  "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "خلاطة خرسانة مرسيدس-بنز أكتروس خضراء بأربعة محاور: شراء المركبات التجارية",
+  "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "أربع شاحنات مرسيدس-بنز أتيغو بيضاء بصندوق مغلق في صف: بيع الأسطول دفعة واحدة",
+  "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "حفارة مجنزرة Cat 320 صفراء بدلو خلفي: شراء معدات البناء",
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "شاحنة مرسيدس-بنز أنتوس بصندوق مغلق من الأمام، مركبة تجارية مستعملة من ECS GmbH"
 };
