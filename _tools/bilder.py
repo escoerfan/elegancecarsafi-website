@@ -99,7 +99,7 @@ CUTOUTS = {
     'kontakt-antos-koffer.png': [540, 810, 1086],     # Gebrauchte Nutzfahrzeuge: Antos Koffer (Hochformat)
 }
 # ECS-Logo: Kopf 150 px, Fuß 180 px breit -> 2x = 360 px
-ECS_LOGO = {'logo-ecs.png': 360}
+ECS_LOGO = {'logo-ecs.png': 360, 'logo-ecs-weiss.png': 360}
 
 
 def stem(name):

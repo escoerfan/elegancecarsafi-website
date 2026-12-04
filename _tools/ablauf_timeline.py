@@ -131,7 +131,7 @@ def v_check(veh, title, items, pos='50% 50%'):
 
 def sheet(bar, body, cls=''):
     return ('<div class="mk-sheet ' + cls + '"><div class="mk-bar">'
-            '<img src="assets/img/opt/logo-ecs-360.webp" alt="" width="360" height="202" loading="lazy">'
+            '<img src="assets/img/opt/logo-ecs-weiss-360.webp" alt="" width="360" height="202" loading="lazy">'
             '<span>' + esc(bar) + '</span></div>' + body + '</div>')
 
 

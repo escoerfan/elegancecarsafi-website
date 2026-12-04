@@ -5,9 +5,9 @@ beschreibung: Wie funktioniert ein Absetzkipper? Schwenkarme, Ketten und Absetzm
 datum: 2026-11-22
 zeit: 19:00
 kategorie: Wissen
-bild: ablauf-man-absetzkipper.webp
-bild_alt: Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne
-bild_text: Ein MAN TGM 18.330 als Absetzkipper. Die beiden Schwenkarme stehen hier aufrecht, an ihren Spitzen hängen die Ketten, mit denen die Absetzmulde angehoben wird.
+bild: blog-man-tgs-absetzkipper-seite.jpg
+bild_alt: Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub
+bild_text: Ein MAN TGS 18.420 als Absetzkipper. Hinter dem Fahrerhaus sieht man die Schwenkarme mit den Ketten, mit denen die Absetzmulde angehoben wird.
 bildnachweis: Fotos und Grafiken: ECS GmbH
 anriss: Zwei Arme, vier Ketten, eine Mulde: wie ein Absetzkipper seine Container aufnimmt, absetzt und auskippt, welche Muldengrößen es gibt und was ihn vom Abrollkipper unterscheidet.
 stichworte: Absetzkipper, Absetzkipper Funktion, Absetzkipper Aufbau, Absetzkipper gebraucht, Absetzkipper kaufen, Absetzkipper verkaufen, Absetzkipper Ankauf, Absetzmulde, Absetzcontainer, Absetzmulde Größen, DIN 30720, Absetzkipper Teleskop, Absetzkipper 2 Achser, Absetzkipper 18 t, Meiller Absetzkipper, Absetzkipper oder Abrollkipper, Containerdienst LKW, Muldenkipper, Containerfahrzeug verkaufen, LKW Ankauf
@@ -85,7 +85,7 @@ Wie beim Abrollkipper prüft man Fahrgestell und Aufbau getrennt. Am Aufbau zäh
 
 Beim Fahrgestell geht es wie bei jedem LKW um Laufleistung, Schadstoffklasse und den Zustand von Rahmen und Antrieb.
 
-![Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Arme des Absetzkipper-Aufbaus, auf einem Platz mit Herbstlaub](blog-man-tgs-absetzkipper-seite.jpg "Ein MAN TGS 18.420 als Absetzkipper. 18.420 steht für 18 Tonnen zulässiges Gesamtgewicht und 420 PS, das typische Fahrgestell für einen Absetzkipper.")
+![Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne](ablauf-man-absetzkipper.webp "Ein MAN TGM 18.330 als Absetzkipper. 18.330 steht für 18 Tonnen zulässiges Gesamtgewicht und 330 PS. Die Schwenkarme stehen aufrecht, an ihren Spitzen hängen die Ketten.")
 
 ## Was ist ein gebrauchter Absetzkipper heute wert?
 

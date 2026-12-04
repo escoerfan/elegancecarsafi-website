@@ -1572,5 +1572,11 @@
   "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Used Vehicles in Demand | ECS GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "White Volvo FH 4x2 tractor unit with a high cab and a roof light bar, front three-quarter view",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "White Iveco Stralis 480 tractor unit with a high cab and the marking 480 E6 on the door, in a yard",
-  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Several green Mercedes-Benz Axor 1840 tractor units lined up at the roadside"
+  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Several green Mercedes-Benz Axor 1840 tractor units lined up at the roadside",
+
+  /* ---- Absetzkipper Titelbild roter MAN TGS (04.12.) ---- */
+  "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Red MAN TGS 18.420 skip loader with a white bumper, front side view, with the swing arms and chains behind the cab, in a yard with autumn leaves",
+
+  /* ---- Abrollkipper Titelbild MAN TGS blau (04.12.) ---- */
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Blue MAN TGS 33.440 hook loader with three axles and extended hook arm, front side view"
 };
