@@ -1548,5 +1548,13 @@
   "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "لودر بعجلات كوبوتا R090 مستعمل مع ضوء تحذيري دوّار وأضواء عمل، منظر من الخلف",
 
   /* ---- Foto Transporter (29.11.) ---- */
-  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "فولكس فاغن كرافتر بيضاء مستعملة بصندوق مغلق، شاحنة نقل خفيفة نموذجية نشتريها"
+  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "فولكس فاغن كرافتر بيضاء مستعملة بصندوق مغلق، شاحنة نقل خفيفة نموذجية نشتريها",
+
+  /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "رسوم الطرق للشاحنات 2027: مقارنة بين ألمانيا والنمسا وهولندا | ECS GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "تغييرات 2027 للشاحنات والحافلات: سعر ثاني أكسيد الكربون والرسوم وADR | ECS GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "مدة تسليم الشاحنات والحافلات الجديدة نهاية 2026: إقبال على المستعملة | ECS GmbH",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "رأس قاطرة فولفو FH ‏4x2 بيضاء بكابينة عالية وعارضة أضواء على السقف، منظر أمامي جانبي",
+  "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "رأس قاطرة إيفيكو ستراليس 480 بيضاء بكابينة عالية وعلى الباب علامة 480 E6، في ساحة",
+  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "عدة رؤوس قاطرة مرسيدس-بنز أكسور 1840 خضراء مصطفة على جانب الطريق"
 };

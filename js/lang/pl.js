@@ -1548,5 +1548,13 @@
   "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "Używana ładowarka kołowa Kubota R090 z lampą ostrzegawczą i reflektorami roboczymi, widok z tyłu",
 
   /* ---- Foto Transporter (29.11.) ---- */
-  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Używany biały VW Crafter z zabudową kontenerową, typowy dostawczak w skupie"
+  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Używany biały VW Crafter z zabudową kontenerową, typowy dostawczak w skupie",
+
+  /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "Opłaty drogowe dla ciężarówek 2027: Niemcy, Austria, Holandia w porównaniu | ECS GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "Zmiany w 2027 dla ciężarówek i autobusów: cena CO2, myto, ADR | ECS GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Czas dostawy nowych ciężarówek i autobusów pod koniec 2026: używane w cenie | ECS GmbH",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Biały ciągnik siodłowy Volvo FH 4x2 z wysoką kabiną i belką świetlną na dachu, widok skośnie z przodu",
+  "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Biały ciągnik siodłowy Iveco Stralis 480 z wysoką kabiną i oznaczeniem 480 E6 na drzwiach, na placu",
+  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Kilka zielonych ciągników siodłowych Mercedes-Benz Axor 1840 w rzędzie na poboczu"
 };

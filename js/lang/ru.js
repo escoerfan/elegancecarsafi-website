@@ -1548,5 +1548,13 @@
   "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "Подержанный фронтальный погрузчик Kubota R090 с проблесковым маячком и рабочими фарами, вид сзади",
 
   /* ---- Foto Transporter (29.11.) ---- */
-  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Подержанный белый VW Crafter с фургонным кузовом, типичный транспортер, который мы выкупаем"
+  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Подержанный белый VW Crafter с фургонным кузовом, типичный транспортер, который мы выкупаем",
+
+  /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "Плата за проезд грузовиков 2027: Германия, Австрия, Нидерланды в сравнении | ECS GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "Изменения 2027 для грузовиков и автобусов: цена CO2, Maut, ADR | ECS GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Сроки поставки новых грузовиков и автобусов в конце 2026: спрос на подержанные | ECS GmbH",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Белый седельный тягач Volvo FH 4x2 с высокой кабиной и световой балкой на крыше, вид спереди сбоку",
+  "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Белый седельный тягач Iveco Stralis 480 с высокой кабиной и надписью 480 E6 на двери, на площадке",
+  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Несколько зелёных седельных тягачей Mercedes-Benz Axor 1840 в ряд на обочине"
 };

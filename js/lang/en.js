@@ -1564,5 +1564,13 @@
   "Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten": "Used Kubota R090 wheel loader with beacon light and work lights, rear view",
 
   /* ---- Foto Transporter (29.11.) ---- */
-  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Used white VW Crafter with box body, a typical van we buy"
+  "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Used white VW Crafter with box body, a typical van we buy",
+
+  /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "Truck Toll 2027: Germany, Austria and the Netherlands Compared | ECS GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "Changes in 2027 for Trucks and Buses: CO2 Price, Toll, ADR | ECS GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Used Vehicles in Demand | ECS GmbH",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "White Volvo FH 4x2 tractor unit with a high cab and a roof light bar, front three-quarter view",
+  "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "White Iveco Stralis 480 tractor unit with a high cab and the marking 480 E6 on the door, in a yard",
+  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Several green Mercedes-Benz Axor 1840 tractor units lined up at the roadside"
 };
