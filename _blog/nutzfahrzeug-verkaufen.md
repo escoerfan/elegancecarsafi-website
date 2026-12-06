@@ -1,6 +1,6 @@
 ---
 titel: Nutzfahrzeug verkaufen: Was Sie beachten müssen
-seitentitel: Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS GmbH
+seitentitel: Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS Exclusive Commerce Services GmbH
 beschreibung: Nutzfahrzeug oder LKW verkaufen: fünf Verkaufswege im Vergleich und was Sie bei Maut-Gerät, Fahrtenschreiber, Halterwechsel und Kaufvertrag beachten.
 datum: 2026-11-09
 zeit: 12:00
@@ -8,7 +8,7 @@ kategorie: Ankauf
 bild: blog-man-tgx-kran.webp
 bild_alt: Weißer MAN TGX Dreiachser mit Pritsche, Ladekran und Pritschen-Anhänger, ein gebrauchtes Nutzfahrzeug vor dem Verkauf auf einem gepflasterten Platz
 bild_text: Ein MAN TGX mit Pritsche, Ladekran und Anhänger. Vor dem Verkauf eines solchen Hängerzugs sind Maut-Gerät, Fahrtenschreiber und Prüfnachweise zu klären.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Maut-Gerät, Fahrtenschreiber, Telematik, Halterwechsel: Wer ein Nutzfahrzeug verkauft, hat mehr zu erledigen als beim PKW. Die Verkaufswege im Vergleich und eine Checkliste für die Übergabe.
 stichworte: Nutzfahrzeug verkaufen, Nutzfahrzeuge verkaufen, gebrauchtes Nutzfahrzeug verkaufen, LKW verkaufen, LKW verkaufen was beachten, LKW verkaufen gebraucht, LKW verkaufen online, gebrauchten LKW verkaufen, Nutzfahrzeug Ankauf, Nutzfahrzeuge Ankauf, LKW Ankauf, Transporter verkaufen, Bus verkaufen, LKW Kaufvertrag gewerblich, LKW abmelden Verkauf, Halterwechsel LKW, Toll Collect abmelden Verkauf, On-Board Unit Ausbau Verkauf, Fahrtenschreiber auslesen Verkauf, Unternehmenssperre aufheben, Checkliste LKW Verkauf
 ---
@@ -130,7 +130,7 @@ Preise in Fahrzeugbörsen sind Wunschpreise. Bezahlt wird am Ende meist weniger,
 7. Abmeldung oder Umschreibung geregelt
 8. Versicherung über den Verkauf informiert
 
-## Nutzfahrzeug verkaufen an die ECS GmbH
+## Nutzfahrzeug verkaufen an die ECS Exclusive Commerce Services GmbH
 
 Wir kaufen LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge an, vom einzelnen Fahrzeug bis zum ganzen Fuhrpark. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.
 

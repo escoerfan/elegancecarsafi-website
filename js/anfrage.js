@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Elegance Car Safi
+   ECS Exclusive Commerce Services GmbH – Elegance Car Safi
    Direkter Formularversand (Kontakt- und Ankauf-Formular)
 
    Die Angaben gehen per HTTPS an unseren Versanddienst (Cloudflare Worker

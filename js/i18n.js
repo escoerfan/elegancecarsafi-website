@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Sprachumschaltung
+   ECS Exclusive Commerce Services GmbH – Sprachumschaltung
    Deutsch ist die Originalsprache im HTML. Für EN/PL/RU/ES/AR liegen die
    Übersetzungen in js/lang/<code>.js (Schlüssel = deutscher Originaltext,
    Leerzeichen zusammengefasst). Die Engine ersetzt Textknoten und einige
@@ -21,7 +21,7 @@
   ];
   var RTL = { ar: true };
   var STORE_KEY = 'ecs-lang';
-  var VERSION = '20261204c';
+  var VERSION = '20261206a';
   var ATTRS = ['alt', 'aria-label', 'placeholder', 'title'];
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, svg: 1, SVG: 1, TEXTAREA: 1 };
 

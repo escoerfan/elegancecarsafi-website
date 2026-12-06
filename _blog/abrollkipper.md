@@ -1,6 +1,6 @@
 ---
 titel: Abrollkipper: Aufbau, Funktion und was beim Kauf und Verkauf zählt
-seitentitel: Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS GmbH
+seitentitel: Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH
 beschreibung: Wie funktioniert ein Abrollkipper? Hakenarm, Kipplager und Abrollbehälter nach DIN 30722 erklärt, dazu Typen und was beim Kauf und Verkauf zählt.
 datum: 2026-11-22
 zeit: 19:30
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-man-tgs-abrollkipper.jpg
 bild_alt: Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne
 bild_text: Ein MAN TGS 33.440 mit Hakengerät auf drei Achsen. Die 33 steht für rund 33 Tonnen Gesamtgewicht, die 440 für die Leistung in PS.
-bildnachweis: Fotos und Grafiken: ECS GmbH
+bildnachweis: Fotos und Grafiken: ECS Exclusive Commerce Services GmbH
 anriss: Ein Haken, ein Arm, ein Container: wie ein Abrollkipper seinen Behälter aufnimmt, transportiert und kippt, was die Zahlen in Typen wie RS 26.70 bedeuten und worauf Käufer und Verkäufer achten sollten.
 stichworte: Abrollkipper, Abrollkipper Funktion, Abrollkipper Aufbau, Abrollkipper gebraucht, Abrollkipper kaufen, Abrollkipper verkaufen, Abrollkipper Ankauf, Hakenlift, Hakenliftsystem, Abrollcontainer, Abrollbehälter, DIN 30722, Bügelhöhe 1570, Abrollkipper mit Anhänger, Abrollkipper 3 Achser, Abrollkipper 26 t, Meiller Abrollkipper, Palfinger Abrollkipper, Multilift, Wechsellader, Containerfahrzeug verkaufen, LKW Ankauf
 ---

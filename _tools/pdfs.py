@@ -41,7 +41,7 @@ EU = {
         'subject': 'Unterlagen für den Export von Nutzfahrzeugen in EU-Mitgliedstaaten / '
                    'Documents required for exports to EU member states',
         'keywords': 'Export EU, Dokumentenpflicht, innergemeinschaftliche Lieferung, Umsatzsteuer-ID, '
-                    'EU export, documentation requirements, ECS GmbH',
+                    'EU export, documentation requirements, ECS Exclusive Commerce Services GmbH',
     },
     'karten': [
         ('de', 'Checkliste für EU Kunden, Dokumentenpflicht',
@@ -83,7 +83,7 @@ DRITTLAND = {
         'subject': 'Unterlagen für den Export von Nutzfahrzeugen in Länder außerhalb der EU / '
                    'Documents required for exports to countries outside the EU',
         'keywords': 'Export Drittland, Ausfuhr, Ausfuhranmeldung, ATLAS, Ausfuhrbegleitdokument, '
-                    'Ausgangsvermerk, Ausfuhrkennzeichen, EUR.1, non-EU export, ECS GmbH',
+                    'Ausgangsvermerk, Ausfuhrkennzeichen, EUR.1, non-EU export, ECS Exclusive Commerce Services GmbH',
     },
     'karten': [
         ('de', 'Checkliste für Kunden aus Drittländern, Ausfuhr',

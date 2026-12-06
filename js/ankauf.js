@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Elegance Car Safi
+   ECS Exclusive Commerce Services GmbH – Elegance Car Safi
    Ankauf-Formular (Ankaufseiten)
 
    Zwei Wege: „Anfrage direkt senden“ schickt die Angaben (mit Fotos)

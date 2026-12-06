@@ -1,19 +1,19 @@
-/* ECS GmbH – English. Key = German original text (see js/i18n.js) */
+/* ECS Exclusive Commerce Services GmbH – English. Key = German original text (see js/i18n.js) */
 (window.ECS_I18N = window.ECS_I18N || {}).en = {
   "__note_privacy": "This privacy policy is only available in German.",
   "__note_imprint": "This English translation is provided for information only. The German version is legally binding.",
 
   /* ---- Seitentitel ---- */
-  "Elegance Car Safi | ECS GmbH – Nutzfahrzeughandel": "Elegance Car Safi | ECS GmbH – Commercial Vehicle Trading",
+  "Elegance Car Safi | ECS Exclusive Commerce Services GmbH – Nutzfahrzeughandel": "Elegance Car Safi | ECS Exclusive Commerce Services GmbH – Commercial Vehicle Trading",
   "Über uns | Elegance Car Safi": "About us | Elegance Car Safi",
   "Fahrzeuge im Bestand | Elegance Car Safi": "Vehicles in stock | Elegance Car Safi",
-  "Fahrzeug | ECS GmbH": "Vehicle | ECS GmbH",
+  "Fahrzeug | ECS Exclusive Commerce Services GmbH": "Vehicle | ECS Exclusive Commerce Services GmbH",
   "Unsere Arbeit | Elegance Car Safi": "Our work | Elegance Car Safi",
   "Export | Elegance Car Safi": "Export | Elegance Car Safi",
   "Kontakt | Elegance Car Safi": "Contact | Elegance Car Safi",
   "FAQ | Elegance Car Safi": "FAQ | Elegance Car Safi",
-  "Impressum | ECS GmbH": "Legal notice | ECS GmbH",
-  "Datenschutz | ECS GmbH": "Privacy | ECS GmbH",
+  "Impressum | ECS Exclusive Commerce Services GmbH": "Legal notice | ECS Exclusive Commerce Services GmbH",
+  "Datenschutz | ECS Exclusive Commerce Services GmbH": "Privacy | ECS Exclusive Commerce Services GmbH",
   /* ---- Kopfzeile / Navigation ---- */
   "Elegance Car Safi – Startseite": "Elegance Car Safi – Home",
   "Über uns": "About us",
@@ -210,8 +210,8 @@
   "gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. Die Einwilligung kann ich jederzeit widerrufen.*": "and consent to the processing of my data to handle my enquiry. I can withdraw my consent at any time.*",
   "Unverbindlich Anfragen": "Send a non-binding enquiry",
   "Mit dem Absenden öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an info@elegancecarsafi.com. Alternativ erreichen Sie uns direkt unter": "Submitting opens your email program with a prepared message to info@elegancecarsafi.com. Alternatively, you can reach us directly at",
-  "Karte mit dem Standort der ECS GmbH bei Hannover": "Map showing the location of ECS GmbH near Hanover",
-  "Google-Maps-Karte mit dem Standort der ECS GmbH bei Hannover": "Google Maps map showing the location of ECS GmbH near Hanover",
+  "Karte mit dem Standort der ECS Exclusive Commerce Services GmbH bei Hannover": "Map showing the location of ECS Exclusive Commerce Services GmbH near Hanover",
+  "Google-Maps-Karte mit dem Standort der ECS Exclusive Commerce Services GmbH bei Hannover": "Google Maps map showing the location of ECS Exclusive Commerce Services GmbH near Hanover",
   "Hier sehen Sie unseren Standort auf einer Karte von Google Maps. Beim Laden werden Daten wie Ihre IP-Adresse an Google übertragen. Mehr in der": "Here you can see our location on a Google Maps map. When it loads, data such as your IP address is transmitted to Google. More in the",
   "Karte laden": "Load map",
 
@@ -261,7 +261,7 @@
   "Quelle Bilder: Unsplash+": "Image source: Unsplash+",
 
   /* ---- 404-Seite ---- */
-  "Seite nicht gefunden (404) | ECS GmbH": "Page not found (404) | ECS GmbH",
+  "Seite nicht gefunden (404) | ECS Exclusive Commerce Services GmbH": "Page not found (404) | ECS Exclusive Commerce Services GmbH",
   "Fehler 404": "Error 404",
   "Seite nicht gefunden.": "Page not found.",
   "Die aufgerufene Seite gibt es nicht oder nicht mehr. Vielleicht hilft Ihnen eine dieser Seiten weiter.": "The page you requested does not exist or is no longer available. One of these pages may help you.",
@@ -271,13 +271,13 @@
   "Häufige Fragen": "Frequently asked questions",
 
   /* ---- Phase 3: Titel und Überschriften ---- */
-  "Nutzfahrzeug Ankauf & Verkauf bei Hannover | ECS GmbH": "Commercial vehicles bought & sold near Hanover | ECS GmbH",
+  "Nutzfahrzeug Ankauf & Verkauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Commercial vehicles bought & sold near Hanover | ECS Exclusive Commerce Services GmbH",
   "Über uns: ECS Exclusive Commerce Services GmbH aus der Region Hannover": "About us: ECS Exclusive Commerce Services GmbH from the Hanover region",
-  "Gebrauchte Nutzfahrzeuge kaufen: Bestand | ECS GmbH": "Buy used commercial vehicles: stock | ECS GmbH",
-  "So arbeiten wir: Ankauf, Verkauf, Export | ECS GmbH": "How we work: buying, selling, export | ECS GmbH",
-  "Nutzfahrzeug Export inkl. Verzollung | ECS GmbH": "Commercial vehicle export incl. customs | ECS GmbH",
-  "Kontakt: Fahrzeug anbieten oder anfragen | ECS GmbH": "Contact: offer or request a vehicle | ECS GmbH",
-  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS GmbH": "FAQ on selling commercial vehicles and export | ECS GmbH",
+  "Gebrauchte Nutzfahrzeuge kaufen: Bestand | ECS Exclusive Commerce Services GmbH": "Buy used commercial vehicles: stock | ECS Exclusive Commerce Services GmbH",
+  "So arbeiten wir: Ankauf, Verkauf, Export | ECS Exclusive Commerce Services GmbH": "How we work: buying, selling, export | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug Export inkl. Verzollung | ECS Exclusive Commerce Services GmbH": "Commercial vehicle export incl. customs | ECS Exclusive Commerce Services GmbH",
+  "Kontakt: Fahrzeug anbieten oder anfragen | ECS Exclusive Commerce Services GmbH": "Contact: offer or request a vehicle | ECS Exclusive Commerce Services GmbH",
+  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS Exclusive Commerce Services GmbH": "FAQ on selling commercial vehicles and export | ECS Exclusive Commerce Services GmbH",
   "Ankauf und Verkauf von Nutzfahrzeugen": "buying and selling commercial vehicles",
   "Gebrauchte Nutzfahrzeuge im Bestand": "Used commercial vehicles in stock",
 
@@ -290,7 +290,7 @@
   "Bau- und Kommunalfahrzeuge": "Construction and municipal vehicles",
   "Fuhrpark verkaufen": "Sell your fleet",
   "Fuhrpark gebrauchter Koffer-LKW, vorne ein Mercedes-Benz Atego 1522": "Fleet of used box trucks, with a Mercedes-Benz Atego 1522 in front",
-  "Baufahrzeug und Kommunalfahrzeug verkaufen | ECS GmbH": "Sell construction and municipal vehicles | ECS GmbH",
+  "Baufahrzeug und Kommunalfahrzeug verkaufen | ECS Exclusive Commerce Services GmbH": "Sell construction and municipal vehicles | ECS Exclusive Commerce Services GmbH",
   "Ankauf Bau- und Kommunalfahrzeuge": "Buying construction and municipal vehicles",
   "Bau- und Kommunalfahrzeuge verkaufen": "Sell construction and municipal vehicles",
   "Kipper, Betonmischer, Unimog oder Winterdienstfahrzeug: Wir kaufen Fahrzeuge von Bauunternehmen, Kommunen und Dienstleistern an – mit Bewertung der Aufbauten, klarer Zahlung und Abholung durch unsere Fahrer.": "Tipper, concrete mixer, Unimog or winter service vehicle: we buy vehicles from construction companies, municipalities and service providers – with a valuation of the bodies, clear payment and collection by our own drivers.",
@@ -424,7 +424,7 @@
   "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "In our stock you will see the net price and the gross price including 19 % VAT for every vehicle with a price.",
   "Weiterlesen": "Read more",
   "Ankauf nach Fahrzeugart": "Selling by vehicle type",
-  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS GmbH": "Sell your fleet: company vehicles as a package | ECS GmbH",
+  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "Sell your fleet: company vehicles as a package | ECS Exclusive Commerce Services GmbH",
   "Ankauf Fuhrpark": "Buying fleets",
   "Sie möchten mehrere Firmenfahrzeuge oder einen ganzen Fuhrpark abgeben? Wir übernehmen Flotten in einem Paket – mit einer Bewertung für alle Fahrzeuge, einem Vertrag und einer Abholung nach Ihrem Zeitplan.": "Do you want to sell several company vehicles or an entire fleet? We take over fleets as one package – with one valuation for all vehicles, one contract and collection according to your schedule.",
   "Für Unternehmen": "For companies",
@@ -473,7 +473,7 @@
   "Ja. Unsere Fahrer holen die Fahrzeuge an Ihren verschiedenen Standorten ab, deutschlandweit und auf Wunsch auch im Ausland.": "Yes. Our drivers collect the vehicles from your different locations, throughout Germany and on request abroad as well.",
   "Wer ist mein Ansprechpartner?": "Who is my contact?",
   "Sie haben während des gesamten Verkaufs einen festen Ansprechpartner, telefonisch und per WhatsApp unter +49 1514 0315387.": "You have a dedicated contact throughout the entire sale, by phone and WhatsApp on +49 1514 0315387.",
-  "Linienbus verkaufen: Stadt- und Überlandbus | ECS GmbH": "Sell a city bus: city and intercity buses | ECS GmbH",
+  "Linienbus verkaufen: Stadt- und Überlandbus | ECS Exclusive Commerce Services GmbH": "Sell a city bus: city and intercity buses | ECS Exclusive Commerce Services GmbH",
   "Ankauf Linienbusse": "Buying city buses",
   "Ihre Linienbusse werden ausgemustert, weil eine Konzession endet oder neue Fahrzeuge kommen? Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an – einzeln oder als ganze Serie.": "Your city buses are being retired because a concession is ending or new vehicles are arriving? We buy city, articulated and intercity buses from transport companies – individually or as an entire series.",
   "Linienbusse, die wir ankaufen": "City buses we buy",
@@ -515,7 +515,7 @@
   "Ja, wenn wir es so vereinbaren. Wir planen die Abholung in Etappen, damit Ihr Betrieb weiterläuft.": "Yes, if we agree on it. We plan the collection in stages so that your operations continue.",
   "Holen Sie die Busse selbst ab?": "Do you collect the buses yourselves?",
   "Ja. Unsere eigenen Fahrer holen die Fahrzeuge deutschlandweit ab und auf Wunsch auch im Ausland.": "Yes. Our own drivers collect the vehicles throughout Germany and on request abroad as well.",
-  "LKW verkaufen: Ankauf von LKW und Sattelzug | ECS GmbH": "Sell a truck: we buy trucks and tractor units | ECS GmbH",
+  "LKW verkaufen: Ankauf von LKW und Sattelzug | ECS Exclusive Commerce Services GmbH": "Sell a truck: we buy trucks and tractor units | ECS Exclusive Commerce Services GmbH",
   "Ankauf LKW": "Buying trucks",
   "LKW und Sattelzugmaschinen, die wir ankaufen": "Trucks and tractor units we buy",
   "Wir kaufen LKW aller Gewichtsklassen und Aufbauarten an: Sattelzugmaschinen, Pritschen- und Planen-LKW, Koffer- und Kühlkoffer-Fahrzeuge, Kipper, Fahrgestelle sowie LKW mit Ladekran oder Ladebordwand.": "We buy trucks of all weight classes and body types: tractor units, flatbed and curtainsider trucks, box and refrigerated box vehicles, tippers, chassis as well as trucks with loader crane or tail lift.",
@@ -558,7 +558,7 @@
   "Kaufen Sie LKW aus Österreich, der Schweiz und Tschechien an?": "Do you buy trucks from Austria, Switzerland and the Czech Republic?",
   "Ja. Neben Deutschland kaufen wir auch in Österreich, der Schweiz und Tschechien an.": "Yes. Besides Germany, we also buy in Austria, Switzerland and the Czech Republic.",
   "LKW-Export und Verzollung": "Truck export and customs clearance",
-  "Reisebus verkaufen: schnell und direkt | ECS GmbH": "Sell a coach: fast and direct | ECS GmbH",
+  "Reisebus verkaufen: schnell und direkt | ECS Exclusive Commerce Services GmbH": "Sell a coach: fast and direct | ECS Exclusive Commerce Services GmbH",
   "Ankauf Reisebusse": "Buying coaches",
   "Sie möchten einen Reisebus oder mehrere Busse verkaufen? Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an – mit schneller Bewertung, klarer Zahlung und Abholung durch unsere eigenen Fahrer.": "Do you want to sell a coach or several buses? We buy used coaches directly from bus companies – with a fast valuation, clear payment and collection by our own drivers.",
   "Welche Reisebusse wir ankaufen": "Which coaches we buy",
@@ -597,7 +597,7 @@
   "Aus welchen Ländern kaufen Sie Reisebusse an?": "Which countries do you buy coaches from?",
   "Wir kaufen Reisebusse in Deutschland, Österreich, der Schweiz und Tschechien an.": "We buy coaches in Germany, Austria, Switzerland and the Czech Republic.",
   "Nein. Bewertung und Angebot sind für Sie unverbindlich. Verbindlich wird der Verkauf erst mit dem unterschriebenen Kaufvertrag.": "No. Valuation and offer are non-binding for you. The sale only becomes binding with the signed purchase contract.",
-  "Transporter verkaufen: Sprinter, Crafter, Transit | ECS GmbH": "Sell a van: Sprinter, Crafter, Transit | ECS GmbH",
+  "Transporter verkaufen: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Sell a van: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Ankauf Transporter": "Buying vans",
   "Ob einzelner Kastenwagen oder mehrere Fahrzeuge aus Ihrem Betrieb: Wir kaufen Transporter wie Mercedes-Benz Sprinter, VW Crafter und Ford Transit von Unternehmen an – unkompliziert und mit Abholung durch unsere Fahrer.": "Whether a single panel van or several vehicles from your business: we buy vans such as the Mercedes-Benz Sprinter, VW Crafter and Ford Transit from companies – uncomplicated and with collection by our drivers.",
   "Transporter und Kastenwagen, die wir ankaufen": "Vans and panel vans we buy",
@@ -637,7 +637,7 @@
   "In den meisten Fällen noch am selben Tag, sobald uns die wichtigsten Daten und einige Fotos vorliegen.": "In most cases on the same day, as soon as we have the key details and a few photos.",
   "Muss ich den Transporter selbst bringen?": "Do I have to bring the van myself?",
   "Nein. Unsere eigenen Fahrer holen ihn an Ihrem Standort ab.": "No. Our own drivers collect it from your location.",
-  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS GmbH": "Process: how to sell your commercial vehicle | ECS GmbH",
+  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS Exclusive Commerce Services GmbH": "Process: how to sell your commercial vehicle | ECS Exclusive Commerce Services GmbH",
   "So verkaufen Sie": "How to sell",
   "Ihr Nutzfahrzeug.": "your commercial vehicle.",
   "Fünf Schritte vom ersten Anruf bis zur Abholung – für einzelne Fahrzeuge genauso wie für ganze Flotten. Sie haben dabei einen festen Ansprechpartner.": "Five steps from the first call to collection – for single vehicles just as for entire fleets. You have a dedicated contact throughout.",
@@ -776,27 +776,27 @@
   "Standortkarte von Google Maps auf der Kontaktseite.": "Location map from Google Maps on the contact page.",
 
   /* ---- Keyword-Optimierung Ankaufseiten (09.10.2026) ---- */
-  "LKW verkaufen & LKW Ankauf bei Hannover | ECS GmbH": "Sell a truck – truck buying near Hanover | ECS GmbH",
+  "LKW verkaufen & LKW Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Sell a truck – truck buying near Hanover | ECS Exclusive Commerce Services GmbH",
   "LKW Ankauf": "Truck buying",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition.": "Our truck buying is based near Hanover. From here we buy trucks in Hanover, throughout Lower Saxony and all over Germany, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company.",
   "Was muss ich beachten, wenn ich meinen LKW verkaufe?": "What do I need to consider when selling my truck?",
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "Have the registration certificate parts I and II, all keys and the inspection reports ready. Before handover, deregister the toll device, download the tachograph data and block fuel cards and telematics. You will find the detailed checklist further up on this page.",
   "Kaufen Sie LKW auch für den Export an?": "Do you also buy trucks for export?",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "Yes. We buy, sell and export commercial vehicles – including to Europe, Asia and Africa. Nothing changes for you: you sell to us in Germany, and we take care of export documents, customs clearance and transport.",
-  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS GmbH": "Sell a coach – bus buying near Hanover | ECS GmbH",
+  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Sell a coach – bus buying near Hanover | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "Bus buying",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "Our bus buying is based near Hanover. We buy coaches throughout Germany, in Austria, Switzerland and the Czech Republic. Whether you are selling a single bus or reducing your fleet: we take over single vehicles just as we take several coaches at once.",
   "Kaufen Sie Busse auch für den Export an?": "Do you also buy buses for export?",
-  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS GmbH": "Sell a city bus – bus buying for transport operators | ECS GmbH",
+  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "Sell a city bus – bus buying for transport operators | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "City bus buying",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "We work with public transport operators, private bus companies operating on behalf of public authorities and companies with their own staff transport. From our base near Hanover we buy throughout Germany, in Austria, Switzerland and the Czech Republic.",
-  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS GmbH": "Van buying: Sprinter, Crafter, Transit | ECS GmbH",
+  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Van buying: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "Van buying",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Our van buying is based near Hanover. We buy throughout Germany, in Austria, Switzerland and the Czech Republic. With several vans we are happy to value all vehicles together.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "Do you also buy a Mercedes Sprinter?",
   "Ja. Den Mercedes-Benz Sprinter kaufen wir zum Beispiel als Kastenwagen, Pritsche, Doppelkabine, Koffer oder Kühlfahrzeug an. Dasselbe gilt für VW Crafter, Ford Transit und Iveco Daily.": "Yes. We buy the Mercedes-Benz Sprinter, for example as a panel van, dropside, double cab, box body or refrigerated vehicle. The same applies to the VW Crafter, Ford Transit and Iveco Daily.",
   "Kaufen Sie Transporter auch für den Export an?": "Do you also buy vans for export?",
-  "Kipper, Unimog & Kommunalfahrzeuge verkaufen | ECS GmbH": "Sell tippers, Unimogs & municipal vehicles | ECS GmbH",
+  "Kipper, Unimog & Kommunalfahrzeuge verkaufen | ECS Exclusive Commerce Services GmbH": "Sell tippers, Unimogs & municipal vehicles | ECS Exclusive Commerce Services GmbH",
   "Bei diesen Fahrzeugen macht der Aufbau oft einen großen Teil des Werts aus. Deshalb schauen wir nicht nur auf das Fahrgestell, sondern auch auf Hersteller, Zustand und Betriebsstunden von Kran, Mischtrommel, Kehraufbau oder Streuer. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "With these vehicles the body often accounts for a large part of the value. That is why we look not only at the chassis but also at the manufacturer, condition and operating hours of the crane, mixer drum, sweeper body or spreader. From our base near Hanover we buy throughout Germany, in Austria, Switzerland and the Czech Republic.",
   "Typische Anlässe sind die Erneuerung einer Flotte, die Umstellung auf neue Antriebe, die Verkleinerung eines Standorts oder die Aufgabe eines Geschäftsbereichs. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "Typical reasons are fleet renewal, the switch to new drive systems, downsizing a site or giving up a line of business. From our base near Hanover we buy throughout Germany, in Austria, Switzerland and the Czech Republic.",
 
@@ -806,14 +806,14 @@
   /* ---- Unsere Arbeit ---- */
   /* ---- Fotos Ankaufseiten und Export ---- */
   /* ---- Keyword-Runde 25.10.2026 ---- */
-  "Nutzfahrzeug Export: Busexport & LKW Export | ECS GmbH": "Commercial vehicle export: bus & truck export | ECS GmbH",
-  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS GmbH": "Used commercial vehicles for sale: buses, trucks, Sprinter | ECS GmbH",
+  "Nutzfahrzeug Export: Busexport & LKW Export | ECS Exclusive Commerce Services GmbH": "Commercial vehicle export: bus & truck export | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS Exclusive Commerce Services GmbH": "Used commercial vehicles for sale: buses, trucks, Sprinter | ECS Exclusive Commerce Services GmbH",
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "As a commercial vehicle dealer from the Hanover region, we sell used coaches, city buses, trucks, tractor units and vans, also for export. Call us today. Our team will be happy to help you find the right vehicle or sell your current fleet. We also accept your vehicle as a trade-in.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Commercial vehicle trading, buying & export near Hanover",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit über 250 Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "We are based in the Hanover region, Lower Saxony. From here we work with over 250 partners and handle commercial vehicle trading, import and export throughout Europe and beyond.",
 
   /* ---- Ablauf-Fotos ---- */
-  "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS GmbH": "Black MAN TGX tractor unit in the ECS GmbH yard",
+  "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Black MAN TGX tractor unit in the ECS Exclusive Commerce Services GmbH yard",
   "Schwarzer Mercedes-Benz Actros mit Planenaufbau auf dem Hof": "Black Mercedes-Benz Actros with curtainside body in the yard",
   /* ---- Erklärfilm (Startseite, Unsere Arbeit) ---- */
   "Erklärfilm": "Explainer video",
@@ -835,7 +835,7 @@
   "mobile.de Bewertung": "mobile.de review",
 
   /* ---- Export EU und Export Drittland ---- */
-  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS GmbH": "Commercial vehicle export to the EU: documents & process | ECS GmbH",
+  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS Exclusive Commerce Services GmbH": "Commercial vehicle export to the EU: documents & process | ECS Exclusive Commerce Services GmbH",
   "Export im Überblick": "Export overview",
   "Export in die EU": "Export to the EU",
   "Export in Drittländer": "Export to non-EU countries",
@@ -892,7 +892,7 @@
   "Was passiert, wenn Unterlagen fehlen?": "What happens if documents are missing?",
   "Fehlen Nachweise über die Unternehmereigenschaft oder die Vertretungsbefugnis, erheben wir eine Kaution. Sie wird erstattet, sobald Sie die Unterlagen nachreichen.": "If proof of business status or of the authority to represent is missing, we charge a deposit. It is refunded as soon as you submit the documents.",
   "Weitere Seiten zum Export": "More pages about export",
-  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS GmbH": "Commercial vehicle export to non-EU countries: export & customs | ECS GmbH",
+  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS Exclusive Commerce Services GmbH": "Commercial vehicle export to non-EU countries: export & customs | ECS Exclusive Commerce Services GmbH",
   "Export Drittland": "Export non-EU",
   "Nutzfahrzeug Export in Drittländer": "Commercial vehicle export to non-EU countries",
   "Ihr Bus, LKW oder Transporter soll in ein Land außerhalb der EU? Die ECS Exclusive Commerce Services GmbH bei Hannover übernimmt Ausfuhrpapiere und Zollabwicklung in Deutschland, von der Ausfuhranmeldung bis zum Ausgangsvermerk.": "Is your bus, truck or van going to a country outside the EU? ECS Exclusive Commerce Services GmbH near Hanover handles export papers and customs clearance in Germany, from the export declaration to the exit endorsement.",
@@ -946,7 +946,7 @@
   "Fahrzeugtypen": "Vehicle types",
   "Aktuellen Bestand ansehen": "View current stock",
   "Mercedes-Benz Actros": "Mercedes-Benz Actros",
-  "Gebrauchte LKW, Busse und Transporter kaufen | ECS GmbH": "Buy used trucks, buses and vans | ECS GmbH",
+  "Gebrauchte LKW, Busse und Transporter kaufen | ECS Exclusive Commerce Services GmbH": "Buy used trucks, buses and vans | ECS Exclusive Commerce Services GmbH",
   "Regelmäßig im Angebot": "Regularly on offer",
   "Gebrauchte LKW, Busse und Transporter": "Used trucks, buses and vans",
   "Verteiler-LKW, Sattelzugmaschinen, Kipper, Auflieger, Transporter, Busse und Radlader: Diese Fahrzeuge verkaufen wir immer wieder. Was gerade auf dem Hof bei Hannover steht, zeigt der aktuelle Bestand.": "Distribution trucks, tractor units, tippers, semi-trailers, vans, buses and wheel loaders: these are the vehicles we sell again and again. What is currently on our yard near Hanover is shown in our current stock.",
@@ -975,10 +975,10 @@
   "Kann ich mein altes Fahrzeug in Zahlung geben?": "Can I trade in my old vehicle?",
   "Ja, eine Inzahlungnahme ist möglich. Wir bewerten Ihr Fahrzeug und verrechnen den Wert mit dem Kaufpreis.": "Yes, a trade-in is possible. We value your vehicle and offset its value against the purchase price.",
   "Weitere Seiten zu unseren Fahrzeugen": "More pages about our vehicles",
-  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS GmbH": "Commercial vehicle purchase: trucks, buses, construction machinery | ECS GmbH",
+  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Commercial vehicle purchase: trucks, buses, construction machinery | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeug Ankauf": "Commercial vehicle purchase",
   "Wir kaufen Nutzfahrzeuge an": "We buy commercial vehicles",
-  "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Die ECS GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an. Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Trucks, buses, vans, concrete mixers, concrete pumps, construction machinery or an entire fleet: ECS GmbH from the Hanover region buys used commercial vehicles. We assess, make a clear offer and collect the vehicle.",
+  "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an. Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Trucks, buses, vans, concrete mixers, concrete pumps, construction machinery or an entire fleet: ECS Exclusive Commerce Services GmbH from the Hanover region buys used commercial vehicles. We assess, make a clear offer and collect the vehicle.",
   "Unser Ankauf": "Our purchasing",
   "Vom Transporter bis zur Betonpumpe": "From vans to concrete pumps",
   "Alles, was wir regelmäßig verkaufen, kaufen wir auch an: Verteiler-LKW, Sattelzugmaschinen, Kipper, Auflieger, Transporter und Reisebusse. Dazu kommen Linienbusse, Kommunal- und Sonderfahrzeuge, Betonmischer, Betonpumpen und Baumaschinen.": "Everything we sell regularly, we also buy: distribution trucks, tractor units, tippers, semi-trailers, vans and coaches. On top of that come city buses, municipal and special-purpose vehicles, concrete mixers, concrete pumps and construction machinery.",
@@ -1047,7 +1047,7 @@
   "Kipper, Betonmischer, Unimog oder Winterdienstfahrzeug: Wir bewerten auch die Aufbauten, zahlen klar und holen das Fahrzeug mit unseren Fahrern ab.": "Tipper, concrete mixer, Unimog or winter service vehicle: we also value the bodies, pay clearly and collect the vehicle with our drivers.",
   "Wir übernehmen ganze Flotten in einem Paket.": "We take over entire fleets in one package.",
   "Sie möchten mehrere Firmenfahrzeuge oder einen ganzen Fuhrpark abgeben? Sie bekommen eine Bewertung für alle Fahrzeuge, einen Vertrag und eine Abholung nach Ihrem Zeitplan.": "Do you want to hand over several company vehicles or an entire fleet? You get one valuation for all vehicles, one contract and collection on your schedule.",
-  "Die ECS GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an.": "ECS GmbH from the Hanover region buys used commercial vehicles.",
+  "Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an.": "ECS Exclusive Commerce Services GmbH from the Hanover region buys used commercial vehicles.",
   "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Trucks, buses, vans, concrete mixers, concrete pumps, construction machinery or an entire fleet: we value, make a clear offer and collect the vehicle.",
   "Diese Fahrzeuge verkaufen wir immer wieder.": "These are the vehicles we sell again and again.",
   "Als Nutzfahrzeughändler aus der Region Hannover helfen wir Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich. Rufen Sie uns noch heute an.": "As a commercial vehicle dealer from the Hanover region, we are happy to help you find the right vehicle or sell your current fleet. A trade-in of your vehicle is also possible. Call us today.",
@@ -1189,7 +1189,7 @@
   "Blog": "Blog",
   "Bereiche": "Areas",
   "An": "To",
-  "Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export | Blog der ECS GmbH": "Commercial vehicle guide: buying, selling, export | ECS GmbH Blog",
+  "Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export | Blog der ECS Exclusive Commerce Services GmbH": "Commercial vehicle guide: buying, selling, export | ECS Exclusive Commerce Services GmbH Blog",
   "Blog rund um Nutzfahrzeuge": "Blog about commercial vehicles",
   "Wissen zu Ankauf, Verkauf und Export von Nutzfahrzeugen.": "Know-how on buying, selling and exporting commercial vehicles.",
   "Hier schreiben wir über das, was uns jeden Tag beschäftigt: worauf es beim Verkauf eines LKW oder Busses ankommt, wie ein Export in die EU oder in Drittländer abläuft und was sich im Nutzfahrzeughandel tut – aus über 30 Jahren Erfahrung.": "Here we write about what keeps us busy every day: what matters when selling a truck or bus, how an export to the EU or to non-EU countries works and what is happening in commercial vehicle trading – based on more than 30 years of experience.",
@@ -1205,10 +1205,10 @@
   "Frage stellen": "Ask a question",
   /* ---- Busfotos (01.11.2026) ---- */
   /* ---- Kontakt: neues Hof-Foto (01.11.2026) ---- */
-  "Weiße Koffer-LKW in einer Reihe auf dem Hof der ECS GmbH bei Hannover": "White box trucks lined up in the yard of ECS GmbH near Hanover",
+  "Weiße Koffer-LKW in einer Reihe auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "White box trucks lined up in the yard of ECS Exclusive Commerce Services GmbH near Hanover",
 
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
-  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS GmbH": "Commercial vehicles in everyday life: why nothing runs without trucks and buses | ECS GmbH",
+  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS Exclusive Commerce Services GmbH": "Commercial vehicles in everyday life: why nothing runs without trucks and buses | ECS Exclusive Commerce Services GmbH",
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
 
   /* ---- Ankauf: Abschluss ohne Zahlungsart (01.11.2026) ---- */
@@ -1219,46 +1219,46 @@
 
   /* ---- Unsere Arbeit: Bewertung mit Antos-Foto (01.11.2026) ---- */
   /* ---- Blog: Actros MP1 bis MP5 (01.11.2026) ---- */
-  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS GmbH": "Actros MP1 to MP5: Model Years and Differences | ECS GmbH",
+  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH": "Actros MP1 to MP5: Model Years and Differences | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Atego ---- */
-  "Mercedes Atego: Generationen, Typen und Maut | ECS GmbH": "Mercedes Atego: Generations, Models and Toll | ECS GmbH",
+  "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "Mercedes Atego: Generations, Models and Toll | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS GmbH": "MAN 12-tonne truck: TGL and TGM at a glance | ECS GmbH",
+  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12-tonne truck: TGL and TGM at a glance | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS GmbH": "Truck buying near Hanover: sell your truck, also for export | ECS GmbH",
+  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Truck buying near Hanover: sell your truck, also for export | ECS Exclusive Commerce Services GmbH",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Our truck buying is based near Hanover. From here we buy trucks in Hanover, throughout Lower Saxony and all over Germany, from Hamburg and Bremen via North Rhine-Westphalia to Bavaria and Berlin, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company. Because we export ourselves, we also buy trucks for export.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Our van buying is based near Hanover. We buy throughout Germany, from Hamburg and Berlin to North Rhine-Westphalia and Bavaria, as well as in Austria, Switzerland and the Czech Republic. We also buy vans for export. With several vans we are happy to value all vehicles together.",
-  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS GmbH": "Buying construction machinery & municipal vehicles: tippers, Unimog | ECS GmbH",
+  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Buying construction machinery & municipal vehicles: tippers, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "From the construction sector we buy, among others, tippers and three-way tippers, concrete mixers, hook-lift trucks, skip loaders, trucks with loader cranes and low-loader tractor units. We also buy construction machinery such as excavators and wheel loaders, including for export.",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse und Omnibusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal. Auch wenn Sie Ihr Busunternehmen aufgeben, kaufen wir alle Busse in einem Paket an.": "Our bus buying is based near Hanover. We buy coaches and omnibuses throughout Germany, in Austria, Switzerland and the Czech Republic. Whether you are selling a single bus or reducing your fleet: we take over single vehicles just as we take several coaches at once. Even if you are closing down your bus company, we buy all buses in one package.",
   "Unser Einkauf ist in allen 16 Bundesländern unterwegs. Ob Ihr Fahrzeug in Hamburg, Berlin, NRW, Stuttgart, München oder auf dem Land steht: Wir bewerten es, machen Ihnen ein klares Angebot und holen es bei Ihnen ab.": "Our purchasing team operates in all 16 federal states. Whether your vehicle is in Hamburg, Berlin, North Rhine-Westphalia, Stuttgart, Munich or in the countryside: we assess it, make you a clear offer and collect it from you.",
 
   /* ---- Blog: Arocs oder Actros, Mercedes Antos ---- */
-  "Arocs oder Actros: Was ist der Unterschied? | ECS GmbH": "Arocs or Actros: What Is the Difference? | ECS GmbH",
-  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS GmbH": "Mercedes Antos: Models, Cabs, Differences | ECS GmbH",
+  "Arocs oder Actros: Was ist der Unterschied? | ECS Exclusive Commerce Services GmbH": "Arocs or Actros: What Is the Difference? | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "Mercedes Antos: Models, Cabs, Differences | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS GmbH": "Volvo Tractor Units: FH, FH16, FM and Generations | ECS GmbH",
+  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "Volvo Tractor Units: FH, FH16, FM and Generations | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
-  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS GmbH": "Truck Queues at Kapıkule and Kapitan Andreevo: Causes and Current Situation | ECS GmbH",
+  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "Truck Queues at Kapıkule and Kapitan Andreevo: Causes and Current Situation | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Sprinter 519 Bus (05.11.2026) ---- */
-  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS GmbH": "Mercedes Sprinter 519 Bus: Models, Driving Licence, Tempo 100 | ECS GmbH",
+  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH": "Mercedes Sprinter 519 Bus: Models, Driving Licence, Tempo 100 | ECS Exclusive Commerce Services GmbH",
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "Brown Mercedes-Benz Sprinter 519 CDI minibus of the W906 series with high roof and dark tinted side windows, side view in front of a hall",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS GmbH": "City Bus, Intercity Bus or Coach: The Differences | ECS GmbH",
-  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS GmbH": "Selling a Fleet as a Package: Sell Your Company Vehicles | ECS GmbH",
-  "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS GmbH": "White three-axle Volvo coach with open front door and a second door in the middle in the yard of ECS GmbH",
+  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "City Bus, Intercity Bus or Coach: The Differences | ECS Exclusive Commerce Services GmbH",
+  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "Selling a Fleet as a Package: Sell Your Company Vehicles | ECS Exclusive Commerce Services GmbH",
+  "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "White three-axle Volvo coach with open front door and a second door in the middle in the yard of ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Fahrzeugklassen Nutzfahrzeuge (06.11.2026) ---- */
-  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS GmbH": "Euro Standards for Trucks and Buses: Euro 3 to Euro 6 Explained | ECS GmbH",
+  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS Exclusive Commerce Services GmbH": "Euro Standards for Trucks and Buses: Euro 3 to Euro 6 Explained | ECS Exclusive Commerce Services GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus und grüner Umweltplakette an der Windschutzscheibe, schräg von vorne": "Black MAN TGX 18.500 tractor unit with high cab and green emissions sticker on the windscreen, front three-quarter view",
-  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS GmbH": "Vehicle Categories N1, N2, N3, M2, M3: Commercial Vehicles Explained | ECS GmbH",
+  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH": "Vehicle Categories N1, N2, N3, M2, M3: Commercial Vehicles Explained | ECS Exclusive Commerce Services GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus vor einer Gewerbehalle, ein LKW der Fahrzeugklasse N3": "Black MAN TGX 18.500 tractor unit with high cab in front of a commercial building, a truck of vehicle category N3",
 
   /* ---- Blog: Alt-Texte Titelbilder (05.11.2026) ---- */
@@ -1268,16 +1268,16 @@
   "Weißer MAN TGL 12-Tonner mit Kofferaufbau und kurzem Fahrerhaus von vorne auf einem Hof": "White MAN TGL 12-tonne box truck with short cab, front view in a yard",
   "Blauer Mercedes-Benz Antos 1836 Verteiler-LKW mit Planenaufbau von schräg vorne, Antos-Schriftzug am Kühlergrill": "Blue Mercedes-Benz Antos 1836 distribution truck with curtainsider body, front three-quarter view, Antos lettering on the grille",
   "Roter Mercedes-Benz Atego Kipper der aktuellen Generation im Schnee auf einem gepflasterten Hof": "Red current-generation Mercedes-Benz Atego tipper in the snow in a paved yard",
-  "Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS GmbH bei Hannover": "White Mercedes-Benz Atego box-body distribution truck in the yard of ECS GmbH near Hanover",
+  "Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "White Mercedes-Benz Atego box-body distribution truck in the yard of ECS Exclusive Commerce Services GmbH near Hanover",
   "Weiße Volvo FH Sattelzugmaschine 4x2 der Generation ab 2020 mit hohem Fahrerhaus im Gewerbegebiet": "White Volvo FH 4x2 tractor unit of the 2020+ generation with high cab in an industrial area",
 
   /* ---- Alt-Texte Seiten (05.11.2026) ---- */
-  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Black Mercedes-Benz Actros tractor unit at a mountain lake – ECS GmbH, purchase and export of used commercial vehicles",
-  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "White Mercedes-Benz Actros tractor unit at a mountain lake – ECS GmbH, purchase and export of used commercial vehicles",
-  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS GmbH bei Hannover": "Black Mercedes-Benz Actros tractor unit at a mountain lake – contact ECS GmbH near Hanover",
-  "Erklärfilm der ECS GmbH: Wir kaufen Linienbusse, LKW, Sattelzüge und Transporter direkt von Unternehmen": "ECS GmbH explainer video: we buy city buses, trucks, semi-trailer trucks and vans directly from companies",
+  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS Exclusive Commerce Services GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Black Mercedes-Benz Actros tractor unit at a mountain lake – ECS Exclusive Commerce Services GmbH, purchase and export of used commercial vehicles",
+  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS Exclusive Commerce Services GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "White Mercedes-Benz Actros tractor unit at a mountain lake – ECS Exclusive Commerce Services GmbH, purchase and export of used commercial vehicles",
+  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS Exclusive Commerce Services GmbH bei Hannover": "Black Mercedes-Benz Actros tractor unit at a mountain lake – contact ECS Exclusive Commerce Services GmbH near Hanover",
+  "Erklärfilm der ECS Exclusive Commerce Services GmbH: Wir kaufen Linienbusse, LKW, Sattelzüge und Transporter direkt von Unternehmen": "ECS Exclusive Commerce Services GmbH explainer video: we buy city buses, trucks, semi-trailer trucks and vans directly from companies",
   "Gebrauchter Mercedes-Benz Atego 818 Verteiler-LKW mit Kofferaufbau in der 7,5-Tonnen-Klasse": "Used Mercedes-Benz Atego 818 distribution truck with box body in the 7.5-tonne class",
-  "Mercedes-Benz Atego 818 mit Kofferaufbau vor einer Gewerbehalle – Nutzfahrzeughandel der ECS GmbH bei Hannover": "Mercedes-Benz Atego 818 with box body in front of a commercial hall – ECS GmbH commercial vehicle trading near Hanover",
+  "Mercedes-Benz Atego 818 mit Kofferaufbau vor einer Gewerbehalle – Nutzfahrzeughandel der ECS Exclusive Commerce Services GmbH bei Hannover": "Mercedes-Benz Atego 818 with box body in front of a commercial hall – ECS Exclusive Commerce Services GmbH commercial vehicle trading near Hanover",
   "Gebrauchter Mercedes-Benz Arocs Dreiachs-Kipper mit angehobener Stahlmulde, ein typisches Baufahrzeug im Ankauf": "Used Mercedes-Benz Arocs three-axle tipper with raised steel body, a typical construction vehicle we buy",
   "Gebrauchter grüner MAN TGM Absetzkipper im Schnee, ein typisches Kommunalfahrzeug im Ankauf": "Used green MAN TGM skip loader in the snow, a typical municipal vehicle we buy",
   "Caterpillar 924H Radlader auf einem Tieflader bei der Bewertung für den Ankauf": "Caterpillar 924H wheel loader on a low-loader during the valuation for purchase",
@@ -1285,8 +1285,8 @@
   "Schwarzer Mercedes-Benz Actros MP3 Sattelzugmaschine von vorne für den Export in ein Drittland außerhalb der EU": "Black Mercedes-Benz Actros MP3 tractor unit from the front for export to a non-EU country",
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Red Mercedes-Benz Actros MP4 tractor unit from the front for export to a company in the EU",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "White used Mercedes-Benz Atego 1230 with curtainside body for export to an EU country",
-  "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS GmbH": "Yellow Mercedes-AMG GT in a showroom – worldwide vehicle export by ECS GmbH",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS GmbH bei Hannover vor dem Export": "White Scania R 520 flatbed truck with loading crane and trailer in the ECS GmbH yard near Hanover before export",
+  "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Yellow Mercedes-AMG GT in a showroom – worldwide vehicle export by ECS Exclusive Commerce Services GmbH",
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "White Scania R 520 flatbed truck with loading crane and trailer in the ECS Exclusive Commerce Services GmbH yard near Hanover before export",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Red Mercedes-Benz Actros at handover with all export documents",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "White Mercedes-Benz Actros 1842 tractor unit with large long-haul cab for export",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Red Scania coach in a depot – sell bus fleets and vehicle fleets as a package",
@@ -1308,14 +1308,14 @@
   "Schwarze MAN TGX Sattelzugmaschine bei der Bewertung für den LKW-Ankauf": "Black MAN TGX tractor unit during the valuation for truck purchase",
   "Weißer Mercedes-Benz Actros MP3 im Abendlicht – Ankauf aller Actros-Generationen von MP1 bis MP5": "White Mercedes-Benz Actros MP3 in the evening light – we buy all Actros generations from MP1 to MP5",
   "Gebrauchter Iveco Magelys Reisebus in Weiß, wie wir ihn von Busunternehmen ankaufen": "Used white Iveco Magelys coach, the kind we buy from bus companies",
-  "Weißer dreiachsiger Volvo Reisebus mit geöffneter Tür auf dem Hof der ECS GmbH bei Hannover": "White three-axle Volvo coach with open door in the ECS GmbH yard near Hanover",
+  "Weißer dreiachsiger Volvo Reisebus mit geöffneter Tür auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "White three-axle Volvo coach with open door in the ECS Exclusive Commerce Services GmbH yard near Hanover",
   "Silberner Setra Reisebus bei der Bewertung für den Ankauf": "Silver Setra coach during the valuation for purchase",
   "Weißer Mercedes-Benz Citaro Linienbus bei der Bewertung für den Ankauf": "White Mercedes-Benz Citaro city bus during the valuation for purchase",
   "Schwarze Mercedes-Benz Sprinter bei der Bewertung für den Transporter-Ankauf": "Black Mercedes-Benz Sprinter vans during the valuation for van purchase",
   "Gebrauchte schwarze MAN TGX 18.500 Sattelzugmaschine vor einer Gewerbehalle": "Used black MAN TGX 18.500 tractor unit in front of a commercial hall",
   "Reihe gebrauchter weißer Koffer-LKW von MAN und Mercedes-Benz in der 12-Tonnen-Klasse auf einem Hof": "Row of used white MAN and Mercedes-Benz box trucks in the 12-tonne class in a yard",
   "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau von schräg vorne, ein gebrauchter Verteiler-LKW bei der Fahrzeugbewertung": "Blue Mercedes-Benz Antos 1836 with curtainsider body, front three-quarter view, a used distribution truck during vehicle valuation",
-  "Grüne Mercedes-Benz Arocs 6x4 Sattelzugmaschine – Blog der ECS GmbH rund um LKW, Busse und Nutzfahrzeuge": "Green Mercedes-Benz Arocs 6x4 tractor unit – ECS GmbH blog about trucks, buses and commercial vehicles",
+  "Grüne Mercedes-Benz Arocs 6x4 Sattelzugmaschine – Blog der ECS Exclusive Commerce Services GmbH rund um LKW, Busse und Nutzfahrzeuge": "Green Mercedes-Benz Arocs 6x4 tractor unit – ECS Exclusive Commerce Services GmbH blog about trucks, buses and commercial vehicles",
   /* ---- Startseite: Was uns unterscheidet + Vergleich (07.11.2026) ---- */
   "Warum ECS": "Why ECS",
   "Drei Punkte, die zählen.": "Three points that count.",
@@ -1352,17 +1352,17 @@
   "LKW, Sattelzugmaschinen, Busse und Transporter etablierter Hersteller. Jedes Fahrzeug finden Sie mit allen Bildern und Daten in unserem Bestand.": "Trucks, tractor units, buses and vans from established manufacturers. You can find every vehicle with all photos and data in our stock.",
   "Transport ins Zielland": "Transport to the destination country",
   "Wir liefern nach Europa, Asien, Afrika und in weitere Märkte. Ausfuhrpapiere und Zollabwicklung in Deutschland übernehmen wir komplett.": "We deliver to Europe, Asia, Africa and other markets. We handle export documents and customs clearance in Germany completely.",
-  "ECS GmbH: Die Papiere liegen bereit, Ihr Fahrzeug ist abholbereit.": "ECS GmbH: The documents are ready, your vehicle is ready for collection.",
+  "ECS Exclusive Commerce Services GmbH: Die Papiere liegen bereit, Ihr Fahrzeug ist abholbereit.": "ECS Exclusive Commerce Services GmbH: The documents are ready, your vehicle is ready for collection.",
   "Schnelle Abfertigung": "Fast processing",
   "Kurze Wege und schnelle Entscheidungen: Kaufvertrag und Papiere sind zügig fertig, damit Ihr Fahrzeug schnell bei Ihnen ist.": "Short distances and quick decisions: the purchase contract and documents are ready promptly so that your vehicle reaches you fast.",
   "Ständig „Was ist letzte Preis?“ anhören": "Constantly hearing “What is last price?”",
 
   /* ---- Blog: Ankauf, Inzahlungnahme, Nutzfahrzeug verkaufen ---- */
-  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS GmbH": "Truck Purchase: Process, Value and Reliable Buyers | ECS GmbH",
+  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS Exclusive Commerce Services GmbH": "Truck Purchase: Process, Value and Reliable Buyers | ECS Exclusive Commerce Services GmbH",
   "Blauer Mercedes-Benz Axor mit Pritsche und Ladekran hinter dem Fahrerhaus, ein gebrauchter Dreiachser beim LKW Ankauf, schräg von vorne": "Blue Mercedes-Benz Axor with flatbed and loading crane behind the cab, a used three-axle truck for sale to a truck buyer, front three-quarter view",
-  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS GmbH": "Truck Trade-In: Trading In Your Truck | ECS GmbH",
+  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS Exclusive Commerce Services GmbH": "Truck Trade-In: Trading In Your Truck | ECS Exclusive Commerce Services GmbH",
   "Schwarzer Mercedes-Benz Actros mit Planenaufbau und großem Fahrerhaus, ein gebrauchter LKW für die Inzahlungnahme, schräg von vorne auf einer Straße im Gewerbegebiet": "Black Mercedes-Benz Actros with curtainside body and large cab, a used truck for trade-in, front three-quarter view on a road in an industrial estate",
-  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS GmbH": "Selling a Commercial Vehicle: Options, Duties, Checklist | ECS GmbH",
+  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS Exclusive Commerce Services GmbH": "Selling a Commercial Vehicle: Options, Duties, Checklist | ECS Exclusive Commerce Services GmbH",
   "Weißer MAN TGX Dreiachser mit Pritsche, Ladekran und Pritschen-Anhänger, ein gebrauchtes Nutzfahrzeug vor dem Verkauf auf einem gepflasterten Platz": "White three-axle MAN TGX with flatbed, loading crane and flatbed trailer, a used commercial vehicle before sale on a paved yard",
   "EU-Land": "EU country",
   "Drittland": "Non-EU country",
@@ -1374,7 +1374,7 @@
   "LKW Handel": "Truck trading",
   "Omnibushandel": "Bus and coach trading",
   "Baumaschinenhandel": "Construction machinery trading",
-  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS GmbH": "Construction machinery trading: buying and selling construction machinery | ECS GmbH",
+  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Construction machinery trading: buying and selling construction machinery | ECS Exclusive Commerce Services GmbH",
   "Baumaschinen Händler bei Hannover": "Construction machinery dealer near Hanover",
   "Baumaschinen Ankauf, Verkauf und Export.": "Construction machinery purchase, sale and export.",
   "Gebrauchte Baumaschinen kaufen": "Buy used construction machinery",
@@ -1391,7 +1391,7 @@
   "Häufige Fragen zum Baumaschinenhandel": "Frequently asked questions about construction machinery trading",
   "Weitere Handelsbereiche": "More trading areas",
   "DAF": "DAF",
-  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS GmbH": "Truck trading: truck purchase and truck sales | ECS GmbH",
+  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS Exclusive Commerce Services GmbH": "Truck trading: truck purchase and truck sales | ECS Exclusive Commerce Services GmbH",
   "LKW Händler bei Hannover": "Truck dealer near Hanover",
   "LKW Ankauf, LKW Verkauf und Export.": "Truck purchase, truck sales and export.",
   "LKW Verkauf: gebrauchte LKW kaufen": "Truck sales: buy used trucks",
@@ -1405,7 +1405,7 @@
   "Häufige Fragen zum LKW Handel": "Frequently asked questions about truck trading",
   "Was ist der Unterschied zwischen LKW Ankauf und LKW Verkauf?": "What is the difference between truck purchase and truck sales?",
   "Beim LKW Ankauf verkaufen Sie Ihren LKW an uns. Beim LKW Verkauf kaufen Sie einen gebrauchten LKW aus unserem Bestand. Als LKW Händler bieten wir beides an.": "With truck purchase, you sell your truck to us. With truck sales, you buy a used truck from our stock. As a truck dealer we offer both.",
-  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS GmbH": "Commercial vehicle trading: purchase, sale and export | ECS GmbH",
+  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS Exclusive Commerce Services GmbH": "Commercial vehicle trading: purchase, sale and export | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeughändler bei Hannover": "Commercial vehicle dealer near Hanover",
   "Ankauf, Verkauf und Export gebrauchter Nutzfahrzeuge.": "Purchase, sale and export of used commercial vehicles.",
   "Gebrauchte Nutzfahrzeuge kaufen": "Buy used commercial vehicles",
@@ -1418,8 +1418,8 @@
   "Nutzfahrzeuge für den Export": "Commercial vehicles for export",
   "Häufige Fragen zum Nutzfahrzeughandel": "Frequently asked questions about commercial vehicle trading",
   "Was macht ein Nutzfahrzeughandel?": "What does a commercial vehicle dealer do?",
-  "Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter und Baumaschinen. Die ECS GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.": "A commercial vehicle dealer buys and sells vehicles used for business, such as trucks, buses, vans and construction machinery. ECS GmbH handles purchase, sale and export from a single source.",
-  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS GmbH": "Bus and coach trading: buying and selling buses | ECS GmbH",
+  "Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter und Baumaschinen. Die ECS Exclusive Commerce Services GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.": "A commercial vehicle dealer buys and sells vehicles used for business, such as trucks, buses, vans and construction machinery. ECS Exclusive Commerce Services GmbH handles purchase, sale and export from a single source.",
+  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Bus and coach trading: buying and selling buses | ECS Exclusive Commerce Services GmbH",
   "Bushändler bei Hannover": "Bus dealer near Hanover",
   "Bushandel mit Ankauf, Verkauf und Export.": "Bus trading with purchase, sale and export.",
   "Gebrauchte Busse kaufen": "Buy used buses",
@@ -1437,10 +1437,10 @@
   /* ---- Handel-Seiten: Kaufen-Ausrichtung (15.11.) ---- */
   "Bagger, Radlader, Kipper und Baustellen-LKW sowie Fahrmischer und Autobetonpumpen. Was gerade verfügbar ist, sehen Sie im aktuellen Bestand.": "Excavators, wheel loaders, tippers and construction trucks as well as truck mixers and truck-mounted concrete pumps. What is currently available can be found in our current stock.",
   "Wir kaufen auch an: einzelne Baumaschinen sowie Bau- und Kommunalfahrzeuge.": "We also buy: individual construction machines as well as construction and municipal vehicles.",
-  "Die ECS GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, Betonmischer und Betonpumpen an Bauunternehmen und Händler im In- und Ausland.": "ECS GmbH trades in used construction machinery and construction vehicles. We sell excavators, wheel loaders, tippers, concrete mixers and concrete pumps to construction companies and dealers in Germany and abroad.",
-  "Die ECS GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.": "ECS GmbH trades in used trucks: from 7.5-tonners and tippers to tractor units. We sell them to haulage companies, construction companies and dealers in Germany and abroad.",
-  "Die ECS GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, Transporter und Baumaschinen an Unternehmen im In- und Ausland.": "ECS GmbH is a commercial vehicle dealer near Hanover. We sell used trucks, buses, vans and construction machinery to companies in Germany and abroad.",
-  "Die ECS GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, Linienbusse und Kleinbusse an Busunternehmen und Händler im In- und Ausland.": "ECS GmbH is a bus dealer near Hanover. We sell used coaches, city buses and minibuses to bus companies and dealers in Germany and abroad.",
+  "Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, Betonmischer und Betonpumpen an Bauunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH trades in used construction machinery and construction vehicles. We sell excavators, wheel loaders, tippers, concrete mixers and concrete pumps to construction companies and dealers in Germany and abroad.",
+  "Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH trades in used trucks: from 7.5-tonners and tippers to tractor units. We sell them to haulage companies, construction companies and dealers in Germany and abroad.",
+  "Die ECS Exclusive Commerce Services GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, Transporter und Baumaschinen an Unternehmen im In- und Ausland.": "ECS Exclusive Commerce Services GmbH is a commercial vehicle dealer near Hanover. We sell used trucks, buses, vans and construction machinery to companies in Germany and abroad.",
+  "Die ECS Exclusive Commerce Services GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, Linienbusse und Kleinbusse an Busunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH is a bus dealer near Hanover. We sell used coaches, city buses and minibuses to bus companies and dealers in Germany and abroad.",
   "Sie möchten Ihren LKW verkaufen?": "Would you like to sell your truck?",
   "Sie möchten ein Nutzfahrzeug verkaufen?": "Would you like to sell a commercial vehicle?",
   "Sie möchten eine Baumaschine verkaufen?": "Would you like to sell a construction machine?",
@@ -1455,15 +1455,15 @@
   "Aktuelles": "News",
   "Alle Neuigkeiten": "All news",
   "Aktuelles | Neuigkeiten der ECS Exclusive Commerce Services GmbH zu Nutzfahrzeugen": "News | Commercial vehicle news from ECS Exclusive Commerce Services GmbH",
-  "Neuigkeiten von der ECS GmbH und Meldungen aus dem Nutzfahrzeugmarkt.": "News from ECS GmbH and reports from the commercial vehicle market.",
-  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS GmbH": "Sell your commercial vehicle at the turn of the year 2026/2027: we are buying | ECS GmbH",
-  "Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS GmbH": "Row of white Mercedes-Benz Atego distribution trucks with box bodies on a paved yard, an Atego 1522 in front – vehicle purchasing at the turn of the year at ECS GmbH",
+  "Neuigkeiten von der ECS Exclusive Commerce Services GmbH und Meldungen aus dem Nutzfahrzeugmarkt.": "News from ECS Exclusive Commerce Services GmbH and reports from the commercial vehicle market.",
+  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS Exclusive Commerce Services GmbH": "Sell your commercial vehicle at the turn of the year 2026/2027: we are buying | ECS Exclusive Commerce Services GmbH",
+  "Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS Exclusive Commerce Services GmbH": "Row of white Mercedes-Benz Atego distribution trucks with box bodies on a paved yard, an Atego 1522 in front – vehicle purchasing at the turn of the year at ECS Exclusive Commerce Services GmbH",
 
   /* ---- mobile.de-Link Menü/Footer ---- */
   "Unser Bestand auf mobile.de": "Our stock on mobile.de",
 
   /* ---- Kontakt: Titelbild weißer Actros ---- */
-  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS GmbH bei Hannover": "White Mercedes-Benz Actros tractor unit at a mountain lake – contact ECS GmbH near Hanover",
+  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS Exclusive Commerce Services GmbH bei Hannover": "White Mercedes-Benz Actros tractor unit at a mountain lake – contact ECS Exclusive Commerce Services GmbH near Hanover",
 
   /* ---- Auf einen Blick + Exportgebiete (17.11.2026) ---- */
   "Auf einen Blick": "At a glance",
@@ -1504,25 +1504,25 @@
   "Wir exportieren Reisebusse, Linienbusse, LKW, Sattelzugmaschinen, Transporter sowie Bau- und Kommunalfahrzeuge in Länder außerhalb der EU: in europäische Drittländer, nach Asien und Afrika, darunter in die Vereinigten Arabischen Emirate, nach Saudi-Arabien und in weitere Golfstaaten. Sanktionierte Staaten beliefern wir nicht.": "We export coaches, city buses, trucks, tractor units, vans as well as construction and municipal vehicles to countries outside the EU: to non-EU European countries, to Asia and Africa, including the United Arab Emirates, Saudi Arabia and other Gulf states. We do not deliver to sanctioned countries.",
 
   /* ---- Blog Betonpumpe, Betonmischer, Kipper (17.11.2026) ---- */
-  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS GmbH": "Used Concrete Pumps: Buying and Selling Explained | ECS GmbH",
-  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS GmbH": "Used Concrete Mixer Trucks: Buying and Selling | ECS GmbH",
-  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS GmbH": "Used Tipper Trucks: Types, Buying and Selling | ECS GmbH",
+  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS Exclusive Commerce Services GmbH": "Used Concrete Pumps: Buying and Selling Explained | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Used Concrete Mixer Trucks: Buying and Selling | ECS Exclusive Commerce Services GmbH",
+  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Used Tipper Trucks: Types, Buying and Selling | ECS Exclusive Commerce Services GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "Green three-axle Mercedes-Benz Arocs with angular construction grille, a heavy construction chassis of the kind that also carries truck-mounted concrete pumps",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "Red three-axle Mercedes-Benz Actros 2641 concrete mixer truck with red and white striped mixing drum, full-length side view on a wet yard",
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "Silver three-axle Mercedes-Benz Actros 2646 tipper with its aluminium tipping body fully raised in a company yard, front side view",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS GmbH": "Truck Retarder: How It Works, Types and Difference from the Engine Brake | ECS GmbH",
+  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Truck Retarder: How It Works, Types and Difference from the Engine Brake | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "White Volvo FH 4x2 tractor unit with a high cab, a long-haul truck for which Volvo offers a hydraulic gearbox-mounted retarder",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
-  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS GmbH": "Hooklift Trucks: How They Work, Design, Roll-off Containers and Purchase | ECS GmbH",
+  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH": "Hooklift Trucks: How They Work, Design, Roll-off Containers and Purchase | ECS Exclusive Commerce Services GmbH",
   "Silberner Mercedes-Benz Arocs Dreiachser mit weit angehobener Kippmulde auf einem Betriebshof, seitlich von vorne": "Silver three-axle Mercedes-Benz Arocs with its tipping body fully raised in a company yard, front side view",
-  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS GmbH": "Skip Loaders: How They Work, Design, Skips and Purchase | ECS GmbH",
+  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH": "Skip Loaders: How They Work, Design, Skips and Purchase | ECS Exclusive Commerce Services GmbH",
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "Green MAN TGM 18.330 skip loader with raised swing arms and hanging chains in a snowy yard, front side view",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS GmbH": "Truck Weight Classes from 3.5 t to 40 t, Driving Licences and Heavy Haulage | ECS GmbH",
+  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "Truck Weight Classes from 3.5 t to 40 t, Driving Licences and Heavy Haulage | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "Red Mercedes-Benz Arocs 1843 tractor unit with a three-axle aluminium tipper semi-trailer, a 40-tonne articulated truck, front side view in a commercial yard",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1550,14 +1550,14 @@
   "Gebrauchte LKW für Ihren Fuhrpark.": "Used trucks for your fleet.",
   "Gebrauchte Busse für Ihr Unternehmen.": "Used buses for your company.",
   "Baumaschinen für Ihre Baustelle.": "Construction machinery for your site.",
-  "Gebrauchter Reisebus auf dem Hof der ECS GmbH bei Hannover": "Used coach in the ECS GmbH yard near Hanover",
-  "Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS GmbH bei Hannover": "Used tipper with raised body in the ECS GmbH yard near Hanover",
+  "Gebrauchter Reisebus auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Used coach in the ECS Exclusive Commerce Services GmbH yard near Hanover",
+  "Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Used tipper with raised body in the ECS Exclusive Commerce Services GmbH yard near Hanover",
 
   /* ---- Handel-Seiten Bildtausch (21.11.) ---- */
-  "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS GmbH bei Hannover": "Used white box truck in the ECS GmbH yard near Hanover",
+  "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Used white box truck in the ECS Exclusive Commerce Services GmbH yard near Hanover",
 
   /* ---- Handel-Seiten schwarzer MP3 (21.11.) ---- */
-  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Used black tractor unit from the front in the ECS GmbH yard near Hanover",
+  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Used black tractor unit from the front in the ECS Exclusive Commerce Services GmbH yard near Hanover",
 
   /* ---- Fotos Linienbus + Baumaschinenhandel (29.11.) ---- */
   "Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf": "Used yellow Mercedes-Benz Integro intercity bus, a typical city bus we buy",
@@ -1567,9 +1567,9 @@
   "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Used white VW Crafter with box body, a typical van we buy",
 
   /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
-  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "Truck Toll 2027: Germany, Austria and the Netherlands Compared | ECS GmbH",
-  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "Changes in 2027 for Trucks and Buses: CO2 Price, Toll, ADR | ECS GmbH",
-  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Used Vehicles in Demand | ECS GmbH",
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS Exclusive Commerce Services GmbH": "Truck Toll 2027: Germany, Austria and the Netherlands Compared | ECS Exclusive Commerce Services GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS Exclusive Commerce Services GmbH": "Changes in 2027 for Trucks and Buses: CO2 Price, Toll, ADR | ECS Exclusive Commerce Services GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Used Vehicles in Demand | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "White Volvo FH 4x2 tractor unit with a high cab and a roof light bar, front three-quarter view",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "White Iveco Stralis 480 tractor unit with a high cab and the marking 480 E6 on the door, in a yard",
   "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Several green Mercedes-Benz Axor 1840 tractor units lined up at the roadside",
@@ -1581,7 +1581,7 @@
   "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Blue MAN TGS 33.440 hook loader with three axles and extended hook arm, front side view",
 
   /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
-  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "Black Mercedes-Benz Tourismo coach, cut out: sell commercial vehicles to ECS GmbH",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS Exclusive Commerce Services GmbH verkaufen": "Black Mercedes-Benz Tourismo coach, cut out: sell commercial vehicles to ECS Exclusive Commerce Services GmbH",
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Used green Mercedes-Benz Axor box truck from the front, example of trucks in stock",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Yellow Cat wheel loader on a low-loader during transport to the destination country",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Black Mercedes-Benz Tourismo coach from the front: sell your coach near Hanover",
@@ -1591,5 +1591,5 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Green four-axle Mercedes-Benz Actros concrete mixer: commercial vehicle purchase",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Four white Mercedes-Benz Atego box trucks in a row: sell your fleet as a package",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Yellow Cat 320 crawler excavator with backhoe bucket: construction machinery purchase",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "Mercedes-Benz Antos box truck from the front, used commercial vehicle from ECS GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Mercedes-Benz Antos box truck from the front, used commercial vehicle from ECS Exclusive Commerce Services GmbH"
 };

@@ -37,11 +37,11 @@ SEITEN = {
     'nutzfahrzeughandel': dict(
         verkauf2='Unsere Käufer sind Speditionen, Busunternehmen, Bauunternehmen, Kommunen und Händler aus Deutschland und dem Ausland.',
         titel='Nutzfahrzeughandel: Ankauf, Verkauf und Export',
-        beschreibung='Nutzfahrzeughandel der ECS GmbH bei Hannover: Ankauf, Verkauf und Export gebrauchter LKW, '
+        beschreibung='Nutzfahrzeughandel der ECS Exclusive Commerce Services GmbH bei Hannover: Ankauf, Verkauf und Export gebrauchter LKW, '
                      'Busse, Transporter und Baumaschinen. Deutschlandweit und international.',
         eyebrow='Nutzfahrzeughändler bei Hannover', h1='Nutzfahrzeughandel',
         lead='Ankauf, Verkauf und Export gebrauchter Nutzfahrzeuge.',
-        intro='Die ECS GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, '
+        intro='Die ECS Exclusive Commerce Services GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, '
               'Transporter und Baumaschinen an Unternehmen im In- und Ausland.',
         # Kasten "Auf einen Blick" (17.11.2026, für Google und KI-Suchen; nur diese Handel-Seite)
         fakten=[('Wir handeln', 'Gebrauchte LKW, Busse, Transporter und Baumaschinen'),
@@ -69,7 +69,7 @@ SEITEN = {
         faq_h2='Häufige Fragen zum Nutzfahrzeughandel',
         faq=[('Was macht ein Nutzfahrzeughandel?',
               'Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter '
-              'und Baumaschinen. Die ECS GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.'),
+              'und Baumaschinen. Die ECS Exclusive Commerce Services GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.'),
              FAQ_SUCHE,
              FAQ_AUSLAND, FAQ_ZAHLUNG],
         mehr=[('fuhrpark-verkaufen', 'Fuhrpark verkaufen'), ('transporter-verkaufen', 'Transporter verkaufen')],
@@ -78,11 +78,11 @@ SEITEN = {
     'lkw-handel': dict(
         verkauf2='Ob Koffer, Plane, Kipper oder Zugmaschine: Nennen Sie uns Aufbau, Gewichtsklasse und Einsatz. Weil wir laufend LKW ankaufen, kommen passende Fahrzeuge regelmäßig nach.',
         titel='LKW Handel: LKW Ankauf und LKW Verkauf',
-        beschreibung='LKW Handel der ECS GmbH bei Hannover: LKW Verkauf und LKW Ankauf deutschlandweit, dazu Export. '
+        beschreibung='LKW Handel der ECS Exclusive Commerce Services GmbH bei Hannover: LKW Verkauf und LKW Ankauf deutschlandweit, dazu Export. '
                      'Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger.',
         eyebrow='LKW Händler bei Hannover', h1='LKW Handel',
         lead='LKW Ankauf, LKW Verkauf und Export.',
-        intro='Die ECS GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. '
+        intro='Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. '
               'Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.',
         verkauf_h2='LKW Verkauf: gebrauchte LKW kaufen',
         verkauf='Im LKW Verkauf bieten wir Verteiler-LKW, Sattelzugmaschinen, Kipper, Fahrgestelle und Auflieger an. '
@@ -113,11 +113,11 @@ SEITEN = {
     'omnibushandel': dict(
         verkauf2='Unsere Käufer sind Busunternehmen, Reiseveranstalter und Händler aus Deutschland und dem Ausland.',
         titel='Omnibushandel: Bushandel mit Ankauf und Verkauf',
-        beschreibung='Omnibushandel der ECS GmbH bei Hannover: Bushandel mit Ankauf, Verkauf und Export gebrauchter '
+        beschreibung='Omnibushandel der ECS Exclusive Commerce Services GmbH bei Hannover: Bushandel mit Ankauf, Verkauf und Export gebrauchter '
                      'Reisebusse, Linienbusse, Überlandbusse und Kleinbusse.',
         eyebrow='Bushändler bei Hannover', h1='Omnibushandel',
         lead='Bushandel mit Ankauf, Verkauf und Export.',
-        intro='Die ECS GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, '
+        intro='Die ECS Exclusive Commerce Services GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, '
               'Linienbusse und Kleinbusse an Busunternehmen und Händler im In- und Ausland.',
         verkauf_h2='Gebrauchte Busse kaufen',
         verkauf='Im Bushandel bieten wir Reisebusse, Überlandbusse, Linienbusse und Kleinbusse an. '
@@ -147,11 +147,11 @@ SEITEN = {
     'baumaschinenhandel': dict(
         verkauf2='Unsere Käufer sind Bauunternehmen und Händler aus Deutschland und dem Ausland. Nennen Sie uns Maschinentyp und Einsatz, wenn Sie etwas Bestimmtes suchen.',
         titel='Baumaschinenhandel: Baumaschinen Ankauf und Verkauf',
-        beschreibung='Baumaschinenhandel der ECS GmbH bei Hannover: Ankauf, Verkauf und Export gebrauchter Baumaschinen '
+        beschreibung='Baumaschinenhandel der ECS Exclusive Commerce Services GmbH bei Hannover: Ankauf, Verkauf und Export gebrauchter Baumaschinen '
                      'und Baufahrzeuge. Bagger, Radlader, Kipper, Betonmischer.',
         eyebrow='Baumaschinen Händler bei Hannover', h1='Baumaschinenhandel',
         lead='Baumaschinen Ankauf, Verkauf und Export.',
-        intro='Die ECS GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, '
+        intro='Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, '
               'Betonmischer und Betonpumpen an Bauunternehmen und Händler im In- und Ausland.',
         verkauf_h2='Gebrauchte Baumaschinen kaufen',
         verkauf='Im Baumaschinenhandel bieten wir Bagger, Radlader, Kipper und Baustellen-LKW an, '
@@ -256,16 +256,16 @@ def fakten(items):
 KOPFBILD = {
     # 21.11.: Erfan wünscht weißen Actros MP3 (Nutzfahrzeughandel) und weißen Atego (LKW Handel)
     'nutzfahrzeughandel': ('export-drittland-actros-schwarz', (720, 960, 1320), 950, '50% 60%', False,
-                           'Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover',
+                           'Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover',
                            'Nutzfahrzeuge aus einer Hand.'),
     'lkw-handel': ('pitch-atego-koffer', (720, 960, 1448), 1086, '30% 85%', True,
-                   'Gebrauchter weißer Koffer-LKW auf dem Hof der ECS GmbH bei Hannover',
+                   'Gebrauchter weißer Koffer-LKW auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover',
                    'Gebrauchte LKW für Ihren Fuhrpark.'),
     'omnibushandel': ('reisebus-magelys', (720, 960, 1448), 1086, '50% 62%', True,
-                      'Gebrauchter Reisebus auf dem Hof der ECS GmbH bei Hannover',
+                      'Gebrauchter Reisebus auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover',
                       'Gebrauchte Busse für Ihr Unternehmen.'),
     'baumaschinenhandel': ('bau-arocs-kipper', (720, 960, 1448), 1086, '50% 62%', True,
-                           'Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS GmbH bei Hannover',
+                           'Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover',
                            'Baumaschinen für Ihre Baustelle.'),
 }
 

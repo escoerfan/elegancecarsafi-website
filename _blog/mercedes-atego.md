@@ -1,6 +1,6 @@
 ---
 titel: Mercedes-Benz Atego: Generationen und Typen im Überblick
-seitentitel: Mercedes Atego: Generationen, Typen und Maut | ECS GmbH
+seitentitel: Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH
 beschreibung: Atego 818, 1224 oder 1530? Was die Zahlen bedeuten, wie sich die Generationen seit 1998 unterscheiden und warum 7,49 Tonnen so oft im Fahrzeugschein stehen.
 datum: 2026-11-02
 zeit: 12:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: angebot-atego-kipper.jpeg
 bild_alt: Roter Mercedes-Benz Atego Kipper der aktuellen Generation im Schnee auf einem gepflasterten Hof
 bild_text: Ein roter Atego der aktuellen Generation mit Kipperaufbau im Schnee. Den Atego gibt es unter anderem als Koffer, Plane, Pritsche und Kipper.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Vom ersten Atego 1998 bis zur heutigen Euro-VI-Baureihe: was hinter Typen wie 818 oder 1224 steckt und warum 7,49 Tonnen so oft im Fahrzeugschein stehen.
 stichworte: Mercedes Atego, Mercedes-Benz Atego, Atego Generationen, Atego Baujahre, Atego 818, Atego 1224, Atego 1530, Atego Typenbezeichnung, Atego Fahrerhaus, Atego 7,5 Tonner, Atego 12 Tonner, Atego Euro 6, Atego verkaufen, Atego Ankauf, gebrauchten Atego verkaufen, Koffer LKW verkaufen, Verteiler LKW verkaufen
 ---

@@ -234,7 +234,7 @@ def set_meta(src, attr, key, value):
 
 def build_post(shell, p, others):
     url = BASE + 'blog-' + p['name']
-    title = p.get('seitentitel') or '%s | ECS GmbH' % p['titel']
+    title = p.get('seitentitel') or '%s | ECS Exclusive Commerce Services GmbH' % p['titel']
     stem, widths, _, _ = ensure_image(p['bild'])
     cover_url = BASE + 'assets/img/opt/%s-%d.jpg' % (stem, widths[-1])
 
@@ -266,7 +266,7 @@ def build_post(shell, p, others):
     src = src.replace('<a href="%s">' % home, '<a href="%s" aria-current="page">' % home, 1)
 
     body, images = render(p['body'])
-    credit = p.get('bildnachweis') or 'ECS GmbH'
+    credit = p.get('bildnachweis') or 'ECS Exclusive Commerce Services GmbH'
     if p.get('ki_bild', '').lower() in ('ja', 'yes', 'true'):
         credit += ' (KI-generiert)'
     updated = ''
@@ -290,7 +290,7 @@ def build_post(shell, p, others):
     <div class="post__body" data-no-i18n>
       %s
     </div>
-    <p class="post__note" data-no-i18n>Hinweis: Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Alle Angaben ohne Gewähr, Stand: %s. Genannte Marken und Modellbezeichnungen gehören ihren jeweiligen Inhabern. Die ECS GmbH ist ein unabhängiger Händler und steht in keiner Verbindung zu den Herstellern.</p>
+    <p class="post__note" data-no-i18n>Hinweis: Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung. Alle Angaben ohne Gewähr, Stand: %s. Genannte Marken und Modellbezeichnungen gehören ihren jeweiligen Inhabern. Die ECS Exclusive Commerce Services GmbH ist ein unabhängiger Händler und steht in keiner Verbindung zu den Herstellern.</p>
     <footer class="post__footer">
       <span>Bildnachweis: <span data-no-i18n>%s</span></span>
       <a href="%s">%s</a>

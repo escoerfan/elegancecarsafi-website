@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Elegance Car Safi
+   ECS Exclusive Commerce Services GmbH – Elegance Car Safi
    Cookie-Banner / Einwilligungsverwaltung
 
    Die Seite setzt selbst keine Tracking-Cookies. Einwilligungspflichtig sind

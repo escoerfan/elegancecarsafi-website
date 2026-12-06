@@ -1,6 +1,6 @@
 ---
 titel: Arocs oder Actros? Die Unterschiede im Überblick
-seitentitel: Arocs oder Actros: Was ist der Unterschied? | ECS GmbH
+seitentitel: Arocs oder Actros: Was ist der Unterschied? | ECS Exclusive Commerce Services GmbH
 beschreibung: Arocs und Actros sehen sich ähnlich, sind aber für ganz andere Aufgaben gebaut. Wie Sie die beiden unterscheiden und was das beim Verkauf bedeutet.
 datum: 2026-11-02
 zeit: 18:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-arocs-gruen.jpeg
 bild_alt: Grüne Mercedes-Benz Arocs Sattelzugmaschine mit drei Achsen und kantigem Baustellen-Kühlergrill im Gewerbegebiet
 bild_text: Eine grüne Arocs Sattelzugmaschine mit drei Achsen. Am kräftigen Kühlergrill mit breiten Lamellen erkennen Sie den Arocs auf den ersten Blick.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Gleiche Plattform, andere Aufgabe: woran Sie einen Arocs von einem Actros unterscheiden, was unter dem Fahrerhaus anders ist und warum es vor 2013 keinen Arocs gab.
 stichworte: Arocs oder Actros, Arocs Actros Unterschied, Unterschied Arocs Actros, Mercedes Arocs, Mercedes Actros, Arocs Baustellen LKW, Arocs Kipper, Arocs Sattelzugmaschine, Arocs Allrad, Arocs Loader Grounder, Arocs erkennen, Arocs verkaufen, Arocs Ankauf, gebrauchten Arocs verkaufen, Kipper verkaufen, Baustellen LKW verkaufen
 ---

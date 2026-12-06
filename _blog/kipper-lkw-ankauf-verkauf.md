@@ -1,6 +1,6 @@
 ---
 titel: Kipper-LKW: Arten, Aufbauten und was beim Kauf und Verkauf zählt
-seitentitel: Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS GmbH
+seitentitel: Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH
 beschreibung: Dreiseitenkipper, Hinterkipper, Absetz- oder Abrollkipper? Die Kipper-Arten im Überblick und worauf es beim Kauf und Verkauf eines gebrauchten Kipper-LKW ankommt.
 datum: 2026-11-17
 zeit: 12:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-actros-2646-kipper-seite.webp
 bild_alt: Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne
 bild_text: Ein Mercedes-Benz Actros 2646 mit angehobener Kippbrücke. Dreiachsige Kipper wie dieser fahren Sand, Kies und Schotter auf Baustellen.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Kipper ist nicht gleich Kipper. Was Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper unterscheidet, was Zahlen wie 2646 oder 6x4 bedeuten und worauf Käufer und Verkäufer achten sollten.
 stichworte: Kipper, Kipper LKW, Kipper LKW gebraucht, Kipper LKW kaufen, Kipper LKW gebraucht kaufen, Kipper verkaufen, Kipper Ankauf, Kipper LKW verkaufen, Dreiseitenkipper, Hinterkipper, Muldenkipper, Absetzkipper, Abrollkipper, Kippsattelauflieger, Kipper mit Kran, Kipper LKW 3,5 t, Allrad Kipper, Kipper 6x4, Kipper 8x4, Baustellen LKW verkaufen, Baufahrzeuge verkaufen, LKW Ankauf
 ---
@@ -123,12 +123,12 @@ Was Sie vor der Übergabe selbst erledigen müssen, etwa beim Maut-Gerät und be
 
 Gefragt sind gebrauchte Kipper trotzdem, im Inland wie im Ausland. Robuste Fahrgestelle mit bewährter Technik finden oft auch dort Käufer, wo andere Regeln gelten als in Deutschland.
 
-## Kipper verkaufen an die ECS GmbH
+## Kipper verkaufen an die ECS Exclusive Commerce Services GmbH
 
 Wir kaufen Kipper aller Gewichtsklassen und Bauarten an, vom Dreiseitenkipper bis zum Abrollkipper, dazu Kippauflieger, Betonmischer, Betonpumpen und andere Baufahrzeuge. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland.
 
 - **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
-- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS GmbH
+- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung** an Ihrem Standort
 - **Auch für den Export:** Um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns

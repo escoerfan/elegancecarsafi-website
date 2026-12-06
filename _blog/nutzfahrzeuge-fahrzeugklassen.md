@@ -1,13 +1,13 @@
 ---
 titel: Fahrzeugklassen N1, N2, N3 und M2, M3: Nutzfahrzeuge erklärt
-seitentitel: Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS GmbH
+seitentitel: Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH
 beschreibung: Was ist ein Nutzfahrzeug? LKW, Transporter, Omnibus und Reisebus nach den Fahrzeugklassen N1 bis N3, M2, M3 und O erklärt, mit Führerschein und Maut.
 datum: 2026-11-06
 kategorie: Wissen
 bild: lkw-man-tgx.webp
 bild_alt: Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus vor einer Gewerbehalle, ein LKW der Fahrzeugklasse N3
 bild_text: Eine MAN TGX 18.500 Sattelzugmaschine. Die 18 steht für rund 18 Tonnen zulässige Gesamtmasse, damit gehört sie zur Klasse N3, den schweren LKW.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: LKW, Transporter, Omnibus, Reisebus: Im Fahrzeugschein steht dafür ein kurzer Code wie N2 oder M3. Wir erklären, was die Fahrzeugklassen bedeuten und warum sie für Führerschein, Maut und Verkauf zählen.
 stichworte: Nutzfahrzeuge, Nutzfahrzeug, Was ist ein Nutzfahrzeug, Nutzfahrzeug Definition, leichtes Nutzfahrzeug, schweres Nutzfahrzeug, EU Fahrzeugklassen, Fahrzeugklasse N1, Fahrzeugklasse N2, Fahrzeugklasse N3, Fahrzeugklasse N1 N2 N3, Fahrzeugklasse N2 und N3, Fahrzeugklasse N1 LKW oder PKW, Fahrzeugklasse N1G, Fahrzeugklasse N3G, Fahrzeugklasse M1, Fahrzeugklasse M2, Fahrzeugklasse M3, Fahrzeugklasse M2 M3, Fahrzeugklasse M3 Klasse I, Fahrzeugklasse M3 Klasse II, Fahrzeugklasse M3 Klasse III, Fahrzeugklasse M3 Klasse A, Fahrzeugklasse O4, Fahrzeugklasse Fahrzeugschein, Feld J Fahrzeugschein, Omnibus, Omnibusse, Omnibus Bedeutung, Kraftomnibus, Reisebus, Linienbus, Kleinbus, 9-Sitzer Führerschein, LKW, Transporter, Sattelzugmaschine, Sattelauflieger, Führerschein C1, Führerschein C, Führerschein D1, Führerschein D, LKW-Maut ab 3,5 t, Nutzfahrzeuge verkaufen, Nutzfahrzeug Ankauf, LKW Ankauf, LKW verkaufen, Bus Ankauf, Omnibus verkaufen, Reisebus verkaufen, Transporter verkaufen
 ---

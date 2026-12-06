@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Fahrzeugbestand
+   ECS Exclusive Commerce Services GmbH – Fahrzeugbestand
    Lädt bestand.json von GitHub und rendert je nach Seite:
    - #vw-grid    Kartenliste (fahrzeuge.html, Vorschau auf index.html)
                  data-limit="3" zeigt nur die ersten n Fahrzeuge
@@ -933,7 +933,7 @@
     var desc = cleanText(v.description);
     var pageUrl = window.location.href;
 
-    document.title = title + ' | ECS GmbH';
+    document.title = title + ' | ECS Exclusive Commerce Services GmbH';
     if (titleEl) titleEl.textContent = title;
     if (catEl) catEl.textContent = cat;
 

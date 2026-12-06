@@ -259,7 +259,7 @@ def v_schedule(img, pos='50% 50%'):
 
 
 ANKAUF_CHECK = ['Ausstattung', 'Laufleistung', 'Wartungshistorie', 'Nachfrage']
-ECS = 'ECS GmbH'
+ECS = 'ECS Exclusive Commerce Services GmbH'
 
 
 def ankauf(veh, msg, vpos='50% 50%', pick=None, ppos='50% 50%', check=ANKAUF_CHECK, thumbs=None, what='Fahrzeug'):

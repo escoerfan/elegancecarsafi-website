@@ -1,6 +1,6 @@
 ---
 titel: Mercedes-Benz Sprinter 519 als Bus: Was den Kleinbus ausmacht
-seitentitel: Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS GmbH
+seitentitel: Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH
 beschreibung: Sprinter 519 CDI als Kleinbus: was die Zahl bedeutet, warum 5 Tonnen so wichtig sind, welcher Führerschein nötig ist und was Tempo 100 und Maut für Busse heißt.
 datum: 2026-11-05
 zeit: 14:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-sprinter-519-seite.webp
 bild_alt: Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle
 bild_text: Ein brauner Sprinter 519 CDI mit Hochdach und langem Radstand, wie wir ihn schon mehrfach angekauft haben. Hinter den dunklen Scheiben sitzt ein voll ausgebauter Fahrgastraum.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Shuttle, Schülerverkehr, Vereinsbus: Der Sprinter 519 ist der Klassiker unter den Kleinbussen. Was die Zahl bedeutet, warum 5 Tonnen so wichtig sind und welcher Führerschein nötig ist.
 stichworte: Mercedes Sprinter 519, Sprinter 519 CDI, Sprinter 519 Bus, Sprinter 519 Kleinbus, Mercedes Sprinter Bus, Sprinter Kleinbus, Sprinter 519 V6, Sprinter 519 BlueTEC, Sprinter 5 Tonnen, Sprinter W906, Sprinter NCV3, Sprinter Travel, Sprinter Transfer, Sprinter City, Kleinbus Führerschein D1, Kleinbus Tempo 100, Kleinbus Maut, Sprinter 518 CDI, Sprinter Bus verkaufen, Kleinbus verkaufen, Sprinter 519 verkaufen, Kleinbus Ankauf, Sprinter Ankauf
 ---
@@ -66,7 +66,7 @@ Wer mehr als acht Fahrgäste befördert, braucht einen Busführerschein. Für de
 
 Das überrascht viele. Ein Sprinter mit 19 Sitzen ist nicht größer als einer mit 16, verlangt aber den vollen Busführerschein. Für Vereine und kleine Betriebe, deren Fahrer nur D1 haben, ist die Zahl der Sitze deshalb oft wichtiger als die Ausstattung. Wer gewerblich Fahrgäste befördert, braucht außerdem die Berufskraftfahrer-Qualifikation.
 
-![Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, langem Radstand und durchgehender Fensterreihe auf dem Hof der ECS GmbH](blog-sprinter-kleinbus-weiss.webp "Ein Sprinter als Kleinbus mit Hochdach und Fensterreihe. Ob D1 reicht, hängt von der Zahl der Fahrgastplätze ab, nicht von der Größe des Fahrzeugs.")
+![Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, langem Radstand und durchgehender Fensterreihe auf dem Hof der ECS Exclusive Commerce Services GmbH](blog-sprinter-kleinbus-weiss.webp "Ein Sprinter als Kleinbus mit Hochdach und Fensterreihe. Ob D1 reicht, hängt von der Zahl der Fahrgastplätze ab, nicht von der Größe des Fahrzeugs.")
 
 ## Tempo 100 und Maut: Was für Kleinbusse gilt
 

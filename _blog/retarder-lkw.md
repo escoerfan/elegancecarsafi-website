@@ -1,6 +1,6 @@
 ---
 titel: Retarder beim LKW: Was er ist, wie er funktioniert und was er beim Verkauf bedeutet
-seitentitel: Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS GmbH
+seitentitel: Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH
 beschreibung: Was ist ein Retarder beim LKW? Funktion, Primär- und Sekundärretarder, Intarder, Unterschied zur Motorbremse und was er beim Verkauf bedeutet.
 datum: 2026-11-22
 zeit: 18:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-volvo-fh-weiss.webp
 bild_alt: Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet
 bild_text: Eine Volvo FH Sattelzugmaschine. Volvo bietet für den FH einen hydraulischen Retarder am Getriebe an, der mit der Motorbremse zusammenarbeitet. Von außen sieht man ihn nicht, er sitzt unter dem Fahrzeug.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Der Retarder bremst den LKW ohne Verschleiß. Wie er funktioniert, was Primär- und Sekundärretarder unterscheidet, warum nicht jeder LKW einen hat und was er beim Verkauf ausmacht.
 stichworte: Retarder, Retarder LKW, was ist ein Retarder, Retarder Funktion, Retarder Motorbremse Unterschied, Dauerbremse LKW, Primärretarder, Sekundärretarder, Intarder, Wasserretarder, Voith Retarder, Aquatarder, Retarder Bus, Retarder Actros, Volvo Retarder, Scania Retarder, MAN PriTarder, Wirbelstrombremse, LKW mit Retarder, LKW mit Retarder verkaufen, LKW Ankauf
 ---
@@ -50,7 +50,7 @@ Jeder große Hersteller hat eine eigene Lösung. Die wichtigsten:
 - **Scania:** Scania baut eigene hydraulische Retarder am Getriebe. Seit 2015 gibt es eine Ausführung, die sich abkoppelt, wenn sie nicht gebraucht wird, und so Kraftstoff spart ([Scania](https://news.cision.com/scania/r/freewheeling-retarder-reduces-fuel-consumption,c9585337)).
 - **MAN:** Neben dem Intarder im ZF-Getriebe gab es den PriTarder als Primärretarder am Motor. Für die Euro-6-Modelle TGS und TGX stellte Voith ihn 2013 als Aquatarder vor ([Voith](https://www.voith.com/corp-en/news-room/press-releases-44239.html)).
 
-![Silberner Setra Reisebus der Baureihe 400 mit hoher Frontscheibe, schräg von vorn auf dem Hof der ECS GmbH, ein Reisebus, bei dem der Retarder über das Bremspedal mitbremst](reisebus-setra-silber.webp "Ein Setra Reisebus aus der Baureihe 400. In Reisebussen ist der Retarder fast immer an Bord und oft in das Bremspedal eingebunden, damit die Fahrgäste sanft verzögert werden.")
+![Silberner Setra Reisebus der Baureihe 400 mit hoher Frontscheibe, schräg von vorn auf dem Hof der ECS Exclusive Commerce Services GmbH, ein Reisebus, bei dem der Retarder über das Bremspedal mitbremst](reisebus-setra-silber.webp "Ein Setra Reisebus aus der Baureihe 400. In Reisebussen ist der Retarder fast immer an Bord und oft in das Bremspedal eingebunden, damit die Fahrgäste sanft verzögert werden.")
 
 ## Retarder oder Motorbremse: Was ist der Unterschied?
 

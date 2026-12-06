@@ -1,6 +1,6 @@
 ---
 titel: Actros MP1 bis MP5: Die Generationen im Überblick
-seitentitel: Actros MP1 bis MP5: Baujahre und Unterschiede | ECS GmbH
+seitentitel: Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH
 beschreibung: Actros MP1, MP2, MP3, MP4 oder MP5? Woran Sie die Generation erkennen, was sie unterscheidet und worauf es beim Verkauf eines gebrauchten Actros ankommt.
 datum: 2026-11-01
 zeit: 20:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: angebot-actros-sattelzug.jpeg
 bild_alt: Weiße Mercedes-Benz Actros 4x2 Sattelzugmaschine der Baureihe ab 2011 mit hohem Fahrerhaus und Lampenbügel
 bild_text: Ein Actros der Baureihe ab 2011 als Sattelzugmaschine mit hohem Fahrerhaus. So sieht der Actros seit der vierten Generation (MP4) aus.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Vom ersten Actros 1996 bis zum MP5 mit Kameras statt Spiegeln: was die fünf Generationen unterscheidet und woran Sie Ihren Actros erkennen.
 stichworte: Actros MP1, Actros MP2, Actros MP3, Actros MP4, Actros MP5, Actros Generationen, Actros Unterschiede, Actros Baujahre, Actros MP erkennen, Actros verkaufen, Actros Ankauf, gebrauchten Actros verkaufen, Mercedes Actros Ankauf, Sattelzugmaschine verkaufen
 ---

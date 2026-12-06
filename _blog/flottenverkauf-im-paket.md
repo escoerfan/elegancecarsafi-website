@@ -1,6 +1,6 @@
 ---
 titel: Flottenverkauf im Paket: Warum er sich für Firmen lohnt
-seitentitel: Flottenverkauf im Paket: Fuhrpark verkaufen | ECS GmbH
+seitentitel: Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH
 beschreibung: Fuhrpark verkaufen im Paket: warum ein Paketverkauf Zeit und laufende Kosten spart, wann der Einzelverkauf mehr bringt und worauf Sie beim Käufer achten.
 datum: 2026-11-05
 zeit: 16:00
@@ -8,7 +8,7 @@ kategorie: Ankauf
 bild: pitch-lkw-reihe.webp
 bild_alt: Reihe gebrauchter weißer Koffer-LKW von MAN und Mercedes-Benz in der 12-Tonnen-Klasse auf einem Hof
 bild_text: Eine Reihe gleicher Koffer-LKW aus einem Fuhrpark. Gerade solche Serien lassen sich im Paket viel einfacher abgeben als Fahrzeug für Fahrzeug.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Zwanzig Fahrzeuge sollen raus, die neuen kommen in drei Monaten. Warum sich ein Paketverkauf für Firmen meist lohnt, wann der Einzelverkauf mehr bringt und woran Sie einen guten Käufer erkennen.
 stichworte: Flottenverkauf, Fuhrpark verkaufen, Paketverkauf Fahrzeuge, Flotte verkaufen, Firmenfahrzeuge verkaufen, Fuhrpark Ankauf, Flottenankauf, LKW Flotte verkaufen, Busflotte verkaufen, Transporter Flotte verkaufen, Fuhrpark auflösen, Fuhrpark verkleinern, Flottenerneuerung, Fahrzeuge im Paket verkaufen, mehrere LKW verkaufen, mehrere Busse verkaufen, Nutzfahrzeuge Paket, Fuhrparkverkauf Ablauf, Fahrzeugliste Fuhrpark, gestaffelte Abholung
 ---
@@ -71,7 +71,7 @@ Nicht jeder Händler kann eine ganze Flotte übernehmen. Achten Sie auf diese Pu
 
 - **Über 30 Jahre Erfahrung** im Handel mit Nutzfahrzeugen und ein Netzwerk von über 250 Partnern
 - **Gemischte Flotten:** Busse, LKW, Sattelzugmaschinen, Transporter sowie [Bau- und Kommunalfahrzeuge](bau-und-kommunalfahrzeuge-verkaufen) in einem Paket
-- **Wir kaufen selbst an:** ein Vertrag mit der ECS GmbH für alle Fahrzeuge
+- **Wir kaufen selbst an:** ein Vertrag mit der ECS Exclusive Commerce Services GmbH für alle Fahrzeuge
 - **Gesamtangebot und Werte je Fahrzeug,** passend für Ihre interne Freigabe
 - **Eigene Fahrer,** die die Fahrzeuge an Ihren Standorten abholen, auf Wunsch in Etappen
 - **Ankauf in ganz Deutschland,** in Österreich, der Schweiz und Tschechien, von unserem Sitz bei Hannover aus

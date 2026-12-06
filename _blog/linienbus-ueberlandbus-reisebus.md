@@ -1,14 +1,14 @@
 ---
 titel: Linienbus, Überlandbus, Reisebus: Die Unterschiede erklärt
-seitentitel: Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS GmbH
+seitentitel: Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH
 beschreibung: Stadtbus, Überlandbus, Reisebus: wie sich die drei Bustypen bei Boden, Türen, Stehplätzen, Tempo und Ausstattung unterscheiden und was das für den Verkauf heißt.
 datum: 2026-11-05
 zeit: 15:00
 kategorie: Wissen
 bild: reisebus-volvo-weiss.webp
-bild_alt: Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS GmbH
+bild_alt: Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH
 bild_text: Ein Reisebus mit drei Achsen auf unserem Hof. Hinter der Vordertür führen Stufen in den hohen Fahrgastraum, darunter liegt der große Gepäckraum.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Von außen sehen viele Busse ähnlich aus. Innen sind Linienbus, Überlandbus und Reisebus für ganz verschiedene Aufgaben gebaut. Wir zeigen, woran man sie unterscheidet.
 stichworte: Linienbus, Überlandbus, Reisebus, Unterschied Linienbus Reisebus, Stadtbus, Gelenkbus, Solobus, Niederflurbus, Low Entry Bus, Hochbodenbus, Bus Klasse I, Bus Klasse II, Bus Klasse III, UN-Regelung 107, Bus Stehplätze, Bus Tempo 100, Bus Länge, Gelenkbus Länge, Saubere-Fahrzeuge-Beschaffungs-Gesetz, Clean Vehicles Directive Bus, Linienbus verkaufen, Überlandbus verkaufen, Reisebus verkaufen, Bus Ankauf, gebrauchter Linienbus, gebrauchter Reisebus
 ---
@@ -37,7 +37,7 @@ Ein Stadtbus hält alle paar hundert Meter. Deshalb ist bei ihm alles auf schnel
 
 Den Linienbus gibt es in mehreren Längen. Der Solobus ist meist rund zwölf Meter lang. Mit drei Achsen dürfen Busse in Deutschland bis 15 Meter lang sein, Gelenkbusse bis 18,75 Meter (§ 32 StVZO). Bekannte Modelle sind etwa der Mercedes-Benz Citaro, der MAN Lion's City und der Solaris Urbino.
 
-![Weißer Mercedes-Benz Citaro Linienbus der ersten Generation mit Niederflur und Zielanzeige über der Frontscheibe, im Hintergrund weitere Linienbusse auf dem Hof der ECS GmbH](angebot-linienbus-citaro.webp "Ein Mercedes-Benz Citaro der ersten Generation, einer der häufigsten Stadtbusse in Deutschland. Im Hintergrund stehen weitere Linienbusse auf unserem Hof.")
+![Weißer Mercedes-Benz Citaro Linienbus der ersten Generation mit Niederflur und Zielanzeige über der Frontscheibe, im Hintergrund weitere Linienbusse auf dem Hof der ECS Exclusive Commerce Services GmbH](angebot-linienbus-citaro.webp "Ein Mercedes-Benz Citaro der ersten Generation, einer der häufigsten Stadtbusse in Deutschland. Im Hintergrund stehen weitere Linienbusse auf unserem Hof.")
 
 ## Der Überlandbus für die Region
 
@@ -63,7 +63,7 @@ Beim Reisebus ist alles auf Komfort über viele Stunden ausgelegt. Stehplätze g
 
 Für besonders viele Sitzplätze gibt es Doppeldecker mit zwei Fahrgastebenen. Bekannte Reisebusse sind etwa die Setra ComfortClass und TopClass, der Mercedes-Benz Tourismo und die Neoplan-Modelle.
 
-![Silberner Setra Reisebus der Baureihe 400 mit hoher Frontscheibe und geschlossener Vordertür, Ansicht schräg von vorn auf dem Hof der ECS GmbH](reisebus-setra-silber.webp "Ein Setra Reisebus aus der Baureihe 400. Die hohe Frontscheibe und der hohe Boden zeigen: Hier sitzen die Fahrgäste über dem Gepäckraum.")
+![Silberner Setra Reisebus der Baureihe 400 mit hoher Frontscheibe und geschlossener Vordertür, Ansicht schräg von vorn auf dem Hof der ECS Exclusive Commerce Services GmbH](reisebus-setra-silber.webp "Ein Setra Reisebus aus der Baureihe 400. Die hohe Frontscheibe und der hohe Boden zeigen: Hier sitzen die Fahrgäste über dem Gepäckraum.")
 
 ## Und der Kleinbus?
 

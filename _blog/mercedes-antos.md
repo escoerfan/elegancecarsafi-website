@@ -1,6 +1,6 @@
 ---
 titel: Mercedes-Benz Antos: Der schwere Verteiler im Überblick
-seitentitel: Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS GmbH
+seitentitel: Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH
 beschreibung: Was ist ein Antos, und was unterscheidet ihn von Atego und Actros? Typen, Fahrerhäuser und Varianten des schweren Verteilers von Mercedes-Benz erklärt.
 datum: 2026-11-02
 zeit: 19:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: antos-1836-blau.webp
 bild_alt: Blauer Mercedes-Benz Antos 1836 Verteiler-LKW mit Planenaufbau von schräg vorne, Antos-Schriftzug am Kühlergrill
 bild_text: Ein blauer Antos 1836 mit Planenaufbau. Der schwere Verteiler-LKW von Mercedes-Benz trägt seinen Namen gut sichtbar am Kühlergrill.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Zwischen Atego und Actros: wofür Mercedes-Benz den Antos gebaut hat, was Typen wie 1840 oder 2543 bedeuten und woran Sie ihn vom Actros unterscheiden.
 stichworte: Mercedes Antos, Mercedes-Benz Antos, Antos LKW, Antos Verteiler, Antos Unterschied Actros, Antos oder Actros, Antos Atego Unterschied, Antos Fahrerhaus, Antos Loader, Antos Volumer, Antos 1840, Antos 2543, Antos Sattelzugmaschine, Antos Baujahre, Antos verkaufen, Antos Ankauf, gebrauchten Antos verkaufen, Verteiler LKW verkaufen
 ---

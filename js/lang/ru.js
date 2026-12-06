@@ -1,18 +1,18 @@
-/* ECS GmbH – Русский. Ключ = немецкий оригинал (см. js/i18n.js) */
+/* ECS Exclusive Commerce Services GmbH – Русский. Ключ = немецкий оригинал (см. js/i18n.js) */
 (window.ECS_I18N = window.ECS_I18N || {}).ru = {
   "__note_privacy": "Политика конфиденциальности доступна только на немецком языке.",
   "__note_imprint": "Перевод носит исключительно информационный характер. Юридически обязательной является немецкая версия.",
 
-  "Elegance Car Safi | ECS GmbH – Nutzfahrzeughandel": "Elegance Car Safi | ECS GmbH – торговля коммерческим транспортом",
+  "Elegance Car Safi | ECS Exclusive Commerce Services GmbH – Nutzfahrzeughandel": "Elegance Car Safi | ECS Exclusive Commerce Services GmbH – торговля коммерческим транспортом",
   "Über uns | Elegance Car Safi": "О нас | Elegance Car Safi",
   "Fahrzeuge im Bestand | Elegance Car Safi": "Техника в наличии | Elegance Car Safi",
-  "Fahrzeug | ECS GmbH": "Транспортное средство | ECS GmbH",
+  "Fahrzeug | ECS Exclusive Commerce Services GmbH": "Транспортное средство | ECS Exclusive Commerce Services GmbH",
   "Unsere Arbeit | Elegance Car Safi": "Как мы работаем | Elegance Car Safi",
   "Export | Elegance Car Safi": "Экспорт | Elegance Car Safi",
   "Kontakt | Elegance Car Safi": "Контакты | Elegance Car Safi",
   "FAQ | Elegance Car Safi": "Вопросы и ответы | Elegance Car Safi",
-  "Impressum | ECS GmbH": "Выходные данные | ECS GmbH",
-  "Datenschutz | ECS GmbH": "Конфиденциальность | ECS GmbH",
+  "Impressum | ECS Exclusive Commerce Services GmbH": "Выходные данные | ECS Exclusive Commerce Services GmbH",
+  "Datenschutz | ECS Exclusive Commerce Services GmbH": "Конфиденциальность | ECS Exclusive Commerce Services GmbH",
   "Elegance Car Safi – Startseite": "Elegance Car Safi – главная страница",
   "Über uns": "О нас",
   "Fahrzeuge": "Техника",
@@ -197,8 +197,8 @@
   "gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu. Die Einwilligung kann ich jederzeit widerrufen.*": "и согласен(на) на обработку моих данных для рассмотрения запроса. Я могу отозвать согласие в любое время.*",
   "Unverbindlich Anfragen": "Отправить запрос без обязательств",
   "Mit dem Absenden öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an info@elegancecarsafi.com. Alternativ erreichen Sie uns direkt unter": "После отправки откроется ваша почтовая программа с подготовленным письмом на info@elegancecarsafi.com. Также вы можете позвонить нам напрямую:",
-  "Karte mit dem Standort der ECS GmbH bei Hannover": "Карта с местоположением ECS GmbH под Ганновером",
-  "Google-Maps-Karte mit dem Standort der ECS GmbH bei Hannover": "Карта Google Maps с местоположением ECS GmbH под Ганновером",
+  "Karte mit dem Standort der ECS Exclusive Commerce Services GmbH bei Hannover": "Карта с местоположением ECS Exclusive Commerce Services GmbH под Ганновером",
+  "Google-Maps-Karte mit dem Standort der ECS Exclusive Commerce Services GmbH bei Hannover": "Карта Google Maps с местоположением ECS Exclusive Commerce Services GmbH под Ганновером",
   "Hier sehen Sie unseren Standort auf einer Karte von Google Maps. Beim Laden werden Daten wie Ihre IP-Adresse an Google übertragen. Mehr in der": "Здесь показано наше местоположение на карте Google Maps. При загрузке такие данные, как ваш IP-адрес, передаются в Google. Подробнее в",
   "Karte laden": "Загрузить карту",
 
@@ -245,7 +245,7 @@
   "Quelle Bilder: Unsplash+": "Источник изображений: Unsplash+",
 
   /* ---- 404-Seite ---- */
-  "Seite nicht gefunden (404) | ECS GmbH": "Страница не найдена (404) | ECS GmbH",
+  "Seite nicht gefunden (404) | ECS Exclusive Commerce Services GmbH": "Страница не найдена (404) | ECS Exclusive Commerce Services GmbH",
   "Fehler 404": "Ошибка 404",
   "Seite nicht gefunden.": "Страница не найдена.",
   "Die aufgerufene Seite gibt es nicht oder nicht mehr. Vielleicht hilft Ihnen eine dieser Seiten weiter.": "Запрошенная страница не существует или больше недоступна. Возможно, вам поможет одна из этих страниц.",
@@ -255,13 +255,13 @@
   "Häufige Fragen": "Частые вопросы",
 
   /* ---- Phase 3: Titel und Überschriften ---- */
-  "Nutzfahrzeug Ankauf & Verkauf bei Hannover | ECS GmbH": "Покупка и продажа коммерческого транспорта под Ганновером | ECS GmbH",
+  "Nutzfahrzeug Ankauf & Verkauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Покупка и продажа коммерческого транспорта под Ганновером | ECS Exclusive Commerce Services GmbH",
   "Über uns: ECS Exclusive Commerce Services GmbH aus der Region Hannover": "О нас: ECS Exclusive Commerce Services GmbH из региона Ганновер",
-  "Gebrauchte Nutzfahrzeuge kaufen: Bestand | ECS GmbH": "Купить б/у коммерческий транспорт: наличие | ECS GmbH",
-  "So arbeiten wir: Ankauf, Verkauf, Export | ECS GmbH": "Как мы работаем: выкуп, продажа, экспорт | ECS GmbH",
-  "Nutzfahrzeug Export inkl. Verzollung | ECS GmbH": "Экспорт коммерческого транспорта с растаможкой | ECS GmbH",
-  "Kontakt: Fahrzeug anbieten oder anfragen | ECS GmbH": "Контакты: предложить или запросить автомобиль | ECS GmbH",
-  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS GmbH": "Вопросы о выкупе коммерческого транспорта и экспорте | ECS GmbH",
+  "Gebrauchte Nutzfahrzeuge kaufen: Bestand | ECS Exclusive Commerce Services GmbH": "Купить б/у коммерческий транспорт: наличие | ECS Exclusive Commerce Services GmbH",
+  "So arbeiten wir: Ankauf, Verkauf, Export | ECS Exclusive Commerce Services GmbH": "Как мы работаем: выкуп, продажа, экспорт | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeug Export inkl. Verzollung | ECS Exclusive Commerce Services GmbH": "Экспорт коммерческого транспорта с растаможкой | ECS Exclusive Commerce Services GmbH",
+  "Kontakt: Fahrzeug anbieten oder anfragen | ECS Exclusive Commerce Services GmbH": "Контакты: предложить или запросить автомобиль | ECS Exclusive Commerce Services GmbH",
+  "FAQ zum Nutzfahrzeug-Ankauf und Export | ECS Exclusive Commerce Services GmbH": "Вопросы о выкупе коммерческого транспорта и экспорте | ECS Exclusive Commerce Services GmbH",
   "Ankauf und Verkauf von Nutzfahrzeugen": "покупке и продаже коммерческого транспорта",
   "Gebrauchte Nutzfahrzeuge im Bestand": "Б/у коммерческий транспорт в наличии",
 
@@ -274,7 +274,7 @@
   "Bau- und Kommunalfahrzeuge": "Строительная и коммунальная техника",
   "Fuhrpark verkaufen": "Продать автопарк",
   "Fuhrpark gebrauchter Koffer-LKW, vorne ein Mercedes-Benz Atego 1522": "Автопарк подержанных грузовиков с фургоном, впереди Mercedes-Benz Atego 1522",
-  "Baufahrzeug und Kommunalfahrzeug verkaufen | ECS GmbH": "Продать строительную или коммунальную технику | ECS GmbH",
+  "Baufahrzeug und Kommunalfahrzeug verkaufen | ECS Exclusive Commerce Services GmbH": "Продать строительную или коммунальную технику | ECS Exclusive Commerce Services GmbH",
   "Ankauf Bau- und Kommunalfahrzeuge": "Выкуп строительной и коммунальной техники",
   "Bau- und Kommunalfahrzeuge verkaufen": "Продать строительную и коммунальную технику",
   "Kipper, Betonmischer, Unimog oder Winterdienstfahrzeug: Wir kaufen Fahrzeuge von Bauunternehmen, Kommunen und Dienstleistern an – mit Bewertung der Aufbauten, klarer Zahlung und Abholung durch unsere Fahrer.": "Самосвал, автобетоносмеситель, Unimog или машина для зимнего содержания дорог: мы выкупаем технику у строительных компаний, муниципалитетов и сервисных предприятий – с оценкой надстроек, понятной оплатой и вывозом нашими водителями.",
@@ -408,7 +408,7 @@
   "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "В разделе наличия у каждой машины с указанной ценой вы видите цену нетто и цену брутто с учётом 19 % НДС.",
   "Weiterlesen": "Читать далее",
   "Ankauf nach Fahrzeugart": "Выкуп по видам техники",
-  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS GmbH": "Продать автопарк: служебная техника пакетом | ECS GmbH",
+  "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "Продать автопарк: служебная техника пакетом | ECS Exclusive Commerce Services GmbH",
   "Ankauf Fuhrpark": "Выкуп автопарков",
   "Sie möchten mehrere Firmenfahrzeuge oder einen ganzen Fuhrpark abgeben? Wir übernehmen Flotten in einem Paket – mit einer Bewertung für alle Fahrzeuge, einem Vertrag und einer Abholung nach Ihrem Zeitplan.": "Хотите продать несколько служебных машин или весь автопарк? Мы берём автопарки одним пакетом – с одной оценкой всех машин, одним договором и вывозом по вашему графику.",
   "Für Unternehmen": "Для компаний",
@@ -457,7 +457,7 @@
   "Ja. Unsere Fahrer holen die Fahrzeuge an Ihren verschiedenen Standorten ab, deutschlandweit und auf Wunsch auch im Ausland.": "Да. Наши водители забирают технику с разных площадок вашей компании по всей Германии, а по желанию и за рубежом.",
   "Wer ist mein Ansprechpartner?": "Кто будет моим контактным лицом?",
   "Sie haben während des gesamten Verkaufs einen festen Ansprechpartner, telefonisch und per WhatsApp unter +49 1514 0315387.": "На протяжении всей продажи у вас есть постоянное контактное лицо – по телефону и в WhatsApp: +49 1514 0315387.",
-  "Linienbus verkaufen: Stadt- und Überlandbus | ECS GmbH": "Продать городской и пригородный автобус | ECS GmbH",
+  "Linienbus verkaufen: Stadt- und Überlandbus | ECS Exclusive Commerce Services GmbH": "Продать городской и пригородный автобус | ECS Exclusive Commerce Services GmbH",
   "Ankauf Linienbusse": "Выкуп городских автобусов",
   "Ihre Linienbusse werden ausgemustert, weil eine Konzession endet oder neue Fahrzeuge kommen? Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an – einzeln oder als ganze Serie.": "Ваши городские автобусы списываются, потому что заканчивается концессия или поступают новые машины? Мы выкупаем городские, сочленённые и пригородные автобусы у транспортных предприятий – поштучно или целой серией.",
   "Linienbusse, die wir ankaufen": "Городские автобусы, которые мы выкупаем",
@@ -499,7 +499,7 @@
   "Ja, wenn wir es so vereinbaren. Wir planen die Abholung in Etappen, damit Ihr Betrieb weiterläuft.": "Да, если мы так договоримся. Мы планируем вывоз поэтапно, чтобы ваша работа продолжалась.",
   "Holen Sie die Busse selbst ab?": "Вы сами забираете автобусы?",
   "Ja. Unsere eigenen Fahrer holen die Fahrzeuge deutschlandweit ab und auf Wunsch auch im Ausland.": "Да. Наши водители забирают технику по всей Германии, а по желанию и за рубежом.",
-  "LKW verkaufen: Ankauf von LKW und Sattelzug | ECS GmbH": "Продать грузовик: выкуп грузовиков и тягачей | ECS GmbH",
+  "LKW verkaufen: Ankauf von LKW und Sattelzug | ECS Exclusive Commerce Services GmbH": "Продать грузовик: выкуп грузовиков и тягачей | ECS Exclusive Commerce Services GmbH",
   "Ankauf LKW": "Выкуп грузовиков",
   "LKW und Sattelzugmaschinen, die wir ankaufen": "Грузовики и седельные тягачи, которые мы выкупаем",
   "Wir kaufen LKW aller Gewichtsklassen und Aufbauarten an: Sattelzugmaschinen, Pritschen- und Planen-LKW, Koffer- und Kühlkoffer-Fahrzeuge, Kipper, Fahrgestelle sowie LKW mit Ladekran oder Ladebordwand.": "Мы выкупаем грузовики всех весовых классов и типов кузова: седельные тягачи, бортовые и тентованные грузовики, фургоны и рефрижераторы, самосвалы, шасси, а также грузовики с краном-манипулятором или гидробортом.",
@@ -542,7 +542,7 @@
   "Kaufen Sie LKW aus Österreich, der Schweiz und Tschechien an?": "Вы выкупаете грузовики из Австрии, Швейцарии и Чехии?",
   "Ja. Neben Deutschland kaufen wir auch in Österreich, der Schweiz und Tschechien an.": "Да. Помимо Германии мы выкупаем технику также в Австрии, Швейцарии и Чехии.",
   "LKW-Export und Verzollung": "Экспорт грузовиков и таможенное оформление",
-  "Reisebus verkaufen: schnell und direkt | ECS GmbH": "Продать туристический автобус быстро и напрямую | ECS GmbH",
+  "Reisebus verkaufen: schnell und direkt | ECS Exclusive Commerce Services GmbH": "Продать туристический автобус быстро и напрямую | ECS Exclusive Commerce Services GmbH",
   "Ankauf Reisebusse": "Выкуп туристических автобусов",
   "Sie möchten einen Reisebus oder mehrere Busse verkaufen? Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an – mit schneller Bewertung, klarer Zahlung und Abholung durch unsere eigenen Fahrer.": "Хотите продать туристический автобус или несколько автобусов? Мы выкупаем подержанные туристические автобусы напрямую у автобусных компаний – с быстрой оценкой, понятной оплатой и вывозом нашими водителями.",
   "Welche Reisebusse wir ankaufen": "Какие туристические автобусы мы выкупаем",
@@ -581,7 +581,7 @@
   "Aus welchen Ländern kaufen Sie Reisebusse an?": "Из каких стран вы выкупаете туристические автобусы?",
   "Wir kaufen Reisebusse in Deutschland, Österreich, der Schweiz und Tschechien an.": "Мы выкупаем туристические автобусы в Германии, Австрии, Швейцарии и Чехии.",
   "Nein. Bewertung und Angebot sind für Sie unverbindlich. Verbindlich wird der Verkauf erst mit dem unterschriebenen Kaufvertrag.": "Нет. Оценка и предложение ни к чему вас не обязывают. Продажа становится обязательной только с подписанным договором купли-продажи.",
-  "Transporter verkaufen: Sprinter, Crafter, Transit | ECS GmbH": "Продать фургон: Sprinter, Crafter, Transit | ECS GmbH",
+  "Transporter verkaufen: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Продать фургон: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Ankauf Transporter": "Выкуп фургонов",
   "Ob einzelner Kastenwagen oder mehrere Fahrzeuge aus Ihrem Betrieb: Wir kaufen Transporter wie Mercedes-Benz Sprinter, VW Crafter und Ford Transit von Unternehmen an – unkompliziert und mit Abholung durch unsere Fahrer.": "Один цельнометаллический фургон или несколько машин вашего предприятия: мы выкупаем фургоны, такие как Mercedes-Benz Sprinter, VW Crafter и Ford Transit, у компаний – просто и с вывозом нашими водителями.",
   "Transporter und Kastenwagen, die wir ankaufen": "Фургоны, которые мы выкупаем",
@@ -621,7 +621,7 @@
   "In den meisten Fällen noch am selben Tag, sobald uns die wichtigsten Daten und einige Fotos vorliegen.": "В большинстве случаев в тот же день, как только у нас есть основные данные и несколько фото.",
   "Muss ich den Transporter selbst bringen?": "Нужно ли мне самому пригнать фургон?",
   "Nein. Unsere eigenen Fahrer holen ihn an Ihrem Standort ab.": "Нет. Наши водители заберут его с вашего места.",
-  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS GmbH": "Порядок: как продать коммерческий транспорт | ECS GmbH",
+  "Ablauf: So verkaufen Sie Ihr Nutzfahrzeug | ECS Exclusive Commerce Services GmbH": "Порядок: как продать коммерческий транспорт | ECS Exclusive Commerce Services GmbH",
   "So verkaufen Sie": "Как продать",
   "Ihr Nutzfahrzeug.": "ваш коммерческий транспорт.",
   "Fünf Schritte vom ersten Anruf bis zur Abholung – für einzelne Fahrzeuge genauso wie für ganze Flotten. Sie haben dabei einen festen Ansprechpartner.": "Пять шагов от первого звонка до вывоза – для отдельных машин так же, как для целых автопарков. У вас есть постоянное контактное лицо.",
@@ -760,27 +760,27 @@
   "Standortkarte von Google Maps auf der Kontaktseite.": "Карта местоположения Google Maps на странице контактов.",
 
   /* ---- Keyword-Optimierung Ankaufseiten (09.10.2026) ---- */
-  "LKW verkaufen & LKW Ankauf bei Hannover | ECS GmbH": "Продать грузовик – выкуп грузовиков под Ганновером | ECS GmbH",
+  "LKW verkaufen & LKW Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Продать грузовик – выкуп грузовиков под Ганновером | ECS Exclusive Commerce Services GmbH",
   "LKW Ankauf": "Выкуп грузовиков",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition.": "Наш выкуп грузовиков находится недалеко от Ганновера. Отсюда мы выкупаем грузовики в Ганновере, по всей Нижней Саксонии и по всей Германии, а также в Австрии, Швейцарии и Чехии – от одной машины до всего парка транспортной компании.",
   "Was muss ich beachten, wenn ich meinen LKW verkaufe?": "На что обратить внимание при продаже грузовика?",
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "Подготовьте свидетельство о регистрации (части I и II), все ключи и отчёты о техосмотрах. Перед передачей снимите с учёта бортовое устройство для оплаты дорог, считайте данные тахографа и заблокируйте топливные карты и телематику. Подробный чек-лист вы найдёте выше на этой странице.",
   "Kaufen Sie LKW auch für den Export an?": "Вы выкупаете грузовики и на экспорт?",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "Да. Мы покупаем, продаём и экспортируем коммерческую технику – в том числе в Европу, Азию и Африку. Для вас ничего не меняется: вы продаёте нам в Германии, а экспортными документами, таможенным оформлением и транспортом занимаемся мы.",
-  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS GmbH": "Продать туристический автобус – выкуп под Ганновером | ECS GmbH",
+  "Reisebus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Продать туристический автобус – выкуп под Ганновером | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "Выкуп автобусов",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "Наш выкуп автобусов находится недалеко от Ганновера. Мы выкупаем туристические автобусы по всей Германии, в Австрии, Швейцарии и Чехии. Продаёте ли вы один автобус или сокращаете парк: мы выкупаем как отдельные машины, так и несколько автобусов сразу.",
   "Kaufen Sie Busse auch für den Export an?": "Вы выкупаете автобусы и на экспорт?",
-  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS GmbH": "Продать городской автобус – выкуп для перевозчиков | ECS GmbH",
+  "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "Продать городской автобус – выкуп для перевозчиков | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "Выкуп городских автобусов",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "Мы работаем с транспортными предприятиями, частными автобусными компаниями, работающими по заказу государства, и компаниями с собственными корпоративными перевозками. Из нашего офиса под Ганновером мы выкупаем технику по всей Германии, в Австрии, Швейцарии и Чехии.",
-  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS GmbH": "Выкуп фургонов: Sprinter, Crafter, Transit | ECS GmbH",
+  "Transporter Ankauf: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Выкуп фургонов: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "Выкуп фургонов",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Наш выкуп фургонов находится недалеко от Ганновера. Мы выкупаем технику по всей Германии, в Австрии, Швейцарии и Чехии. При нескольких фургонах мы охотно оценим все машины вместе.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "Вы выкупаете и Mercedes Sprinter?",
   "Ja. Den Mercedes-Benz Sprinter kaufen wir zum Beispiel als Kastenwagen, Pritsche, Doppelkabine, Koffer oder Kühlfahrzeug an. Dasselbe gilt für VW Crafter, Ford Transit und Iveco Daily.": "Да. Mercedes-Benz Sprinter мы выкупаем, например, как цельнометаллический фургон, бортовой, с двойной кабиной, с кузовом-фургоном или рефрижератор. То же касается VW Crafter, Ford Transit и Iveco Daily.",
   "Kaufen Sie Transporter auch für den Export an?": "Вы выкупаете фургоны и на экспорт?",
-  "Kipper, Unimog & Kommunalfahrzeuge verkaufen | ECS GmbH": "Продать самосвал, Unimog или коммунальную технику | ECS GmbH",
+  "Kipper, Unimog & Kommunalfahrzeuge verkaufen | ECS Exclusive Commerce Services GmbH": "Продать самосвал, Unimog или коммунальную технику | ECS Exclusive Commerce Services GmbH",
   "Bei diesen Fahrzeugen macht der Aufbau oft einen großen Teil des Werts aus. Deshalb schauen wir nicht nur auf das Fahrgestell, sondern auch auf Hersteller, Zustand und Betriebsstunden von Kran, Mischtrommel, Kehraufbau oder Streuer. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "У такой техники надстройка часто составляет значительную часть стоимости. Поэтому мы смотрим не только на шасси, но и на производителя, состояние и моточасы крана, барабана, подметального оборудования или распределителя. Из нашего офиса под Ганновером мы выкупаем технику по всей Германии, в Австрии, Швейцарии и Чехии.",
   "Typische Anlässe sind die Erneuerung einer Flotte, die Umstellung auf neue Antriebe, die Verkleinerung eines Standorts oder die Aufgabe eines Geschäftsbereichs. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "Типичные поводы – обновление парка, переход на новые виды привода, сокращение площадки или отказ от направления бизнеса. Из нашего офиса под Ганновером мы выкупаем технику по всей Германии, в Австрии, Швейцарии и Чехии.",
 
@@ -790,14 +790,14 @@
   /* ---- Unsere Arbeit ---- */
   /* ---- Fotos Ankaufseiten und Export ---- */
   /* ---- Keyword-Runde 25.10.2026 ---- */
-  "Nutzfahrzeug Export: Busexport & LKW Export | ECS GmbH": "Экспорт коммерческого транспорта: автобусы и грузовики | ECS GmbH",
-  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS GmbH": "Б/у коммерческий транспорт: автобусы, грузовики, Sprinter | ECS GmbH",
+  "Nutzfahrzeug Export: Busexport & LKW Export | ECS Exclusive Commerce Services GmbH": "Экспорт коммерческого транспорта: автобусы и грузовики | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge gebraucht kaufen: Busse, LKW, Sprinter | ECS Exclusive Commerce Services GmbH": "Б/у коммерческий транспорт: автобусы, грузовики, Sprinter | ECS Exclusive Commerce Services GmbH",
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "Как дилер коммерческого транспорта из Регион Ганновер мы продаём б/у туристические и городские автобусы, грузовики, седельные тягачи и фургоны, в том числе на экспорт. Позвоните нам сегодня. Наша команда поможет подобрать подходящую технику или продать ваш текущий автопарк. Также возможен приём вашей техники в зачёт.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Торговля коммерческим транспортом, выкуп и экспорт под Ганновером",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit über 250 Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "Наша компания находится в регионе Ганновер, Нижняя Саксония. Отсюда мы работаем более чем с 250 партнёрами и ведём торговлю коммерческим транспортом, импорт и экспорт по всей Европе и за её пределами.",
 
   /* ---- Ablauf-Fotos ---- */
-  "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS GmbH": "Чёрный седельный тягач MAN TGX на площадке ECS GmbH",
+  "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Чёрный седельный тягач MAN TGX на площадке ECS Exclusive Commerce Services GmbH",
   "Schwarzer Mercedes-Benz Actros mit Planenaufbau auf dem Hof": "Чёрный Mercedes-Benz Actros с тентованным кузовом на площадке",
   /* ---- Erklärfilm (Startseite, Unsere Arbeit) ---- */
   "Erklärfilm": "Видеоролик",
@@ -819,7 +819,7 @@
   "mobile.de Bewertung": "Отзыв на mobile.de",
 
   /* ---- Export EU und Export Drittland ---- */
-  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS GmbH": "Экспорт коммерческого транспорта в ЕС: документы и порядок | ECS GmbH",
+  "Nutzfahrzeug Export EU: Unterlagen & Ablauf | ECS Exclusive Commerce Services GmbH": "Экспорт коммерческого транспорта в ЕС: документы и порядок | ECS Exclusive Commerce Services GmbH",
   "Export im Überblick": "Экспорт – обзор",
   "Export in die EU": "Экспорт в ЕС",
   "Export in Drittländer": "Экспорт в третьи страны",
@@ -876,7 +876,7 @@
   "Was passiert, wenn Unterlagen fehlen?": "Что будет, если не хватает документов?",
   "Fehlen Nachweise über die Unternehmereigenschaft oder die Vertretungsbefugnis, erheben wir eine Kaution. Sie wird erstattet, sobald Sie die Unterlagen nachreichen.": "Если нет подтверждения статуса предпринимателя или полномочий представителя, мы берём залог. Он возвращается, как только вы предоставите документы.",
   "Weitere Seiten zum Export": "Другие страницы об экспорте",
-  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS GmbH": "Экспорт коммерческого транспорта в третьи страны: вывоз и таможня | ECS GmbH",
+  "Nutzfahrzeug Export Drittland: Ausfuhr & Zoll | ECS Exclusive Commerce Services GmbH": "Экспорт коммерческого транспорта в третьи страны: вывоз и таможня | ECS Exclusive Commerce Services GmbH",
   "Export Drittland": "Экспорт за пределы ЕС",
   "Nutzfahrzeug Export in Drittländer": "Экспорт коммерческого транспорта в третьи страны",
   "Ihr Bus, LKW oder Transporter soll in ein Land außerhalb der EU? Die ECS Exclusive Commerce Services GmbH bei Hannover übernimmt Ausfuhrpapiere und Zollabwicklung in Deutschland, von der Ausfuhranmeldung bis zum Ausgangsvermerk.": "Ваш автобус, грузовик или фургон отправляется в страну за пределами ЕС? ECS Exclusive Commerce Services GmbH под Ганновером берёт на себя экспортные документы и таможенное оформление в Германии — от экспортной декларации до отметки о вывозе.",
@@ -930,7 +930,7 @@
   "Fahrzeugtypen": "Типы транспорта",
   "Aktuellen Bestand ansehen": "Смотреть текущий ассортимент",
   "Mercedes-Benz Actros": "Mercedes-Benz Actros",
-  "Gebrauchte LKW, Busse und Transporter kaufen | ECS GmbH": "Купить б/у грузовики, автобусы и фургоны | ECS GmbH",
+  "Gebrauchte LKW, Busse und Transporter kaufen | ECS Exclusive Commerce Services GmbH": "Купить б/у грузовики, автобусы и фургоны | ECS Exclusive Commerce Services GmbH",
   "Regelmäßig im Angebot": "Регулярно в продаже",
   "Gebrauchte LKW, Busse und Transporter": "Б/у грузовики, автобусы и фургоны",
   "Verteiler-LKW, Sattelzugmaschinen, Kipper, Auflieger, Transporter, Busse und Radlader: Diese Fahrzeuge verkaufen wir immer wieder. Was gerade auf dem Hof bei Hannover steht, zeigt der aktuelle Bestand.": "Развозные грузовики, седельные тягачи, самосвалы, полуприцепы, фургоны, автобусы и фронтальные погрузчики: эти машины мы продаём постоянно. Что сейчас стоит на площадке под Ганновером, показывает текущий ассортимент.",
@@ -959,10 +959,10 @@
   "Kann ich mein altes Fahrzeug in Zahlung geben?": "Можно ли сдать старую машину в зачёт?",
   "Ja, eine Inzahlungnahme ist möglich. Wir bewerten Ihr Fahrzeug und verrechnen den Wert mit dem Kaufpreis.": "Да, зачёт возможен. Мы оценим вашу машину и учтём её стоимость в цене покупки.",
   "Weitere Seiten zu unseren Fahrzeugen": "Другие страницы о наших машинах",
-  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS GmbH": "Выкуп коммерческого транспорта: грузовики, автобусы, спецтехника | ECS GmbH",
+  "Nutzfahrzeug Ankauf: LKW, Busse, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Выкуп коммерческого транспорта: грузовики, автобусы, спецтехника | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeug Ankauf": "Выкуп коммерческого транспорта",
   "Wir kaufen Nutzfahrzeuge an": "Мы покупаем коммерческий транспорт",
-  "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Die ECS GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an. Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Грузовики, автобусы, фургоны, автобетоносмесители, автобетононасосы, спецтехника или целый автопарк: ECS GmbH из региона Ганновер покупает б/у коммерческий транспорт. Мы оцениваем, делаем чёткое предложение и забираем машину.",
+  "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an. Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Грузовики, автобусы, фургоны, автобетоносмесители, автобетононасосы, спецтехника или целый автопарк: ECS Exclusive Commerce Services GmbH из региона Ганновер покупает б/у коммерческий транспорт. Мы оцениваем, делаем чёткое предложение и забираем машину.",
   "Unser Ankauf": "Наш выкуп",
   "Vom Transporter bis zur Betonpumpe": "От фургона до бетононасоса",
   "Alles, was wir regelmäßig verkaufen, kaufen wir auch an: Verteiler-LKW, Sattelzugmaschinen, Kipper, Auflieger, Transporter und Reisebusse. Dazu kommen Linienbusse, Kommunal- und Sonderfahrzeuge, Betonmischer, Betonpumpen und Baumaschinen.": "Всё, что мы регулярно продаём, мы и покупаем: развозные грузовики, седельные тягачи, самосвалы, полуприцепы, фургоны и туристические автобусы. Кроме того, городские автобусы, коммунальная и специальная техника, автобетоносмесители, бетононасосы и строительная техника.",
@@ -1031,7 +1031,7 @@
   "Kipper, Betonmischer, Unimog oder Winterdienstfahrzeug: Wir bewerten auch die Aufbauten, zahlen klar und holen das Fahrzeug mit unseren Fahrern ab.": "Самосвал, бетоносмеситель, Unimog или машина для зимнего обслуживания дорог: мы оцениваем и надстройки, платим понятно и вывозим технику нашими водителями.",
   "Wir übernehmen ganze Flotten in einem Paket.": "Мы берём целые автопарки одним пакетом.",
   "Sie möchten mehrere Firmenfahrzeuge oder einen ganzen Fuhrpark abgeben? Sie bekommen eine Bewertung für alle Fahrzeuge, einen Vertrag und eine Abholung nach Ihrem Zeitplan.": "Хотите передать несколько служебных машин или весь автопарк? Вы получаете одну оценку для всех машин, один договор и вывоз по вашему графику.",
-  "Die ECS GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an.": "ECS GmbH из региона Ганновер выкупает подержанную коммерческую технику.",
+  "Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft gebrauchte Nutzfahrzeuge an.": "ECS Exclusive Commerce Services GmbH из региона Ганновер выкупает подержанную коммерческую технику.",
   "LKW, Busse, Transporter, Betonmischer, Betonpumpen, Baumaschinen oder eine ganze Flotte: Wir bewerten, machen ein klares Angebot und holen das Fahrzeug ab.": "Грузовики, автобусы, фургоны, бетоносмесители, бетононасосы, строительная техника или целый автопарк: мы оцениваем, делаем чёткое предложение и вывозим технику.",
   "Diese Fahrzeuge verkaufen wir immer wieder.": "Эту технику мы продаём снова и снова.",
   "Als Nutzfahrzeughändler aus der Region Hannover helfen wir Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich. Rufen Sie uns noch heute an.": "Как дилер коммерческой техники из региона Ганновер мы с радостью поможем вам найти подходящую машину или продать ваш текущий автопарк. Возможен также зачёт вашей машины. Позвоните нам сегодня.",
@@ -1173,7 +1173,7 @@
   "Blog": "Блог",
   "Bereiche": "Направления",
   "An": "На адрес",
-  "Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export | Blog der ECS GmbH": "Всё о коммерческом транспорте: покупка, продажа, экспорт | Блог ECS GmbH",
+  "Ratgeber Nutzfahrzeuge: Ankauf, Verkauf, Export | Blog der ECS Exclusive Commerce Services GmbH": "Всё о коммерческом транспорте: покупка, продажа, экспорт | Блог ECS Exclusive Commerce Services GmbH",
   "Blog rund um Nutzfahrzeuge": "Блог о коммерческом транспорте",
   "Wissen zu Ankauf, Verkauf und Export von Nutzfahrzeugen.": "Знания о покупке, продаже и экспорте коммерческого транспорта.",
   "Hier schreiben wir über das, was uns jeden Tag beschäftigt: worauf es beim Verkauf eines LKW oder Busses ankommt, wie ein Export in die EU oder in Drittländer abläuft und was sich im Nutzfahrzeughandel tut – aus über 30 Jahren Erfahrung.": "Здесь мы пишем о том, чем занимаемся каждый день: что важно при продаже грузовика или автобуса, как проходит экспорт в ЕС или третьи страны и что происходит в торговле коммерческим транспортом – на основе более чем 30-летнего опыта.",
@@ -1189,10 +1189,10 @@
   "Frage stellen": "Задать вопрос",
   /* ---- Busfotos (01.11.2026) ---- */
   /* ---- Kontakt: neues Hof-Foto (01.11.2026) ---- */
-  "Weiße Koffer-LKW in einer Reihe auf dem Hof der ECS GmbH bei Hannover": "Белые грузовики-фургоны в ряд на площадке ECS GmbH под Ганновером",
+  "Weiße Koffer-LKW in einer Reihe auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Белые грузовики-фургоны в ряд на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
 
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
-  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS GmbH": "Коммерческий транспорт в повседневной жизни: почему без грузовиков и автобусов ничего не работает | ECS GmbH",
+  "Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS Exclusive Commerce Services GmbH": "Коммерческий транспорт в повседневной жизни: почему без грузовиков и автобусов ничего не работает | ECS Exclusive Commerce Services GmbH",
   /* ---- Blog: Nutzfahrzeuge im Alltag (01.11.2026) ---- */
 
   /* ---- Ankauf: Abschluss ohne Zahlungsart (01.11.2026) ---- */
@@ -1203,46 +1203,46 @@
 
   /* ---- Unsere Arbeit: Bewertung mit Antos-Foto (01.11.2026) ---- */
   /* ---- Blog: Actros MP1 bis MP5 (01.11.2026) ---- */
-  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS GmbH": "Actros MP1–MP5: годы выпуска и отличия | ECS GmbH",
+  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH": "Actros MP1–MP5: годы выпуска и отличия | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Atego ---- */
-  "Mercedes Atego: Generationen, Typen und Maut | ECS GmbH": "Mercedes Atego: поколения, модели и дорожный сбор | ECS GmbH",
+  "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "Mercedes Atego: поколения, модели и дорожный сбор | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS GmbH": "MAN 12 тонн: TGL и TGM в обзоре | ECS GmbH",
+  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12 тонн: TGL и TGM в обзоре | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS GmbH": "Выкуп грузовиков под Ганновером: продать грузовик, в том числе на экспорт | ECS GmbH",
+  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Выкуп грузовиков под Ганновером: продать грузовик, в том числе на экспорт | ECS Exclusive Commerce Services GmbH",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Наш выкуп грузовиков находится недалеко от Ганновера. Отсюда мы выкупаем грузовики в Ганновере, по всей Нижней Саксонии и по всей Германии, от Гамбурга и Бремена через Северный Рейн-Вестфалию до Баварии и Берлина, а также в Австрии, Швейцарии и Чехии – от одной машины до всего парка транспортной компании. Поскольку мы сами занимаемся экспортом, мы выкупаем и грузовики на экспорт.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Наш выкуп фургонов находится недалеко от Ганновера. Мы выкупаем технику по всей Германии, от Гамбурга и Берлина до Северного Рейна-Вестфалии и Баварии, а также в Австрии, Швейцарии и Чехии. Мы выкупаем и фургоны на экспорт. При нескольких фургонах мы охотно оценим все машины вместе.",
-  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS GmbH": "Выкуп строительной и коммунальной техники: самосвалы, Unimog | ECS GmbH",
+  "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Выкуп строительной и коммунальной техники: самосвалы, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "Из строительной отрасли мы выкупаем, в частности, самосвалы и трёхсторонние самосвалы, автобетоносмесители, мультилифты, портальные погрузчики контейнеров, грузовики с краном-манипулятором и тягачи для низкорамных тралов. Мы выкупаем и строительные машины, например экскаваторы и фронтальные погрузчики, в том числе на экспорт.",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse und Omnibusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal. Auch wenn Sie Ihr Busunternehmen aufgeben, kaufen wir alle Busse in einem Paket an.": "Наш выкуп автобусов находится недалеко от Ганновера. Мы выкупаем туристические автобусы и омнибусы по всей Германии, в Австрии, Швейцарии и Чехии. Продаёте ли вы один автобус или сокращаете парк: мы выкупаем как отдельные машины, так и несколько автобусов сразу. Даже если вы закрываете автобусное предприятие, мы выкупим все автобусы одним пакетом.",
   "Unser Einkauf ist in allen 16 Bundesländern unterwegs. Ob Ihr Fahrzeug in Hamburg, Berlin, NRW, Stuttgart, München oder auf dem Land steht: Wir bewerten es, machen Ihnen ein klares Angebot und holen es bei Ihnen ab.": "Наш отдел закупок работает во всех 16 федеральных землях. Где бы ни находился ваш автомобиль – в Гамбурге, Берлине, Северном Рейне-Вестфалии, Штутгарте, Мюнхене или в сельской местности: мы оценим его, сделаем чёткое предложение и заберём его у вас.",
 
   /* ---- Blog: Arocs oder Actros, Mercedes Antos ---- */
-  "Arocs oder Actros: Was ist der Unterschied? | ECS GmbH": "Arocs или Actros: в чём разница? | ECS GmbH",
-  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS GmbH": "Mercedes Antos: модели, кабины, отличия | ECS GmbH",
+  "Arocs oder Actros: Was ist der Unterschied? | ECS Exclusive Commerce Services GmbH": "Arocs или Actros: в чём разница? | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "Mercedes Antos: модели, кабины, отличия | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS GmbH": "Седельные тягачи Volvo: FH, FH16, FM и поколения | ECS GmbH",
+  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "Седельные тягачи Volvo: FH, FH16, FM и поколения | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
-  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS GmbH": "Пробки из грузовиков на Капыкуле и Капитан-Андреево: причины и текущая ситуация | ECS GmbH",
+  "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "Пробки из грузовиков на Капыкуле и Капитан-Андреево: причины и текущая ситуация | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Sprinter 519 Bus (05.11.2026) ---- */
-  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS GmbH": "Mercedes Sprinter 519 автобус: версии, водительские права, Tempo 100 | ECS GmbH",
+  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH": "Mercedes Sprinter 519 автобус: версии, водительские права, Tempo 100 | ECS Exclusive Commerce Services GmbH",
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "Коричневый микроавтобус Mercedes-Benz Sprinter 519 CDI серии W906 с высокой крышей и тёмной тонировкой боковых окон, вид сбоку перед ангаром",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS GmbH": "Городской, междугородный или туристический автобус: различия | ECS GmbH",
-  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS GmbH": "Продажа автопарка единым пакетом | ECS GmbH",
-  "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS GmbH": "Белый трёхосный туристический автобус Volvo с открытой передней дверью и второй дверью посередине на площадке ECS GmbH",
+  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "Городской, междугородный или туристический автобус: различия | ECS Exclusive Commerce Services GmbH",
+  "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "Продажа автопарка единым пакетом | ECS Exclusive Commerce Services GmbH",
+  "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "Белый трёхосный туристический автобус Volvo с открытой передней дверью и второй дверью посередине на площадке ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Fahrzeugklassen Nutzfahrzeuge (06.11.2026) ---- */
-  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS GmbH": "Нормы Euro для грузовиков и автобусов: от Euro 3 до Euro 6 | ECS GmbH",
+  "Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS Exclusive Commerce Services GmbH": "Нормы Euro для грузовиков и автобусов: от Euro 3 до Euro 6 | ECS Exclusive Commerce Services GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus und grüner Umweltplakette an der Windschutzscheibe, schräg von vorne": "Чёрный седельный тягач MAN TGX 18.500 с высокой кабиной и зелёной экологической наклейкой на лобовом стекле, вид спереди сбоку",
-  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS GmbH": "Категории ТС N1, N2, N3, M2, M3: коммерческий транспорт простыми словами | ECS GmbH",
+  "Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH": "Категории ТС N1, N2, N3, M2, M3: коммерческий транспорт простыми словами | ECS Exclusive Commerce Services GmbH",
   "Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus vor einer Gewerbehalle, ein LKW der Fahrzeugklasse N3": "Чёрный седельный тягач MAN TGX 18.500 с высокой кабиной перед производственным зданием, грузовик категории N3",
 
   /* ---- Blog: Alt-Texte Titelbilder (05.11.2026) ---- */
@@ -1252,16 +1252,16 @@
   "Weißer MAN TGL 12-Tonner mit Kofferaufbau und kurzem Fahrerhaus von vorne auf einem Hof": "Белый 12-тонный MAN TGL с фургоном и короткой кабиной, вид спереди на площадке",
   "Blauer Mercedes-Benz Antos 1836 Verteiler-LKW mit Planenaufbau von schräg vorne, Antos-Schriftzug am Kühlergrill": "Синий развозной грузовик Mercedes-Benz Antos 1836 с тентованным кузовом, вид спереди сбоку, надпись Antos на решётке радиатора",
   "Roter Mercedes-Benz Atego Kipper der aktuellen Generation im Schnee auf einem gepflasterten Hof": "Красный самосвал Mercedes-Benz Atego текущего поколения в снегу на мощёной площадке",
-  "Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS GmbH bei Hannover": "Белый развозной грузовик Mercedes-Benz Atego с фургоном на площадке ECS GmbH под Ганновером",
+  "Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Белый развозной грузовик Mercedes-Benz Atego с фургоном на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
   "Weiße Volvo FH Sattelzugmaschine 4x2 der Generation ab 2020 mit hohem Fahrerhaus im Gewerbegebiet": "Белый седельный тягач Volvo FH 4x2 поколения с 2020 года с высокой кабиной в промышленной зоне",
 
   /* ---- Alt-Texte Seiten (05.11.2026) ---- */
-  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Чёрный седельный тягач Mercedes-Benz Actros у горного озера – ECS GmbH, выкуп и экспорт подержанной коммерческой техники",
-  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Белый седельный тягач Mercedes-Benz Actros у горного озера – ECS GmbH, выкуп и экспорт подержанной коммерческой техники",
-  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS GmbH bei Hannover": "Чёрный седельный тягач Mercedes-Benz Actros у горного озера – контакт с ECS GmbH под Ганновером",
-  "Erklärfilm der ECS GmbH: Wir kaufen Linienbusse, LKW, Sattelzüge und Transporter direkt von Unternehmen": "Видеоролик ECS GmbH: мы покупаем городские автобусы, грузовики, седельные тягачи и фургоны напрямую у компаний",
+  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS Exclusive Commerce Services GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Чёрный седельный тягач Mercedes-Benz Actros у горного озера – ECS Exclusive Commerce Services GmbH, выкуп и экспорт подержанной коммерческой техники",
+  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – ECS Exclusive Commerce Services GmbH, Ankauf und Export gebrauchter Nutzfahrzeuge": "Белый седельный тягач Mercedes-Benz Actros у горного озера – ECS Exclusive Commerce Services GmbH, выкуп и экспорт подержанной коммерческой техники",
+  "Schwarze Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS Exclusive Commerce Services GmbH bei Hannover": "Чёрный седельный тягач Mercedes-Benz Actros у горного озера – контакт с ECS Exclusive Commerce Services GmbH под Ганновером",
+  "Erklärfilm der ECS Exclusive Commerce Services GmbH: Wir kaufen Linienbusse, LKW, Sattelzüge und Transporter direkt von Unternehmen": "Видеоролик ECS Exclusive Commerce Services GmbH: мы покупаем городские автобусы, грузовики, седельные тягачи и фургоны напрямую у компаний",
   "Gebrauchter Mercedes-Benz Atego 818 Verteiler-LKW mit Kofferaufbau in der 7,5-Tonnen-Klasse": "Подержанный развозной грузовик Mercedes-Benz Atego 818 с фургоном в классе 7,5 тонны",
-  "Mercedes-Benz Atego 818 mit Kofferaufbau vor einer Gewerbehalle – Nutzfahrzeughandel der ECS GmbH bei Hannover": "Mercedes-Benz Atego 818 с фургоном перед ангаром – торговля коммерческой техникой ECS GmbH под Ганновером",
+  "Mercedes-Benz Atego 818 mit Kofferaufbau vor einer Gewerbehalle – Nutzfahrzeughandel der ECS Exclusive Commerce Services GmbH bei Hannover": "Mercedes-Benz Atego 818 с фургоном перед ангаром – торговля коммерческой техникой ECS Exclusive Commerce Services GmbH под Ганновером",
   "Gebrauchter Mercedes-Benz Arocs Dreiachs-Kipper mit angehobener Stahlmulde, ein typisches Baufahrzeug im Ankauf": "Подержанный трёхосный самосвал Mercedes-Benz Arocs с поднятым стальным кузовом – типичная строительная техника для выкупа",
   "Gebrauchter grüner MAN TGM Absetzkipper im Schnee, ein typisches Kommunalfahrzeug im Ankauf": "Подержанный зелёный бункеровоз MAN TGM на снегу – типичная коммунальная техника для выкупа",
   "Caterpillar 924H Radlader auf einem Tieflader bei der Bewertung für den Ankauf": "Колёсный погрузчик Caterpillar 924H на низкорамном трале во время оценки для выкупа",
@@ -1269,8 +1269,8 @@
   "Schwarzer Mercedes-Benz Actros MP3 Sattelzugmaschine von vorne für den Export in ein Drittland außerhalb der EU": "Чёрный седельный тягач Mercedes-Benz Actros MP3 спереди для экспорта в страну за пределами ЕС",
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Красный седельный тягач Mercedes-Benz Actros MP4 спереди для экспорта компании в ЕС",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "Белый подержанный Mercedes-Benz Atego 1230 с тентованным кузовом для экспорта в страну ЕС",
-  "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS GmbH": "Жёлтый Mercedes-AMG GT в выставочном зале – экспорт автомобилей ECS GmbH по всему миру",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS GmbH bei Hannover vor dem Export": "Белый бортовой грузовик Scania R 520 с краном-манипулятором и прицепом на площадке ECS GmbH под Ганновером перед экспортом",
+  "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Жёлтый Mercedes-AMG GT в выставочном зале – экспорт автомобилей ECS Exclusive Commerce Services GmbH по всему миру",
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "Белый бортовой грузовик Scania R 520 с краном-манипулятором и прицепом на площадке ECS Exclusive Commerce Services GmbH под Ганновером перед экспортом",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Красный Mercedes-Benz Actros при передаче со всеми экспортными документами",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "Белый седельный тягач Mercedes-Benz Actros 1842 с большой кабиной для дальних рейсов на экспорт",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Красный туристический автобус Scania на площадке – продажа автобусных парков и автопарков пакетом",
@@ -1292,14 +1292,14 @@
   "Schwarze MAN TGX Sattelzugmaschine bei der Bewertung für den LKW-Ankauf": "Чёрный седельный тягач MAN TGX во время оценки для выкупа грузовика",
   "Weißer Mercedes-Benz Actros MP3 im Abendlicht – Ankauf aller Actros-Generationen von MP1 bis MP5": "Белый Mercedes-Benz Actros MP3 в вечернем свете – выкуп всех поколений Actros от MP1 до MP5",
   "Gebrauchter Iveco Magelys Reisebus in Weiß, wie wir ihn von Busunternehmen ankaufen": "Подержанный белый туристический автобус Iveco Magelys – такие мы выкупаем у автобусных компаний",
-  "Weißer dreiachsiger Volvo Reisebus mit geöffneter Tür auf dem Hof der ECS GmbH bei Hannover": "Белый трёхосный туристический автобус Volvo с открытой дверью на площадке ECS GmbH под Ганновером",
+  "Weißer dreiachsiger Volvo Reisebus mit geöffneter Tür auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Белый трёхосный туристический автобус Volvo с открытой дверью на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
   "Silberner Setra Reisebus bei der Bewertung für den Ankauf": "Серебристый туристический автобус Setra во время оценки для выкупа",
   "Weißer Mercedes-Benz Citaro Linienbus bei der Bewertung für den Ankauf": "Белый городской автобус Mercedes-Benz Citaro во время оценки для выкупа",
   "Schwarze Mercedes-Benz Sprinter bei der Bewertung für den Transporter-Ankauf": "Чёрные Mercedes-Benz Sprinter во время оценки для выкупа фургонов",
   "Gebrauchte schwarze MAN TGX 18.500 Sattelzugmaschine vor einer Gewerbehalle": "Подержанный чёрный седельный тягач MAN TGX 18.500 перед ангаром",
   "Reihe gebrauchter weißer Koffer-LKW von MAN und Mercedes-Benz in der 12-Tonnen-Klasse auf einem Hof": "Ряд подержанных белых грузовиков-фургонов MAN и Mercedes-Benz 12-тонного класса на площадке",
   "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau von schräg vorne, ein gebrauchter Verteiler-LKW bei der Fahrzeugbewertung": "Синий Mercedes-Benz Antos 1836 с тентованным кузовом, вид спереди сбоку, подержанный развозной грузовик при оценке",
-  "Grüne Mercedes-Benz Arocs 6x4 Sattelzugmaschine – Blog der ECS GmbH rund um LKW, Busse und Nutzfahrzeuge": "Зелёный седельный тягач Mercedes-Benz Arocs 6x4 – блог ECS GmbH о грузовиках, автобусах и коммерческой технике",
+  "Grüne Mercedes-Benz Arocs 6x4 Sattelzugmaschine – Blog der ECS Exclusive Commerce Services GmbH rund um LKW, Busse und Nutzfahrzeuge": "Зелёный седельный тягач Mercedes-Benz Arocs 6x4 – блог ECS Exclusive Commerce Services GmbH о грузовиках, автобусах и коммерческой технике",
   /* ---- Startseite: Was uns unterscheidet + Vergleich (07.11.2026) ---- */
   "Warum ECS": "Почему ECS",
   "Drei Punkte, die zählen.": "Три пункта, которые важны.",
@@ -1336,17 +1336,17 @@
   "LKW, Sattelzugmaschinen, Busse und Transporter etablierter Hersteller. Jedes Fahrzeug finden Sie mit allen Bildern und Daten in unserem Bestand.": "Грузовики, седельные тягачи, автобусы и фургоны известных производителей. Каждую машину со всеми фото и данными вы найдёте в нашем наличии.",
   "Transport ins Zielland": "Доставка в страну назначения",
   "Wir liefern nach Europa, Asien, Afrika und in weitere Märkte. Ausfuhrpapiere und Zollabwicklung in Deutschland übernehmen wir komplett.": "Мы поставляем в Европу, Азию, Африку и на другие рынки. Экспортные документы и таможенное оформление в Германии полностью берём на себя.",
-  "ECS GmbH: Die Papiere liegen bereit, Ihr Fahrzeug ist abholbereit.": "ECS GmbH: Документы готовы, ваш автомобиль готов к вывозу.",
+  "ECS Exclusive Commerce Services GmbH: Die Papiere liegen bereit, Ihr Fahrzeug ist abholbereit.": "ECS Exclusive Commerce Services GmbH: Документы готовы, ваш автомобиль готов к вывозу.",
   "Schnelle Abfertigung": "Быстрое оформление",
   "Kurze Wege und schnelle Entscheidungen: Kaufvertrag und Papiere sind zügig fertig, damit Ihr Fahrzeug schnell bei Ihnen ist.": "Короткий путь и быстрые решения: договор и документы готовы быстро, чтобы ваш автомобиль скорее был у вас.",
   "Ständig „Was ist letzte Preis?“ anhören": "Постоянно слушать «Какой последний цена?»",
 
   /* ---- Blog: Ankauf, Inzahlungnahme, Nutzfahrzeug verkaufen ---- */
-  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS GmbH": "Выкуп грузовиков: порядок, стоимость и надёжные покупатели | ECS GmbH",
+  "LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS Exclusive Commerce Services GmbH": "Выкуп грузовиков: порядок, стоимость и надёжные покупатели | ECS Exclusive Commerce Services GmbH",
   "Blauer Mercedes-Benz Axor mit Pritsche und Ladekran hinter dem Fahrerhaus, ein gebrauchter Dreiachser beim LKW Ankauf, schräg von vorne": "Синий Mercedes-Benz Axor с бортовой платформой и краном-манипулятором за кабиной, подержанный трёхосный грузовик при выкупе, вид спереди сбоку",
-  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS GmbH": "Трейд-ин грузовика: как сдать грузовик в зачёт | ECS GmbH",
+  "LKW Inzahlungnahme: LKW in Zahlung geben | ECS Exclusive Commerce Services GmbH": "Трейд-ин грузовика: как сдать грузовик в зачёт | ECS Exclusive Commerce Services GmbH",
   "Schwarzer Mercedes-Benz Actros mit Planenaufbau und großem Fahrerhaus, ein gebrauchter LKW für die Inzahlungnahme, schräg von vorne auf einer Straße im Gewerbegebiet": "Чёрный Mercedes-Benz Actros с тентованным кузовом и большой кабиной, подержанный грузовик для сдачи в зачёт, вид спереди сбоку на улице промзоны",
-  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS GmbH": "Продажа коммерческого транспорта: способы, обязанности, чек-лист | ECS GmbH",
+  "Nutzfahrzeug verkaufen: Wege, Pflichten, Checkliste | ECS Exclusive Commerce Services GmbH": "Продажа коммерческого транспорта: способы, обязанности, чек-лист | ECS Exclusive Commerce Services GmbH",
   "Weißer MAN TGX Dreiachser mit Pritsche, Ladekran und Pritschen-Anhänger, ein gebrauchtes Nutzfahrzeug vor dem Verkauf auf einem gepflasterten Platz": "Белый трёхосный MAN TGX с бортовой платформой, краном-манипулятором и бортовым прицепом, подержанный коммерческий автомобиль перед продажей на мощёной площадке",
   "EU-Land": "Страна ЕС",
   "Drittland": "Третья страна",
@@ -1358,7 +1358,7 @@
   "LKW Handel": "Торговля грузовиками",
   "Omnibushandel": "Торговля автобусами",
   "Baumaschinenhandel": "Торговля строительной техникой",
-  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS GmbH": "Торговля строительной техникой: выкуп и продажа | ECS GmbH",
+  "Baumaschinenhandel: Baumaschinen Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Торговля строительной техникой: выкуп и продажа | ECS Exclusive Commerce Services GmbH",
   "Baumaschinen Händler bei Hannover": "Дилер строительной техники под Ганновером",
   "Baumaschinen Ankauf, Verkauf und Export.": "Выкуп, продажа и экспорт строительной техники.",
   "Gebrauchte Baumaschinen kaufen": "Купить подержанную строительную технику",
@@ -1375,7 +1375,7 @@
   "Häufige Fragen zum Baumaschinenhandel": "Частые вопросы о торговле строительной техникой",
   "Weitere Handelsbereiche": "Другие направления торговли",
   "DAF": "DAF",
-  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS GmbH": "Торговля грузовиками: выкуп и продажа грузовиков | ECS GmbH",
+  "LKW Handel: LKW Ankauf und LKW Verkauf | ECS Exclusive Commerce Services GmbH": "Торговля грузовиками: выкуп и продажа грузовиков | ECS Exclusive Commerce Services GmbH",
   "LKW Händler bei Hannover": "Дилер грузовиков под Ганновером",
   "LKW Ankauf, LKW Verkauf und Export.": "Выкуп грузовиков, продажа грузовиков и экспорт.",
   "LKW Verkauf: gebrauchte LKW kaufen": "Продажа грузовиков: купить подержанный грузовик",
@@ -1389,7 +1389,7 @@
   "Häufige Fragen zum LKW Handel": "Частые вопросы о торговле грузовиками",
   "Was ist der Unterschied zwischen LKW Ankauf und LKW Verkauf?": "В чём разница между выкупом и продажей грузовиков?",
   "Beim LKW Ankauf verkaufen Sie Ihren LKW an uns. Beim LKW Verkauf kaufen Sie einen gebrauchten LKW aus unserem Bestand. Als LKW Händler bieten wir beides an.": "При выкупе вы продаёте свой грузовик нам. При продаже вы покупаете подержанный грузовик из нашего наличия. Как дилер грузовиков мы предлагаем и то, и другое.",
-  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS GmbH": "Торговля коммерческим транспортом: выкуп, продажа и экспорт | ECS GmbH",
+  "Nutzfahrzeughandel: Ankauf, Verkauf und Export | ECS Exclusive Commerce Services GmbH": "Торговля коммерческим транспортом: выкуп, продажа и экспорт | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeughändler bei Hannover": "Дилер коммерческого транспорта под Ганновером",
   "Ankauf, Verkauf und Export gebrauchter Nutzfahrzeuge.": "Выкуп, продажа и экспорт подержанного коммерческого транспорта.",
   "Gebrauchte Nutzfahrzeuge kaufen": "Купить подержанный коммерческий транспорт",
@@ -1402,8 +1402,8 @@
   "Nutzfahrzeuge für den Export": "Коммерческий транспорт на экспорт",
   "Häufige Fragen zum Nutzfahrzeughandel": "Частые вопросы о торговле коммерческим транспортом",
   "Was macht ein Nutzfahrzeughandel?": "Чем занимается компания по торговле коммерческим транспортом?",
-  "Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter und Baumaschinen. Die ECS GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.": "Такая компания покупает и продаёт транспорт для коммерческого использования: грузовики, автобусы, фургоны и строительную технику. ECS GmbH берёт на себя выкуп, продажу и экспорт из одних рук.",
-  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS GmbH": "Торговля автобусами: выкуп и продажа автобусов | ECS GmbH",
+  "Ein Nutzfahrzeughandel kauft und verkauft gewerblich genutzte Fahrzeuge wie LKW, Busse, Transporter und Baumaschinen. Die ECS Exclusive Commerce Services GmbH übernimmt Ankauf, Verkauf und Export aus einer Hand.": "Такая компания покупает и продаёт транспорт для коммерческого использования: грузовики, автобусы, фургоны и строительную технику. ECS Exclusive Commerce Services GmbH берёт на себя выкуп, продажу и экспорт из одних рук.",
+  "Omnibushandel: Bushandel mit Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Торговля автобусами: выкуп и продажа автобусов | ECS Exclusive Commerce Services GmbH",
   "Bushändler bei Hannover": "Дилер автобусов под Ганновером",
   "Bushandel mit Ankauf, Verkauf und Export.": "Торговля автобусами: выкуп, продажа и экспорт.",
   "Gebrauchte Busse kaufen": "Купить подержанный автобус",
@@ -1421,10 +1421,10 @@
   /* ---- Handel-Seiten: Kaufen-Ausrichtung (15.11.) ---- */
   "Bagger, Radlader, Kipper und Baustellen-LKW sowie Fahrmischer und Autobetonpumpen. Was gerade verfügbar ist, sehen Sie im aktuellen Bestand.": "Экскаваторы, фронтальные погрузчики, самосвалы и строительные грузовики, а также автобетоносмесители и автобетононасосы. Что есть в наличии сейчас, смотрите в актуальном каталоге.",
   "Wir kaufen auch an: einzelne Baumaschinen sowie Bau- und Kommunalfahrzeuge.": "Мы также покупаем: отдельные строительные машины, а также строительную и коммунальную технику.",
-  "Die ECS GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, Betonmischer und Betonpumpen an Bauunternehmen und Händler im In- und Ausland.": "ECS GmbH торгует подержанной строительной техникой и строительными машинами. Мы продаём экскаваторы, фронтальные погрузчики, самосвалы, бетоносмесители и бетононасосы строительным компаниям и дилерам в Германии и за рубежом.",
-  "Die ECS GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.": "ECS GmbH торгует подержанными грузовиками: от 7,5-тонников и самосвалов до седельных тягачей. Мы продаём их транспортным и строительным компаниям, а также дилерам в Германии и за рубежом.",
-  "Die ECS GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, Transporter und Baumaschinen an Unternehmen im In- und Ausland.": "ECS GmbH — торговец коммерческим транспортом под Ганновером. Мы продаём подержанные грузовики, автобусы, фургоны и строительную технику компаниям в Германии и за рубежом.",
-  "Die ECS GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, Linienbusse und Kleinbusse an Busunternehmen und Händler im In- und Ausland.": "ECS GmbH — торговец автобусами под Ганновером. Мы продаём подержанные туристические, городские автобусы и микроавтобусы автобусным компаниям и дилерам в Германии и за рубежом.",
+  "Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten Baumaschinen und Baufahrzeugen. Wir verkaufen Bagger, Radlader, Kipper, Betonmischer und Betonpumpen an Bauunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH торгует подержанной строительной техникой и строительными машинами. Мы продаём экскаваторы, фронтальные погрузчики, самосвалы, бетоносмесители и бетононасосы строительным компаниям и дилерам в Германии и за рубежом.",
+  "Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH торгует подержанными грузовиками: от 7,5-тонников и самосвалов до седельных тягачей. Мы продаём их транспортным и строительным компаниям, а также дилерам в Германии и за рубежом.",
+  "Die ECS Exclusive Commerce Services GmbH ist ein Nutzfahrzeughandel bei Hannover. Wir verkaufen gebrauchte LKW, Busse, Transporter und Baumaschinen an Unternehmen im In- und Ausland.": "ECS Exclusive Commerce Services GmbH — торговец коммерческим транспортом под Ганновером. Мы продаём подержанные грузовики, автобусы, фургоны и строительную технику компаниям в Германии и за рубежом.",
+  "Die ECS Exclusive Commerce Services GmbH ist ein Omnibushandel bei Hannover. Wir verkaufen gebrauchte Reisebusse, Linienbusse und Kleinbusse an Busunternehmen und Händler im In- und Ausland.": "ECS Exclusive Commerce Services GmbH — торговец автобусами под Ганновером. Мы продаём подержанные туристические, городские автобусы и микроавтобусы автобусным компаниям и дилерам в Германии и за рубежом.",
   "Sie möchten Ihren LKW verkaufen?": "Хотите продать свой грузовик?",
   "Sie möchten ein Nutzfahrzeug verkaufen?": "Хотите продать коммерческий автомобиль?",
   "Sie möchten eine Baumaschine verkaufen?": "Хотите продать строительную машину?",
@@ -1439,15 +1439,15 @@
   "Aktuelles": "Новости",
   "Alle Neuigkeiten": "Все новости",
   "Aktuelles | Neuigkeiten der ECS Exclusive Commerce Services GmbH zu Nutzfahrzeugen": "Новости | Новости ECS Exclusive Commerce Services GmbH о коммерческом транспорте",
-  "Neuigkeiten von der ECS GmbH und Meldungen aus dem Nutzfahrzeugmarkt.": "Новости ECS GmbH и сообщения с рынка коммерческого транспорта.",
-  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS GmbH": "Продать коммерческий автомобиль на рубеже 2026/2027 годов: мы покупаем | ECS GmbH",
-  "Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS GmbH": "Ряд белых развозных грузовиков Mercedes-Benz Atego с фургоном на мощёной площадке, впереди Atego 1522 – закупка транспорта на рубеже года в ECS GmbH",
+  "Neuigkeiten von der ECS Exclusive Commerce Services GmbH und Meldungen aus dem Nutzfahrzeugmarkt.": "Новости ECS Exclusive Commerce Services GmbH и сообщения с рынка коммерческого транспорта.",
+  "Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS Exclusive Commerce Services GmbH": "Продать коммерческий автомобиль на рубеже 2026/2027 годов: мы покупаем | ECS Exclusive Commerce Services GmbH",
+  "Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS Exclusive Commerce Services GmbH": "Ряд белых развозных грузовиков Mercedes-Benz Atego с фургоном на мощёной площадке, впереди Atego 1522 – закупка транспорта на рубеже года в ECS Exclusive Commerce Services GmbH",
 
   /* ---- mobile.de-Link Menü/Footer ---- */
   "Unser Bestand auf mobile.de": "Наш автопарк на mobile.de",
 
   /* ---- Kontakt: Titelbild weißer Actros ---- */
-  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS GmbH bei Hannover": "Белый седельный тягач Mercedes-Benz Actros у горного озера – контакт с ECS GmbH под Ганновером",
+  "Weiße Mercedes-Benz Actros Sattelzugmaschine am Bergsee – Kontakt zur ECS Exclusive Commerce Services GmbH bei Hannover": "Белый седельный тягач Mercedes-Benz Actros у горного озера – контакт с ECS Exclusive Commerce Services GmbH под Ганновером",
 
   /* ---- Auf einen Blick + Exportgebiete (17.11.2026) ---- */
   "Auf einen Blick": "Коротко",
@@ -1488,25 +1488,25 @@
   "Wir exportieren Reisebusse, Linienbusse, LKW, Sattelzugmaschinen, Transporter sowie Bau- und Kommunalfahrzeuge in Länder außerhalb der EU: in europäische Drittländer, nach Asien und Afrika, darunter in die Vereinigten Arabischen Emirate, nach Saudi-Arabien und in weitere Golfstaaten. Sanktionierte Staaten beliefern wir nicht.": "Мы экспортируем туристические и городские автобусы, грузовики, седельные тягачи, фургоны, а также строительную и коммунальную технику в страны за пределами ЕС: в европейские третьи страны, в Азию и Африку, в том числе в Объединённые Арабские Эмираты, Саудовскую Аравию и другие страны Персидского залива. В страны под санкциями мы не поставляем.",
 
   /* ---- Blog Betonpumpe, Betonmischer, Kipper (17.11.2026) ---- */
-  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS GmbH": "Подержанный бетононасос: выкуп и продажа | ECS GmbH",
-  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS GmbH": "Подержанный автобетоносмеситель: выкуп и продажа | ECS GmbH",
-  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS GmbH": "Подержанный самосвал: виды, выкуп и продажа | ECS GmbH",
+  "Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS Exclusive Commerce Services GmbH": "Подержанный бетононасос: выкуп и продажа | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Подержанный автобетоносмеситель: выкуп и продажа | ECS Exclusive Commerce Services GmbH",
+  "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Подержанный самосвал: виды, выкуп и продажа | ECS Exclusive Commerce Services GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "Зелёный трёхосный Mercedes-Benz Arocs с угловатой строительной решёткой радиатора — тяжёлое строительное шасси, на которое монтируют и автобетононасосы",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "Красный трёхосный автобетоносмеситель Mercedes-Benz Actros 2641 с барабаном в красно-белую полоску, вид сбоку во всю длину на мокрой площадке",
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "Серебристый трёхосный самосвал Mercedes-Benz Actros 2646 с высоко поднятым алюминиевым кузовом на площадке предприятия, вид сбоку спереди",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS GmbH": "Ретардер грузовика: принцип работы, виды и отличие от моторного тормоза | ECS GmbH",
+  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Ретардер грузовика: принцип работы, виды и отличие от моторного тормоза | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "Белый седельный тягач Volvo FH 4x2 с высокой кабиной – магистральный грузовик, для которого Volvo предлагает гидравлический ретардер на коробке передач",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
-  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS GmbH": "Мультилифт (крюковой погрузчик): принцип работы, устройство, контейнеры и выкуп | ECS GmbH",
+  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH": "Мультилифт (крюковой погрузчик): принцип работы, устройство, контейнеры и выкуп | ECS Exclusive Commerce Services GmbH",
   "Silberner Mercedes-Benz Arocs Dreiachser mit weit angehobener Kippmulde auf einem Betriebshof, seitlich von vorne": "Серебристый трёхосный Mercedes-Benz Arocs с высоко поднятым кузовом-самосвалом на территории предприятия, вид спереди сбоку",
-  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS GmbH": "Портальный бункеровоз: принцип работы, устройство, бункеры и выкуп | ECS GmbH",
+  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH": "Портальный бункеровоз: принцип работы, устройство, бункеры и выкуп | ECS Exclusive Commerce Services GmbH",
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "Зелёный портальный бункеровоз MAN TGM 18.330 с поднятыми рычагами и висящими цепями на заснеженной площадке, вид спереди сбоку",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS GmbH": "Весовые классы грузовиков от 3,5 т до 40 т, водительские категории и тяжеловесные перевозки | ECS GmbH",
+  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "Весовые классы грузовиков от 3,5 т до 40 т, водительские категории и тяжеловесные перевозки | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "Красный седельный тягач Mercedes-Benz Arocs 1843 с трёхосным алюминиевым полуприцепом-самосвалом, автопоезд класса 40 тонн, вид спереди сбоку на площадке",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1534,14 +1534,14 @@
   "Gebrauchte LKW für Ihren Fuhrpark.": "Подержанные грузовики для вашего автопарка.",
   "Gebrauchte Busse für Ihr Unternehmen.": "Подержанные автобусы для вашей компании.",
   "Baumaschinen für Ihre Baustelle.": "Строительная техника для вашей стройки.",
-  "Gebrauchter Reisebus auf dem Hof der ECS GmbH bei Hannover": "Подержанный туристический автобус на площадке ECS GmbH под Ганновером",
-  "Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS GmbH bei Hannover": "Подержанный самосвал с поднятым кузовом на площадке ECS GmbH под Ганновером",
+  "Gebrauchter Reisebus auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Подержанный туристический автобус на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
+  "Gebrauchter Kipper mit angehobener Mulde auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Подержанный самосвал с поднятым кузовом на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
 
   /* ---- Handel-Seiten Bildtausch (21.11.) ---- */
-  "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS GmbH bei Hannover": "Подержанный белый грузовик с фургоном на площадке ECS GmbH под Ганновером",
+  "Gebrauchter weißer Koffer-LKW auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Подержанный белый грузовик с фургоном на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
 
   /* ---- Handel-Seiten schwarzer MP3 (21.11.) ---- */
-  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS GmbH bei Hannover": "Подержанный чёрный седельный тягач спереди на площадке ECS GmbH под Ганновером",
+  "Gebrauchte schwarze Sattelzugmaschine von vorne auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover": "Подержанный чёрный седельный тягач спереди на площадке ECS Exclusive Commerce Services GmbH под Ганновером",
 
   /* ---- Fotos Linienbus + Baumaschinenhandel (29.11.) ---- */
   "Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf": "Подержанный жёлтый пригородный автобус Mercedes-Benz Integro, типичный городской автобус, который мы выкупаем",
@@ -1551,9 +1551,9 @@
   "Gebrauchter weißer VW Crafter mit Kofferaufbau, ein typischer Transporter im Ankauf": "Подержанный белый VW Crafter с фургонным кузовом, типичный транспортер, который мы выкупаем",
 
   /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
-  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH": "Плата за проезд грузовиков 2027: Германия, Австрия, Нидерланды в сравнении | ECS GmbH",
-  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH": "Изменения 2027 для грузовиков и автобусов: цена CO2, Maut, ADR | ECS GmbH",
-  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH": "Сроки поставки новых грузовиков и автобусов в конце 2026: спрос на подержанные | ECS GmbH",
+  "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS Exclusive Commerce Services GmbH": "Плата за проезд грузовиков 2027: Германия, Австрия, Нидерланды в сравнении | ECS Exclusive Commerce Services GmbH",
+  "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS Exclusive Commerce Services GmbH": "Изменения 2027 для грузовиков и автобусов: цена CO2, Maut, ADR | ECS Exclusive Commerce Services GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Сроки поставки новых грузовиков и автобусов в конце 2026: спрос на подержанные | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Белый седельный тягач Volvo FH 4x2 с высокой кабиной и световой балкой на крыше, вид спереди сбоку",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Белый седельный тягач Iveco Stralis 480 с высокой кабиной и надписью 480 E6 на двери, на площадке",
   "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Несколько зелёных седельных тягачей Mercedes-Benz Axor 1840 в ряд на обочине",
@@ -1565,7 +1565,7 @@
   "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und ausgefahrenem Hakenarm, schräg von vorne": "Синий мультилифт MAN TGS 33.440 с тремя осями и выдвинутым крюковым рычагом, вид спереди сбоку",
 
   /* ---- Alt-Texte Runde 3 (04.12.2026) ---- */
-  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS GmbH verkaufen": "Чёрный туристический автобус Mercedes-Benz Tourismo без фона: продайте коммерческий транспорт компании ECS GmbH",
+  "Schwarzer Mercedes-Benz Tourismo Reisebus, freigestellt: Nutzfahrzeuge an die ECS Exclusive Commerce Services GmbH verkaufen": "Чёрный туристический автобус Mercedes-Benz Tourismo без фона: продайте коммерческий транспорт компании ECS Exclusive Commerce Services GmbH",
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Подержанный зелёный Mercedes-Benz Axor с фургоном, вид спереди, пример грузовиков в наличии",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Жёлтый фронтальный погрузчик Cat на низкорамном трале при перевозке в страну назначения",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Чёрный туристический автобус Mercedes-Benz Tourismo спереди: продать автобус под Ганновером",
@@ -1575,5 +1575,5 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Зелёный четырёхосный бетоносмеситель Mercedes-Benz Actros: выкуп коммерческого транспорта",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Четыре белых грузовика-фургона Mercedes-Benz Atego в ряд: продажа автопарка целиком",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Жёлтый гусеничный экскаватор Cat 320 с обратной лопатой: выкуп строительной техники",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS GmbH": "Грузовик-фургон Mercedes-Benz Antos спереди, подержанный коммерческий транспорт ECS GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Грузовик-фургон Mercedes-Benz Antos спереди, подержанный коммерческий транспорт ECS Exclusive Commerce Services GmbH"
 };

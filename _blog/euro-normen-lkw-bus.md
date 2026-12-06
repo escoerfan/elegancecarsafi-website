@@ -1,13 +1,13 @@
 ---
 titel: Euro 3 bis Euro 6: Schadstoffklassen bei LKW und Bus erklärt
-seitentitel: Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS GmbH
+seitentitel: Euro-Norm bei LKW und Bus: Euro 3 bis Euro 6 erklärt | ECS Exclusive Commerce Services GmbH
 beschreibung: Euro 3, 4, 5 oder 6: Welche Schadstoffklasse Ihr LKW oder Bus hat, wo sie im Fahrzeugschein steht und was sie bei Maut und Umweltzone bedeutet.
 datum: 2026-11-08
 kategorie: Wissen
 bild: ablauf-man-tgx.webp
 bild_alt: Schwarze MAN TGX 18.500 Sattelzugmaschine mit hohem Fahrerhaus und grüner Umweltplakette an der Windschutzscheibe, schräg von vorne
 bild_text: Eine MAN TGX 18.500 Sattelzugmaschine. Hinter der Windschutzscheibe klebt die grüne Umweltplakette, die es bei Diesel-LKW ab Euro 4 gibt.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Zwei LKW, gleiches Baujahr, aber eine andere Maut: Die Euro-Norm entscheidet, was ein Kilometer kostet und wo ein Fahrzeug fahren darf. Wir erklären Euro 3 bis Euro 6 und zeigen, wo die Norm im Fahrzeugschein steht.
 stichworte: Euro Norm LKW, Euronorm LKW, Euro Norm Bus, Schadstoffklasse LKW, Schadstoffklasse LKW ermitteln, Schadstoffklasse LKW Fahrzeugschein, Schadstoffklasse Tabelle LKW, LKW Euronorm Tabelle, Euronorm LKW Fahrzeugschein, Euro Norm LKW ermitteln, aktuelle Euronorm LKW, Euro 6 LKW, Euro 6 LKW ab wann, Euro 6 LKW Maut, Euro 6 Norm LKW, Euro 6 Einführung LKW, Euro VI LKW, Euro 5 LKW, Euro 5 LKW ab wann, Euro 5 LKW Maut, Euro 5 LKW Fahrverbot, Euro 5 LKW Fahrverbot Tirol, Euro 4 LKW, Euro 3 LKW, EEV, Schadstoffklasse EEV LKW, Schadstoffklasse S2 LKW, Schadstoffklasse S6, Euro 7 LKW, Euro 7 LKW ab wann, Euro 7 Busse, Emissionsschlüsselnummer, Feld 14.1 Fahrzeugschein, Feld V.9 Fahrzeugschein, Umweltplakette LKW, grüne Plakette LKW, LKW-Maut Schadstoffklasse, CO2-Klasse Maut, LKW verkaufen, LKW Ankauf, Bus Ankauf, Reisebus verkaufen, Linienbus verkaufen, Transporter verkaufen, Nutzfahrzeug Ankauf
 ---

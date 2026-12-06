@@ -1,6 +1,6 @@
 ---
 titel: LKW Ankauf: So läuft er ab und darauf sollten Sie achten
-seitentitel: LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS GmbH
+seitentitel: LKW Ankauf: Ablauf, Wert und seriöse Käufer | ECS Exclusive Commerce Services GmbH
 beschreibung: LKW Ankauf erklärt: wer gebrauchte LKW kauft, wie das Angebot entsteht, welche Angaben Sie brauchen und woran Sie einen seriösen Ankäufer erkennen.
 datum: 2026-11-09
 zeit: 10:00
@@ -8,7 +8,7 @@ kategorie: Ankauf
 bild: ablauf-axor-kran.webp
 bild_alt: Blauer Mercedes-Benz Axor mit Pritsche und Ladekran hinter dem Fahrerhaus, ein gebrauchter Dreiachser beim LKW Ankauf, schräg von vorne
 bild_text: Ein blauer Mercedes-Benz Axor mit Pritsche und Ladekran. Bei solchen LKW bewertet ein Ankäufer das Fahrgestell und den Aufbau getrennt.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Wir kaufen Ihren LKW, das versprechen viele. Wer steckt dahinter, wie entsteht das Angebot und woran erkennen Sie einen seriösen Käufer? Ein Überblick für alle, die einen gebrauchten LKW verkaufen möchten.
 stichworte: LKW Ankauf, LKW Ankauf Ablauf, LKW Ankauf in der Nähe, LKW Ankauf Export, LKW Ankauf Hannover, LKW Ankauf deutschlandweit, LKW Ankäufer, LKW Aufkäufer, wer kauft gebrauchte LKW, gebrauchte LKW Ankauf, gebrauchten LKW verkaufen, LKW verkaufen, LKW verkaufen gebraucht, LKW Wert ermitteln, Sattelzugmaschine Ankauf, Sattelzug Ankauf, Kipper Ankauf, Nutzfahrzeuge Ankauf, Nutzfahrzeug Ankauf, seriöser LKW Ankauf
 ---
@@ -127,12 +127,12 @@ Mit diesen Punkten trennen Sie schnell die guten Angebote von den schlechten:
 - Die Zulassungsbescheinigung Teil II soll herausgegeben werden, bevor das Geschäft abgeschlossen ist
 - Druck wie „das Angebot gilt nur heute“
 
-## LKW Ankauf bei der ECS GmbH
+## LKW Ankauf bei der ECS Exclusive Commerce Services GmbH
 
 Wir kaufen gebrauchte LKW und Sattelzugmaschinen aller Gewichtsklassen und Aufbauarten an, vom einzelnen Fahrzeug bis zur ganzen Flotte. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland sowie in Österreich, der Schweiz und Tschechien.
 
 - **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
-- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS GmbH
+- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung durch unsere eigenen Fahrer** an Ihrem Standort
 - **Auch für den Export:** Um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns

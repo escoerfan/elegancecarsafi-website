@@ -1,6 +1,6 @@
 ---
 titel: Lieferzeiten für neue LKW und Busse: Warum Gebrauchte so gefragt sind
-seitentitel: Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS GmbH
+seitentitel: Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH
 beschreibung: Wie lange dauert ein neuer LKW oder Reisebus? Lieferzeiten Ende 2026, volle Auftragsbücher und warum gebrauchte Nutzfahrzeuge gerade so gefragt sind.
 datum: 2026-12-02
 zeit: 12:00
@@ -8,7 +8,7 @@ kategorie: Aktuelles
 bild: blog-axor-1840-flotte.jpg
 bild_alt: Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand
 bild_text: Mehrere Mercedes-Benz Axor 1840 Sattelzugmaschinen aus einer Flotte. Gebrauchte Fahrzeuge wie diese stehen sofort bereit, während auf neue oft Monate gewartet wird.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Volle Auftragsbücher bei LKW, lange Wartezeiten bei Reisebussen, Lieferprobleme bei Elektrobussen: Wie lange man Ende 2026 auf neue Nutzfahrzeuge wartet und warum gebrauchte so gefragt sind.
 stichworte: Lieferzeit LKW, Lieferzeit neuer LKW 2026, Lieferzeit Sattelzugmaschine, Lieferzeit Reisebus, Reisebus Lieferzeit 2027, Lieferzeit Linienbus, Lieferzeit Elektrobus, neue LKW Wartezeit, Neuzulassungen LKW 2026, Gebrauchte LKW Nachfrage, Gebraucht-LKW Markt 2026, gebrauchte Busse gefragt, gebrauchten LKW kaufen sofort verfügbar, LKW verkaufen jetzt, Reisebus verkaufen, Euro 7 LKW
 ---

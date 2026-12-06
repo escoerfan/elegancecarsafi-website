@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – eigene Besucherstatistik (ohne Cookies)
+   ECS Exclusive Commerce Services GmbH – eigene Besucherstatistik (ohne Cookies)
 
    Zählt Seitenaufrufe und Kontakt-Klicks (Anruf, WhatsApp, E-Mail, Formular,
    PDF-Download). Es wird nichts auf dem Gerät gespeichert oder ausgelesen,

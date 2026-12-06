@@ -1,6 +1,6 @@
 ---
 titel: Absetzkipper: Aufbau, Funktion und was beim Kauf und Verkauf zählt
-seitentitel: Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS GmbH
+seitentitel: Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH
 beschreibung: Wie funktioniert ein Absetzkipper? Schwenkarme, Ketten und Absetzmulden nach DIN 30720 erklärt, der Unterschied zum Abrollkipper und Tipps zum Verkauf.
 datum: 2026-11-22
 zeit: 19:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-man-tgs-absetzkipper-seite.jpg
 bild_alt: Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub
 bild_text: Ein MAN TGS 18.420 als Absetzkipper. Hinter dem Fahrerhaus sieht man die Schwenkarme mit den Ketten, mit denen die Absetzmulde angehoben wird.
-bildnachweis: Fotos und Grafiken: ECS GmbH
+bildnachweis: Fotos und Grafiken: ECS Exclusive Commerce Services GmbH
 anriss: Zwei Arme, vier Ketten, eine Mulde: wie ein Absetzkipper seine Container aufnimmt, absetzt und auskippt, welche Muldengrößen es gibt und was ihn vom Abrollkipper unterscheidet.
 stichworte: Absetzkipper, Absetzkipper Funktion, Absetzkipper Aufbau, Absetzkipper gebraucht, Absetzkipper kaufen, Absetzkipper verkaufen, Absetzkipper Ankauf, Absetzmulde, Absetzcontainer, Absetzmulde Größen, DIN 30720, Absetzkipper Teleskop, Absetzkipper 2 Achser, Absetzkipper 18 t, Meiller Absetzkipper, Absetzkipper oder Abrollkipper, Containerdienst LKW, Muldenkipper, Containerfahrzeug verkaufen, LKW Ankauf
 ---

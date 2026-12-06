@@ -1,6 +1,6 @@
 ---
 titel: LKW-Tonnenklassen von 3,5 bis 40 Tonnen: Gewichte, Führerscheine und Schwertransporte
-seitentitel: LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS GmbH
+seitentitel: LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH
 beschreibung: 7,5-, 12-, 18- oder 40-Tonner? Alle LKW-Tonnenklassen mit Achsen, Führerschein, Maut und Tempo im Überblick, dazu Regeln für Schwertransporte.
 datum: 2026-11-22
 zeit: 20:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-arocs-1843-kippauflieger.webp
 bild_alt: Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof
 bild_text: Ein Mercedes-Benz Arocs 1843 mit Kippauflieger. Als Sattelzug mit fünf Achsen darf er in Deutschland bis zu 40 Tonnen wiegen, mehr geht nur mit Erlaubnis.
-bildnachweis: Fotos und Grafiken: ECS GmbH
+bildnachweis: Fotos und Grafiken: ECS Exclusive Commerce Services GmbH
 anriss: Vom Transporter bis zum Schwertransport: welche Tonnenklassen es bei LKW gibt, wie viele Achsen dazugehören, welcher Führerschein nötig ist und warum so viele LKW genau 7,49 oder 11,99 Tonnen wiegen.
 stichworte: LKW Tonnenklassen, LKW Gewichtsklassen, LKW Klassen Gewicht, 7,5 Tonner, 7,5 Tonner Führerschein, 12 Tonner, 12 Tonner Führerschein, 18 Tonner, 26 Tonner, 32 Tonner, 40 Tonner, 44 Tonner, LKW zulässiges Gesamtgewicht, Führerschein C1, Führerschein C, Führerschein CE, Führerschein C1E, LKW Führerscheinklassen, alte Klasse 3, Schwertransport, Schwertransport Genehmigung, Großraum- und Schwertransport, LKW Achsen Gewicht, LKW verkaufen, LKW Ankauf
 ---
@@ -89,7 +89,7 @@ Neben dem Gewicht gelten feste Maße ([§ 32 StVZO](https://www.gesetze-im-inter
 - Höhe höchstens 4,00 m
 - Sattelzug höchstens 16,50 m lang, Hängerzug je nach Bauart bis 18,75 m
 
-![Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS GmbH bei Hannover, ein Hängerzug der 40-Tonnen-Klasse](export-ablauf-scania-kran.webp "Ein Scania R 520 mit Pritsche, Ladekran und Anhänger. Als Hängerzug gehört er wie der Sattelzug zur 40-Tonnen-Klasse und braucht den Führerschein CE.")
+![Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover, ein Hängerzug der 40-Tonnen-Klasse](export-ablauf-scania-kran.webp "Ein Scania R 520 mit Pritsche, Ladekran und Anhänger. Als Hängerzug gehört er wie der Sattelzug zur 40-Tonnen-Klasse und braucht den Führerschein CE.")
 
 Für Sattel- und Hängerzüge braucht man die Klasse **CE**. Bei Volvo erkennt man die Leistung an der Zahl hinter der Baureihe, bei Mercedes-Benz an den letzten Ziffern: Ein Actros 1845 ist eine 18-Tonnen-Sattelzugmaschine mit 450 PS, die im Zug 40 Tonnen bewegt. Mehr dazu in [Actros MP1 bis MP5](blog-actros-mp1-bis-mp5) und [Volvo Sattelzugmaschinen](blog-volvo-sattelzugmaschinen).
 

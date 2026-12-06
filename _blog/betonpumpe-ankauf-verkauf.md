@@ -1,6 +1,6 @@
 ---
 titel: Betonpumpe kaufen oder verkaufen: Was beim Gebrauchtkauf zählt
-seitentitel: Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS GmbH
+seitentitel: Betonpumpe gebraucht: Ankauf und Verkauf erklärt | ECS Exclusive Commerce Services GmbH
 beschreibung: Autobetonpumpe gebraucht kaufen oder verkaufen: was 36-5 bedeutet, welche Unterlagen zählen, warum Pumpen meist mautfrei sind und was den Wert bestimmt.
 datum: 2026-11-17
 zeit: 10:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-arocs-gruen.jpeg
 bild_alt: Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt
 bild_text: Ein Mercedes-Benz Arocs mit Baustellen-Fahrgestell. Auf mehrachsigen Fahrgestellen dieser Art werden auch Autobetonpumpen aufgebaut.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Was bedeuten Angaben wie 36-5, welche Unterlagen gehören zu einer gebrauchten Autobetonpumpe und warum ist sie oft weniger wert, als der Neupreis vermuten lässt? Ein Überblick für Käufer und Verkäufer.
 stichworte: Betonpumpe, Autobetonpumpe, Betonpumpe gebraucht, Betonpumpe kaufen, Betonpumpe gebraucht kaufen, Betonpumpe verkaufen, Autobetonpumpe verkaufen, Betonpumpe Ankauf, Autobetonpumpe Ankauf, Betonpumpe LKW, Mastpumpe, Betonpumpe Reichhöhe, Betonpumpe Mast, Betonpumpe Maut, Betonpumpe Prüfbuch, Pumpenstunden, Autobetonpumpe Schwing, Autobetonpumpe Putzmeister, Pumpen-Fahrmischer, Betonmischer mit Pumpe, Baumaschinen Ankauf, Baufahrzeuge verkaufen
 ---
@@ -129,12 +129,12 @@ Eine neue Autobetonpumpe kostet ein Vielfaches eines normalen LKW. Viele Verkäu
 
 Am aussagekräftigsten sind deshalb konkrete Angebote von Käufern, die Betonpumpen wirklich übernehmen und weiterverkaufen können.
 
-## Betonpumpe verkaufen an die ECS GmbH
+## Betonpumpe verkaufen an die ECS Exclusive Commerce Services GmbH
 
 Wir kaufen Autobetonpumpen und Betonmischer ebenso an wie Kipper, Baustellen-LKW und andere Baufahrzeuge, vom einzelnen Fahrzeug bis zum ganzen Fuhrpark. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland.
 
 - **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
-- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS GmbH
+- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung** an Ihrem Standort
 - **Auch für den Export:** Um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns

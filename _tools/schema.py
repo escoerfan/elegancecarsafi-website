@@ -240,7 +240,7 @@ def post_images(body, url):
                'caption': text(cap.group(1)) if cap else alt, 'inLanguage': 'de-DE'}
         if credit:
             obj['creditText'] = credit
-            if credit == 'ECS GmbH':
+            if credit == 'ECS Exclusive Commerce Services GmbH':
                 obj['copyrightHolder'] = {'@id': ORG_ID}
         if m.group(1) == 'cover':
             obj['@id'] = url + '#primaryimage'

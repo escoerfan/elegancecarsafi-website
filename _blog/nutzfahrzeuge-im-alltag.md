@@ -1,13 +1,13 @@
 ---
 titel: Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft
-seitentitel: Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS GmbH
+seitentitel: Nutzfahrzeuge im Alltag: Warum ohne LKW und Bus nichts läuft | ECS Exclusive Commerce Services GmbH
 beschreibung: Vom Frühstück bis zum Linienbus: Wie oft Sie jeden Tag Nutzfahrzeugen begegnen und warum LKW, Busse und Baufahrzeuge das Rückgrat der Wirtschaft sind.
 datum: 2026-11-01
 kategorie: Wissen
 bild: angebot-atego-koffer.jpeg
-bild_alt: Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS GmbH bei Hannover
+bild_alt: Weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover
 bild_text: Ein Atego mit Kofferaufbau auf unserem Hof bei Hannover. Solche Verteiler-LKW beliefern jeden Tag Geschäfte, Baustellen und Handwerksbetriebe.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Brötchen, Busfahrt, Baustelle, Müllabfuhr: Ein ganz normaler Tag zeigt, wie sehr unser Alltag an Nutzfahrzeugen hängt.
 stichworte: Nutzfahrzeuge, Nutzfahrzeuge im Alltag, Bedeutung von Nutzfahrzeugen, Nutzfahrzeuge Wirtschaft, LKW Güterverkehr Deutschland, Linienbus Fahrgäste, Kommunalfahrzeuge, Winterdienst Fahrzeuge, Baufahrzeuge Straßenbau, Nutzfahrzeughandel, Nutzfahrzeuge Export, Nutzfahrzeug Ankauf Hannover
 ---
@@ -21,7 +21,7 @@ Brötchen, Milch, Butter, Obst: Bevor irgendetwas davon auf Ihrem Tisch lag, ist
 
 Bahn und Binnenschiff übernehmen viel bei großen Mengen über lange Strecken. Der Weg in den Supermarkt um die Ecke führt aber fast immer über die Straße. Laut [Statistischem Bundesamt](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Gueterverkehr/Tabellen/gueterbefoerderung-lr.html) wurden 2024 in Deutschland rund 3,34 Milliarden Tonnen Güter mit dem LKW befördert. Das sind knapp 79 Prozent aller transportierten Güter.
 
-![Weißer dreiachsiger Kühlauflieger mit Kühlaggregat an der Stirnseite auf dem Hof der ECS GmbH](blog-kuehlauflieger.jpeg "Ein Kühlauflieger mit Kühlaggregat an der Stirnseite. Mit solchen Aufliegern kommen frische Lebensmittel über Nacht vom Lager in die Filiale.")
+![Weißer dreiachsiger Kühlauflieger mit Kühlaggregat an der Stirnseite auf dem Hof der ECS Exclusive Commerce Services GmbH](blog-kuehlauflieger.jpeg "Ein Kühlauflieger mit Kühlaggregat an der Stirnseite. Mit solchen Aufliegern kommen frische Lebensmittel über Nacht vom Lager in die Filiale.")
 
 ## 7:15 Uhr: Mit dem Bus zur Arbeit oder zur Schule
 
@@ -49,7 +49,7 @@ Der Elektriker, der bei Ihnen die Steckdose repariert, kommt mit dem Transporter
 
 Abends geht es zum Sport. Die Halle wurde mit LKW-Ladungen Beton gebaut, die Geräte darin kamen per Spedition. Am Wochenende fährt die Mannschaft mit dem Reisebus zum Auswärtsspiel, die Schulklasse auf Klassenfahrt, der Seniorenclub zum Tagesausflug. Ein Reisebus ersetzt dabei viele einzelne Autos, und alle kommen gemeinsam an.
 
-![Weißer dreiachsiger Volvo Reisebus mit geöffneten Türen auf dem Hof der ECS GmbH](reisebus-volvo-weiss.webp "Ein Reisebus mit drei Achsen auf unserem Hof. Vereinsfahrt, Klassenfahrt, Ausflug: Reisebusse bringen Gruppen gemeinsam ans Ziel.")
+![Weißer dreiachsiger Volvo Reisebus mit geöffneten Türen auf dem Hof der ECS Exclusive Commerce Services GmbH](reisebus-volvo-weiss.webp "Ein Reisebus mit drei Achsen auf unserem Hof. Vereinsfahrt, Klassenfahrt, Ausflug: Reisebusse bringen Gruppen gemeinsam ans Ziel.")
 
 ## Die unsichtbare Schicht: Müllabfuhr, Kanal und Winterdienst
 

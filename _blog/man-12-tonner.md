@@ -1,6 +1,6 @@
 ---
 titel: MAN 12-Tonner: TGL oder TGM? Typen und Generationen
-seitentitel: MAN 12-Tonner: TGL und TGM im Überblick | ECS GmbH
+seitentitel: MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH
 beschreibung: MAN TGL 12.250 oder TGM 12.290? Was die Typenbezeichnung verrät, wie sich TGL und TGM unterscheiden und warum so viele 12-Tonner auf 11,99 t zugelassen sind.
 datum: 2026-11-02
 zeit: 14:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: ablauf-man-tgl-koffer.webp
 bild_alt: Weißer MAN TGL 12-Tonner mit Kofferaufbau und kurzem Fahrerhaus von vorne auf einem Hof
 bild_text: Ein MAN TGL mit Kofferaufbau. Als 12-Tonner ist die leichte Baureihe von MAN oft im Verteilerverkehr zu sehen.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: TGL oder TGM, 12.220 oder 12.250, BB oder BL: was die Bezeichnungen beim MAN 12-Tonner bedeuten und warum im Fahrzeugschein so oft 11,99 Tonnen stehen.
 stichworte: MAN 12 Tonner, MAN 12-Tonner, MAN TGL, MAN TGM, MAN TGL 12.250, MAN TGL 12.220, MAN TGL 12.180, MAN TGM 12.290, TGL oder TGM, MAN TGL Generationen, MAN TGL Baujahre, MAN Typenbezeichnung, 12 Tonner LKW, LKW 11,99 t, 12 Tonner verkaufen, MAN TGL verkaufen, MAN TGL Ankauf, MAN LKW Ankauf, Koffer LKW verkaufen
 ---

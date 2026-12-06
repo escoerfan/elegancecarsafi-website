@@ -1,6 +1,6 @@
 ---
 titel: 2027 für LKW- und Busunternehmen: Was sich ändert
-seitentitel: Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS GmbH
+seitentitel: Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS Exclusive Commerce Services GmbH
 beschreibung: Was ändert sich 2027 für LKW- und Busunternehmen? CO2-Preis, Mindestlohn, Maut, THG-Quote, ADR 2027 und Euro 7 im Überblick, Stand Dezember 2026.
 datum: 2026-12-02
 zeit: 10:00
@@ -8,7 +8,7 @@ kategorie: Aktuelles
 bild: blog-iveco-stralis-480.jpg
 bild_alt: Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof
 bild_text: Eine Iveco Stralis 480 Sattelzugmaschine mit Euro 6. Für Fahrzeuge wie diese bleiben Maut und CO2-Preis 2027 auf dem Niveau von 2026, die Lohnkosten steigen.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: CO2-Preis, Mindestlohn, Maut, THG-Quote, Gefahrgut und Euro 7: Was sich zum Jahreswechsel und im Lauf des Jahres 2027 für Transport- und Busunternehmen ändert und was gleich bleibt.
 stichworte: Änderungen 2027 LKW, Was ändert sich 2027 Transportunternehmen, Neuerungen 2027 Spedition, Busunternehmen 2027, CO2-Preis 2027 Diesel, CO2-Preis 2027 55 bis 65 Euro, BEHG 2027, ETS2 2028, Mindestlohn 2027 14,60, LKW-Maut 2027, Maut 2027 Deutschland, THG-Quote 2027 E-LKW, THG-Quote 2027 E-Bus, ADR 2027, ADR 2027 Übergangsfrist, Euro 7 LKW, Euro 7 Bus, Fuhrpark 2027
 ---

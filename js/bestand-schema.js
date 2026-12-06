@@ -1,5 +1,5 @@
 /* =========================================================================
-   ECS GmbH – Elegance Car Safi
+   ECS Exclusive Commerce Services GmbH – Elegance Car Safi
    Strukturierte Daten für den Fahrzeugbestand (Seite /fahrzeuge)
 
    Lädt dieselbe bestand.json wie das Fahrzeug-Widget (js/bestand.js, das
@@ -57,7 +57,7 @@
       s.textContent = JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: 'Gebrauchte Nutzfahrzeuge im Bestand der ECS GmbH',
+        name: 'Gebrauchte Nutzfahrzeuge im Bestand der ECS Exclusive Commerce Services GmbH',
         numberOfItems: items.length,
         itemListElement: items
       });

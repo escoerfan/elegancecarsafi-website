@@ -1,6 +1,6 @@
 ---
 titel: LKW Inzahlungnahme: Wann sie sich lohnt und wann nicht
-seitentitel: LKW Inzahlungnahme: LKW in Zahlung geben | ECS GmbH
+seitentitel: LKW Inzahlungnahme: LKW in Zahlung geben | ECS Exclusive Commerce Services GmbH
 beschreibung: LKW Inzahlungnahme erklärt: wie der Anrechnungswert entsteht, wann sich der getrennte Verkauf mehr lohnt und was bei Nutzfahrzeugen in den Vertrag gehört.
 datum: 2026-11-09
 zeit: 11:00
@@ -8,7 +8,7 @@ kategorie: Ankauf
 bild: ablauf-actros-planen.webp
 bild_alt: Schwarzer Mercedes-Benz Actros mit Planenaufbau und großem Fahrerhaus, ein gebrauchter LKW für die Inzahlungnahme, schräg von vorne auf einer Straße im Gewerbegebiet
 bild_text: Ein schwarzer Mercedes-Benz Actros mit Planenaufbau. Bei einer Inzahlungnahme bleibt so ein Fahrzeug oft im Einsatz, bis der Nachfolger auf dem Hof steht.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Der Händler bietet viel für Ihren alten LKW, und trotzdem kann das Geschäft teuer sein. Wie die Inzahlungnahme funktioniert, wann sie sich lohnt und worauf Sie beim Anrechnungswert achten sollten.
 stichworte: LKW Inzahlungnahme, Inzahlungnahme LKW, LKW in Zahlung geben, LKW in Zahlung nehmen, Nutzfahrzeug Inzahlungnahme, Inzahlungnahme Nutzfahrzeug, Nutzfahrzeug in Zahlung geben, Transporter Inzahlungnahme, Transporter in Zahlung geben, Bus Inzahlungnahme, Sattelzugmaschine in Zahlung geben, Anrechnungswert LKW, Altfahrzeug in Zahlung geben, LKW Inzahlungnahme Vertrag, LKW Inzahlungnahme Händler, Inzahlungnahme oder verkaufen, LKW tauschen, LKW Ankauf, LKW verkaufen, Fuhrpark erneuern
 ---
@@ -111,7 +111,7 @@ Das regelt der Vertrag. Klären Sie vorher, wer es übernimmt und ab wann Versic
 
 Das ist möglich. Bei mehreren Fahrzeugen lohnt sich aber besonders der Vergleich mit einem Gesamtangebot für die ganze Flotte.
 
-## Inzahlungnahme bei der ECS GmbH
+## Inzahlungnahme bei der ECS Exclusive Commerce Services GmbH
 
 Wenn Sie ein Fahrzeug aus [unserem Bestand](fahrzeuge) kaufen, ist eine Inzahlungnahme Ihres alten Fahrzeugs möglich. Wir bewerten Ihr Fahrzeug und verrechnen den Wert mit dem Kaufpreis. Das gilt für LKW, Transporter und Busse. Eine Übersicht nach Fahrzeugarten finden Sie unter [gebrauchte Nutzfahrzeuge](gebrauchte-nutzfahrzeuge).
 

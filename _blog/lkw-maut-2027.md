@@ -1,6 +1,6 @@
 ---
 titel: LKW-Maut 2027: Deutschland und die Nachbarländer im Vergleich
-seitentitel: LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS GmbH
+seitentitel: LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS Exclusive Commerce Services GmbH
 beschreibung: LKW-Maut 2027: Was in Deutschland gilt und was sich in Österreich, den Niederlanden, Dänemark, Tschechien und der Schweiz ändert. Mit Sätzen je Kilometer.
 datum: 2026-12-02
 zeit: 11:00
@@ -8,7 +8,7 @@ kategorie: Aktuelles
 bild: blog-volvo-fh-sattelzug.jpg
 bild_alt: Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne
 bild_text: Eine Volvo FH Sattelzugmaschine für den Fernverkehr. Wer mit ihr durch mehrere Länder fährt, zahlt 2027 je nach Land sehr unterschiedliche Maut.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: In Deutschland bleiben die Mautsätze 2027 gleich, in den Nachbarländern nicht: Österreich erhöht, die Niederlande passen an, Dänemark und Tschechien planen mehr. Der Überblick mit Sätzen je Kilometer.
 stichworte: LKW-Maut 2027, LKW Maut 2027 Deutschland, Mautsätze 2027, Maut Österreich 2027, LKW Maut Österreich 2027, Vrachtwagenheffing 2027, LKW Maut Niederlande, Maut Dänemark LKW 2027, Maut Tschechien 2027, LSVA 2027, LKW Maut Europa 2027, Mautbefreiung E-LKW, Maut ab 3,5 Tonnen, Handwerkerausnahme Maut, Maut Euro 6 Sattelzug, Mautvergleich Europa
 ---

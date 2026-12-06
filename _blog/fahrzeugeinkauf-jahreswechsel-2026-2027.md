@@ -1,15 +1,15 @@
 ---
 titel: Fahrzeugeinkauf zum Jahreswechsel 2026/2027: Wir kaufen an
-seitentitel: Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS GmbH
-beschreibung: Zum Jahreswechsel 2026/2027 kauft die ECS GmbH aus der Region Hannover gebrauchte LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge und ganze Fuhrparks an.
+seitentitel: Nutzfahrzeug verkaufen zum Jahreswechsel 2026/2027: Wir kaufen an | ECS Exclusive Commerce Services GmbH
+beschreibung: Zum Jahreswechsel 2026/2027 kauft die ECS Exclusive Commerce Services GmbH aus der Region Hannover gebrauchte LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge und ganze Fuhrparks an.
 datum: 2026-11-15
 kategorie: Aktuelles
 bild: kontakt-atego-reihe.webp
-bild_alt: Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS GmbH
+bild_alt: Reihe weißer Mercedes-Benz Atego Verteiler-LKW mit Kofferaufbau auf einem gepflasterten Hof, vorne ein Atego 1522 – Fahrzeugeinkauf zum Jahreswechsel bei der ECS Exclusive Commerce Services GmbH
 bild_text: Eine Reihe Mercedes-Benz Atego mit Kofferaufbau. Zum Jahreswechsel kaufen wir einzelne Fahrzeuge genauso wie ganze Fuhrparks an.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Zum Jahreswechsel 2026/2027 kaufen wir gezielt Fahrzeuge ein: LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge und ganze Fuhrparks. Was wir suchen und wie Sie zu einem Angebot kommen.
-stichworte: Nutzfahrzeug verkaufen Jahreswechsel, LKW verkaufen Jahresende, LKW Ankauf 2027, Bus verkaufen Jahreswechsel, Fuhrpark verkaufen Jahresende, Nutzfahrzeug Ankauf Hannover, LKW Ankauf Hannover, Fahrzeugeinkauf ECS GmbH
+stichworte: Nutzfahrzeug verkaufen Jahreswechsel, LKW verkaufen Jahresende, LKW Ankauf 2027, Bus verkaufen Jahreswechsel, Fuhrpark verkaufen Jahresende, Nutzfahrzeug Ankauf Hannover, LKW Ankauf Hannover, Fahrzeugeinkauf ECS Exclusive Commerce Services GmbH
 ---
 Zum Jahreswechsel 2026/2027 kaufen wir verstärkt gebrauchte Nutzfahrzeuge an. Wenn Sie einen LKW, einen Bus oder einen ganzen Fuhrpark abgeben möchten, ist jetzt ein guter Moment, mit uns zu sprechen. Sie bekommen ein klares Angebot, einen verbindlichen Kaufvertrag, und unsere Fahrer holen das Fahrzeug bei Ihnen ab.
 
@@ -33,7 +33,7 @@ Sie wissen nicht, ob Ihr Fahrzeug dazugehört? Schicken Sie uns einfach die Date
 
 **Das Geschäftsjahr endet.** Ein Verkauf vor dem 31. Dezember fällt noch in das laufende Geschäftsjahr. Wie sich das bei Ihnen steuerlich auswirkt, klären Sie am besten mit Ihrem Steuerberater.
 
-![Weißer Mercedes-Benz Citaro Linienbus mit Zielanzeige von vorne auf einem Betriebshof – auch Busse kauft die ECS GmbH zum Jahreswechsel an](angebot-linienbus-citaro.webp "Ein Mercedes-Benz Citaro. Neben LKW kaufen wir auch Reise-, Linien- und Kleinbusse an.")
+![Weißer Mercedes-Benz Citaro Linienbus mit Zielanzeige von vorne auf einem Betriebshof – auch Busse kauft die ECS Exclusive Commerce Services GmbH zum Jahreswechsel an](angebot-linienbus-citaro.webp "Ein Mercedes-Benz Citaro. Neben LKW kaufen wir auch Reise-, Linien- und Kleinbusse an.")
 
 ## So kommen Sie zu einem Angebot
 

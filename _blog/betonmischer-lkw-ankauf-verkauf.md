@@ -1,6 +1,6 @@
 ---
 titel: Betonmischer-LKW: Wie viel m³, welches Gewicht, was zählt beim Kauf
-seitentitel: Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS GmbH
+seitentitel: Betonmischer LKW gebraucht: Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH
 beschreibung: Betonmischer-LKW gebraucht kaufen oder verkaufen: wie viel m³ ein Fahrmischer fasst, was er wiegt, welche Varianten es gibt und was den Wert bestimmt.
 datum: 2026-11-17
 zeit: 11:00
@@ -8,7 +8,7 @@ kategorie: Wissen
 bild: blog-actros-2641-betonmischer-seite.webp
 bild_alt: Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz
 bild_text: Ein Mercedes-Benz Actros 2641 als Fahrmischer: drei Achsen, 26 Tonnen zulässiges Gesamtgewicht und rund 410 PS. Dreiachser wie dieser sind wendiger als Vierachser, laden aber weniger Beton.
-bildnachweis: Fotos: ECS GmbH
+bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Ein Fahrmischer mit 32 Tonnen fasst weniger Beton, als die Trommel vermuten lässt. Was hinter Nennvolumen, Gewicht und Varianten steckt und worauf es beim Kauf und Verkauf eines gebrauchten Betonmischers ankommt.
 stichworte: Betonmischer, Betonmischer LKW, Fahrmischer, Transportbetonmischer, Betonmischer LKW gebraucht, Betonmischer LKW kaufen, Fahrmischer kaufen, Betonmischer verkaufen, Fahrmischer verkaufen, Betonmischer Ankauf, Fahrmischer Ankauf, Betonmischer LKW wieviel m3, Fahrmischer Inhalt, Betonmischer LKW Gewicht, Betonmischer LKW Maße, Betonmischer LKW mit Pumpe, Fahrmischer mit Förderband, Fahrmischer Liebherr, Betonmischer reinigen, Mischtrommel, Baufahrzeuge verkaufen, Baumaschinen Ankauf
 ---
@@ -105,12 +105,12 @@ Wie ein Verkauf rechtlich sauber abläuft, steht in unserem Beitrag [Nutzfahrzeu
 
 Für viele gebrauchte Mischer gibt es dafür Käufer im Ausland, wo Gewichtsgrenzen und Mautsätze anders sind. Den Weg dorthin übernimmt in der Regel ein Händler mit Erfahrung im Export.
 
-## Betonmischer verkaufen an die ECS GmbH
+## Betonmischer verkaufen an die ECS Exclusive Commerce Services GmbH
 
 Wir kaufen Betonmischer und Betonpumpen ebenso an wie Kipper, Baustellen-LKW und andere Baufahrzeuge, vom einzelnen Fahrzeug bis zur ganzen Flotte. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland.
 
 - **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
-- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS GmbH
+- **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung** an Ihrem Standort
 - **Auch für den Export:** Um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns
