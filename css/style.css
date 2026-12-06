@@ -251,7 +251,7 @@ details summary::-webkit-details-marker { display: none; }
   align-items: center;
   gap: 24px;
 }
-.site-header__logo img { width: 150px; height: auto; margin-left: -14px; } /* Logo-PNG hat transparenten Rand */
+.site-header__logo img { width: 150px; height: auto; } /* weißes PNG: links kein transparenter Rand, daher bündig */
 
 .site-nav {
   display: flex;
@@ -1713,7 +1713,7 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
 .site-footer__nav { display: grid; gap: 6px; }
 .site-footer__nav a { font-size: 14px; color: var(--text); transition: color 0.2s ease; }
 .site-footer__nav a:hover { color: var(--white); }
-.site-footer__logo { width: 140px; height: auto; margin: -23px 0 0 -13px; } /* transparenter Rand im PNG */
+.site-footer__logo { width: 140px; height: auto; margin: -18px 0 0; } /* weißes PNG: nur oben/unten transparenter Rand, links bündig */
 .site-footer__about {
   font-size: 14px;
   line-height: 1.6;
@@ -2250,7 +2250,7 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
   .nav-toggle { display: block; position: relative; z-index: 60; }
   .site-header__logo { position: relative; z-index: 60; }
   .site-header__side { margin-left: auto; }
-  .site-header__logo img { width: 120px; margin-left: -11px; }
+  .site-header__logo img { width: 120px; }
 
   .hero__content { flex-direction: column; align-items: flex-start; }
   .brands { padding-block: 100px 90px; }
@@ -2383,7 +2383,6 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
 
 /* Arabisch (rechts nach links) */
 html[dir="rtl"] body { font-family: "DM Sans", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif; }
-html[dir="rtl"] .site-header__logo img { margin-left: 0; margin-right: -14px; }
 html[dir="rtl"] .legal-back { margin-left: 0; margin-right: auto; }
 html[dir="rtl"] .legal-header__inner .lang-switch + .legal-back { margin-right: 0; }
 /* Bild-Kompositionen (Hero, Bildsektionen, Globus, Logo-Laufband) bleiben
@@ -2409,7 +2408,6 @@ html[dir="rtl"] .contact__phone { text-align: right; }
 
 @media (max-width: 991px) {
   html[dir="rtl"] .site-header__side { margin-left: 0; margin-right: auto; }
-  html[dir="rtl"] .site-header__logo img { margin-right: -11px; }
   html[dir="rtl"] .stat + .stat,
   html[dir="rtl"] .export-info__item + .export-info__item { padding: 28px 0; border-right: 0; }
 }
