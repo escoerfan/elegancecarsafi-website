@@ -101,7 +101,7 @@ Ein Nutzfahrzeug selbst zu inserieren kostet Zeit und Nerven. Wer schnell und si
 
 - Maximale Schnelligkeit kein langes Warten
 - Ehrlich und transparent Zustand, Preis und Ablauf offen kommuniziert
-- Ein festes Angebot unverbindlich und ohne Verhandlungsmarathon
+- Ein Angebot unverbindlich und ohne Verhandlungsmarathon
 - Ein direkter Ansprechpartner per Telefon oder WhatsApp
 - Nationale Abholung deutschlandweit
 - Ganze Flotten im Paket ein Vertrag, eine abgestimmte Abholung
@@ -1171,7 +1171,7 @@ Sie schicken uns eine Liste Ihrer Fahrzeuge, gern als Excel-Datei: Fahrzeugart, 
 
 Wir bewerten jedes Fahrzeug auf der Liste und fassen das Ergebnis übersichtlich zusammen. Offene Fragen klären wir mit Ihrem Fuhrparkverantwortlichen.
 
-**Paketangebot**
+**Paketpreis**
 
 Sie erhalten ein Gesamtangebot für den Fuhrpark und auf Wunsch die Werte je Fahrzeug – passend für Ihre interne Freigabe.
 

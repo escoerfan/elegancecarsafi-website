@@ -1575,5 +1575,12 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Зелёный четырёхосный бетоносмеситель Mercedes-Benz Actros: выкуп коммерческого транспорта",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Четыре белых грузовика-фургона Mercedes-Benz Atego в ряд: продажа автопарка целиком",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Жёлтый гусеничный экскаватор Cat 320 с обратной лопатой: выкуп строительной техники",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Грузовик-фургон Mercedes-Benz Antos спереди, подержанный коммерческий транспорт ECS Exclusive Commerce Services GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Грузовик-фургон Mercedes-Benz Antos спереди, подержанный коммерческий транспорт ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Preisvorstellung im Formular (07.12.2026) ---- */
+  "Ein Angebot": "Предложение",
+  "Ihre Preisvorstellung": "Ваша цена",
+  "Paketpreis": "Цена за пакет",
+  "z. B. 45.000 € (bei Verkauf)": "напр. 45 000 € (при продаже)",
+  "z. B. 45.000 € netto": "напр. 45 000 € нетто"
 };

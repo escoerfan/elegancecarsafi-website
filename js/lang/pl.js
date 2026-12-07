@@ -1575,5 +1575,12 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Zielona czteroosiowa betoniarka Mercedes-Benz Actros: skup pojazdów użytkowych",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Cztery białe ciężarówki kontenerowe Mercedes-Benz Atego w rzędzie: sprzedaż floty w pakiecie",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Żółta koparka gąsienicowa Cat 320 z łyżką podsiębierną: skup maszyn budowlanych",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Ciężarówka kontenerowa Mercedes-Benz Antos z przodu, używany pojazd użytkowy ECS Exclusive Commerce Services GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Ciężarówka kontenerowa Mercedes-Benz Antos z przodu, używany pojazd użytkowy ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Preisvorstellung im Formular (07.12.2026) ---- */
+  "Ein Angebot": "Oferta",
+  "Ihre Preisvorstellung": "Twoja oczekiwana cena",
+  "Paketpreis": "Cena za pakiet",
+  "z. B. 45.000 € (bei Verkauf)": "np. 45 000 € (przy sprzedaży)",
+  "z. B. 45.000 € netto": "np. 45 000 € netto"
 };

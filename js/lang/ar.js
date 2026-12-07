@@ -1575,5 +1575,12 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "خلاطة خرسانة مرسيدس-بنز أكتروس خضراء بأربعة محاور: شراء المركبات التجارية",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "أربع شاحنات مرسيدس-بنز أتيغو بيضاء بصندوق مغلق في صف: بيع الأسطول دفعة واحدة",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "حفارة مجنزرة Cat 320 صفراء بدلو خلفي: شراء معدات البناء",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "شاحنة مرسيدس-بنز أنتوس بصندوق مغلق من الأمام، مركبة تجارية مستعملة من ECS Exclusive Commerce Services GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "شاحنة مرسيدس-بنز أنتوس بصندوق مغلق من الأمام، مركبة تجارية مستعملة من ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Preisvorstellung im Formular (07.12.2026) ---- */
+  "Ein Angebot": "عرض",
+  "Ihre Preisvorstellung": "السعر الذي تطلبونه",
+  "Paketpreis": "سعر الحزمة",
+  "z. B. 45.000 € (bei Verkauf)": "مثلاً 45.000 يورو (عند البيع)",
+  "z. B. 45.000 € netto": "مثلاً 45.000 يورو صافي"
 };

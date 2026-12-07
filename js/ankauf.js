@@ -58,6 +58,7 @@
         ['Baujahr', get('baujahr')],
         ['Kilometerstand', get('km')],
         ['Standort', get('ort')],
+        ['Preisvorstellung', get('preis')],
         ['Name', get('name')],
         ['Firma', get('firma')],
         ['Telefon', get('telefon')],

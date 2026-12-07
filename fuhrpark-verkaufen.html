@@ -35,7 +35,7 @@
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.min.css?v=20261206a">
 
-<script src="js/i18n.min.js?v=20261206a"></script>
+<script src="js/i18n.min.js?v=20261207a"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"conservative"}]}</script>
 <!-- schema:start -->
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -309,7 +309,7 @@
     "@id": "https://elegancecarsafi.com/#organization"
    },
    "keywords": "ECS Exclusive Commerce Services GmbH, ECS GmbH, Elegance Car Safi, Nutzfahrzeughandel, Nutzfahrzeuge, Export Nutzfahrzeuge, Import Nutzfahrzeuge, Hannover, Nutzfahrzeuge Hannover, Nutzfahrzeughändler Hannover, Fuhrpark verkaufen, Flottenauflösung, Nutzfahrzeug Ankauf, Nutzfahrzeug verkaufen, Busunternehmen Fahrzeuge verkaufen",
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-07",
    "primaryImageOfPage": {
     "@type": "ImageObject",
     "@id": "https://elegancecarsafi.com/fuhrpark-verkaufen#primaryimage",
@@ -595,8 +595,8 @@
         <li class="tl-step" style="--n: 3">
           <span class="tl-step__num" aria-hidden="true">03</span>
           <article class="tl-card reveal">
-            <div class="tl-visual tl-visual--doc" aria-hidden="true"><div class="mk-scene"><span class="mk-sheet mk-sheet--ghost"></span><div class="mk-sheet "><div class="mk-bar"><img src="assets/img/opt/logo-ecs-weiss-360.webp" alt="" width="360" height="202" loading="lazy"><span>Paketangebot</span></div><span class="mk-lines"><i style="width:78%"></i><i style="width:92%"></i><i style="width:64%"></i></span><ul class="mk-rows"><li class="mk-in" style="--d:150ms"><span>Fahrzeug <span data-no-i18n>01</span></span><span data-no-i18n>€ ••.•••</span></li><li class="mk-in" style="--d:270ms"><span>Fahrzeug <span data-no-i18n>02</span></span><span data-no-i18n>€ ••.•••</span></li><li class="mk-in" style="--d:390ms"><span>Fahrzeug <span data-no-i18n>03</span></span><span data-no-i18n>€ ••.•••</span></li></ul><div class="mk-sum"><span>Gesamtangebot</span><b><span data-no-i18n>€ ••.•••</span></b></div></div><span class="mk-chip mk-chip--float mk-in" style="--d:350ms"><span class="mk-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Werte je Fahrzeug</span></div></div>
-            <h3 class="tl-card__title">Paketangebot</h3>
+            <div class="tl-visual tl-visual--doc" aria-hidden="true"><div class="mk-scene"><span class="mk-sheet mk-sheet--ghost"></span><div class="mk-sheet "><div class="mk-bar"><img src="assets/img/opt/logo-ecs-weiss-360.webp" alt="" width="360" height="202" loading="lazy"><span>Paketpreis</span></div><span class="mk-lines"><i style="width:78%"></i><i style="width:92%"></i><i style="width:64%"></i></span><ul class="mk-rows"><li class="mk-in" style="--d:150ms"><span>Fahrzeug <span data-no-i18n>01</span></span><span data-no-i18n>€ ••.•••</span></li><li class="mk-in" style="--d:270ms"><span>Fahrzeug <span data-no-i18n>02</span></span><span data-no-i18n>€ ••.•••</span></li><li class="mk-in" style="--d:390ms"><span>Fahrzeug <span data-no-i18n>03</span></span><span data-no-i18n>€ ••.•••</span></li></ul><div class="mk-sum"><span>Gesamtangebot</span><b><span data-no-i18n>€ ••.•••</span></b></div></div><span class="mk-chip mk-chip--float mk-in" style="--d:350ms"><span class="mk-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Werte je Fahrzeug</span></div></div>
+            <h3 class="tl-card__title">Paketpreis</h3>
             <p class="tl-card__body">Sie erhalten ein Gesamtangebot für den Fuhrpark und auf Wunsch die Werte je Fahrzeug – passend für Ihre interne Freigabe.</p>
           </article>
         </li>
@@ -791,9 +791,15 @@
             <input id="a-km" name="km" type="text" inputmode="numeric" placeholder="z. B. 650.000">
           </div>
         </div>
-        <div class="field">
-          <label for="a-ort">Standort des Fahrzeugs</label>
-          <input id="a-ort" name="ort" type="text" placeholder="PLZ und Ort">
+        <div class="form-row">
+          <div class="field">
+            <label for="a-ort">Standort des Fahrzeugs</label>
+            <input id="a-ort" name="ort" type="text" placeholder="PLZ und Ort">
+          </div>
+          <div class="field">
+            <label for="a-preis">Ihre Preisvorstellung</label>
+            <input id="a-preis" name="preis" type="text" placeholder="z. B. 45.000 € netto">
+          </div>
         </div>
         <div class="form-row">
           <div class="field">
@@ -983,7 +989,7 @@
 <script src="js/statistik.min.js?v=20261116a" defer></script>
 <script src="js/main.min.js?v=20261206a" defer></script>
 
-<script src="js/anfrage.min.js?v=20261122a" defer></script>
-<script src="js/ankauf.min.js?v=20261122a" defer></script>
+<script src="js/anfrage.min.js?v=20261207a" defer></script>
+<script src="js/ankauf.min.js?v=20261207a" defer></script>
 </body>
 </html>

@@ -1591,5 +1591,12 @@
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Green four-axle Mercedes-Benz Actros concrete mixer: commercial vehicle purchase",
   "Vier weiße Mercedes-Benz Atego Koffer-LKW in einer Reihe: Fuhrpark im Paket verkaufen": "Four white Mercedes-Benz Atego box trucks in a row: sell your fleet as a package",
   "Gelber Cat 320 Kettenbagger mit Tieflöffel: Baumaschinen Ankauf": "Yellow Cat 320 crawler excavator with backhoe bucket: construction machinery purchase",
-  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Mercedes-Benz Antos box truck from the front, used commercial vehicle from ECS Exclusive Commerce Services GmbH"
+  "Mercedes-Benz Antos Koffer-LKW von vorne, gebrauchtes Nutzfahrzeug der ECS Exclusive Commerce Services GmbH": "Mercedes-Benz Antos box truck from the front, used commercial vehicle from ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Preisvorstellung im Formular (07.12.2026) ---- */
+  "Ein Angebot": "An offer",
+  "Ihre Preisvorstellung": "Your asking price",
+  "Paketpreis": "Package price",
+  "z. B. 45.000 € (bei Verkauf)": "e.g. €45,000 (if you are selling)",
+  "z. B. 45.000 € netto": "e.g. €45,000 net"
 };

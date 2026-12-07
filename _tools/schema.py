@@ -471,6 +471,8 @@ def build(path):
 if __name__ == '__main__':
     changed = []
     for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        if '</head>' not in open(p, encoding='utf-8').read():
+            continue        # z. B. google…html (Search-Console-Bestätigung)
         r = build(p)
         if r:
             changed.append(r)

@@ -291,7 +291,7 @@ PAGES = {
     'fuhrpark-verkaufen.html': [
         v_table('Fahrzeugliste'),
         v_table('Bewertung', checked=True),
-        v_offer('Paketangebot', [('Fahrzeug ' + nt('01'), nt('€ ••.•••')), ('Fahrzeug ' + nt('02'), nt('€ ••.•••')),
+        v_offer('Paketpreis', [('Fahrzeug ' + nt('01'), nt('€ ••.•••')), ('Fahrzeug ' + nt('02'), nt('€ ••.•••')),
                                  ('Fahrzeug ' + nt('03'), nt('€ ••.•••'))], 'Gesamtangebot', 'Werte je Fahrzeug'),
         v_sign('Kaufvertrag', ['Verkäufer', 'Käufer'], 'Ein Vertrag für alle Fahrzeuge'),
         v_schedule('kontakt-atego-reihe', '50% 62%'),
