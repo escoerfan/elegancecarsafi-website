@@ -12,6 +12,10 @@
   sonst das og:image der Seite
 - Blog: blog.html und aktuelles.html als Blog (mit Liste der Beiträge), Beiträge (og:type article,
   erzeugt von _tools/blog.py) als BlogPosting unter Startseite > Blog bzw. > Aktuelles
+- Seiten mit Erklärfilm (<video class="film__video">): VideoObject (Dauer aus der MP4-Datei)
+- Startseite: AutoDealer.hasOfferCatalog mit allen Leistungsseiten
+- Im selben Block (unsichtbar): <meta name="robots"> mit großen Bild-/Video-Vorschauen und der
+  Link auf den RSS-Feed des Blogs (feed.xml, erzeugt von _tools/feed.py)
 Keine Bewertungen (Review/AggregateRating), weil es keine belegten gibt.
 Der Fahrzeugbestand (Vehicle/Offer) kommt per JS: js/bestand-schema.js.
 
@@ -181,6 +185,92 @@ AREA = {
 AREA.update({k: [{'@type': 'Country', 'name': 'Deutschland'}] + EXPORT_AREA
              for k in ('nutzfahrzeughandel', 'lkw-handel', 'omnibushandel', 'baumaschinenhandel')})
 
+# Unsichtbare Kopfzeilen, die im Schema-Block mitgeschrieben werden (07.12.2026):
+# große Bildvorschau in Google (Suche, Bilder, Discover), Snippet- und Videovorschau ohne Längengrenze,
+# dazu der RSS-Feed des Blogs, damit Suchmaschinen und Feed-Leser neue Beiträge schneller finden.
+HEAD_EXTRA = ('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">\n'
+              '<link rel="alternate" type="application/rss+xml" title="Blog der ECS Exclusive Commerce Services GmbH" href="'
+              + BASE + 'feed.xml">')
+
+# Erklärfilm (27.10.2026) – Startseite und Unsere Arbeit
+VIDEO = {
+    'file': 'assets/video/ecs-erklaerfilm.mp4',
+    'name': 'Erklärfilm: So kauft die ECS Exclusive Commerce Services GmbH Ihr Fahrzeug an',
+    'description': ('Kurzer Erklärfilm der ECS Exclusive Commerce Services GmbH aus der Region Hannover: '
+                    'Wir kaufen gebrauchte Busse, LKW und Transporter direkt von Unternehmen. Sie schicken Fotos, '
+                    'wir bewerten und machen ein festes Angebot, unser Fahrer holt das Fahrzeug ab. '
+                    'Export und Verzollung übernehmen wir ebenfalls.'),
+    'thumbnail': ['assets/img/opt/erklaerfilm-poster-1920.jpg', 'assets/img/opt/erklaerfilm-poster-960.jpg',
+                  'assets/img/opt/erklaerfilm-poster-hoch-1080.jpg'],
+    'uploadDate': '2026-10-27T13:57:26+01:00',      # Commit des Films
+    'captions': ('de', 'en', 'pl', 'ru', 'es', 'ar'),
+}
+
+
+def mp4_seconds(path):
+    """Dauer einer MP4-Datei in Sekunden (aus dem mvhd-Kopf, ohne ffprobe)."""
+    import struct
+    data = open(path, 'rb').read()
+    i = data.find(b'mvhd')
+    if i < 0:
+        return 0
+    if data[i + 4] == 0:
+        scale, dur = struct.unpack('>II', data[i + 16:i + 24])
+    else:
+        scale, dur = struct.unpack('>IQ', data[i + 24:i + 36])
+    return round(dur / scale) if scale else 0
+
+
+def video_object(url):
+    secs = mp4_seconds(os.path.join(ROOT, VIDEO['file']))
+    obj = {'@type': 'VideoObject', '@id': url + '#video', 'name': VIDEO['name'],
+           'description': VIDEO['description'],
+           'thumbnailUrl': [BASE + t for t in VIDEO['thumbnail']],
+           'uploadDate': VIDEO['uploadDate'],
+           'contentUrl': BASE + VIDEO['file'], 'encodingFormat': 'video/mp4',
+           'width': 1920, 'height': 1080, 'inLanguage': 'de-DE',
+           'isFamilyFriendly': True,
+           'caption': [{'@type': 'MediaObject', 'contentUrl': BASE + 'assets/video/ecs-erklaerfilm.%s.vtt' % c,
+                        'encodingFormat': 'text/vtt', 'inLanguage': c} for c in VIDEO['captions']],
+           'publisher': {'@id': ORG_ID}, 'creator': {'@id': ORG_ID},
+           'copyrightHolder': {'@id': ORG_ID}, 'about': {'@id': DEALER_ID}}
+    if secs:
+        obj['duration'] = 'PT%dS' % secs
+    return obj
+
+
+def offer_catalog():
+    """Leistungen als OfferCatalog (Startseite): Ankauf, Handel/Verkauf, Export – je mit Seite."""
+    groups = [('Ankauf', [k for k in SERVICES if PARENT.get(k) == 'unsere-arbeit']),
+              ('Handel und Verkauf', ['gebrauchte-nutzfahrzeuge', 'nutzfahrzeughandel', 'lkw-handel',
+                                      'omnibushandel', 'baumaschinenhandel']),
+              ('Export', ['export', 'export-eu', 'export-drittland'])]
+    return {'@type': 'OfferCatalog', 'name': 'Leistungen der ECS Exclusive Commerce Services GmbH',
+            'itemListElement': [
+                {'@type': 'OfferCatalog', 'name': g, 'itemListElement': [
+                    {'@type': 'Offer', 'itemOffered': {'@type': 'Service', '@id': BASE + k + '#service',
+                                                       'name': SERVICES[k][0], 'url': BASE + k}}
+                    for k in keys]}
+                for g, keys in groups]}
+
+
+def post_summary(slug):
+    """Kurzangaben eines Beitrags für die Beitragsliste auf /blog und /aktuelles."""
+    path = os.path.join(ROOT, slug + '.html')
+    if not os.path.exists(path):
+        return {'@id': BASE + slug + '#article'}
+    src = open(path, encoding='utf-8').read()
+    head = src[:src.index('</head>')]
+    body = src[src.index('<main'):src.index('</main>')]
+    h1 = re.search(r'<h1[^>]*>([\s\S]*?)</h1>', body)
+    item = {'@type': 'BlogPosting', '@id': BASE + slug + '#article', 'url': BASE + slug,
+            'headline': text(h1.group(1)) if h1 else meta(head, 'property', 'og:title'),
+            'datePublished': meta(head, 'property', 'article:published_time')}
+    img = meta(head, 'property', 'og:image')
+    if img:
+        item['image'] = img
+    return item
+
 
 def modified(path, src):
     """dateModified: heute, wenn sich der Inhalt (ohne Schema-Block) gegenüber dem letzten Commit
@@ -192,6 +282,11 @@ def modified(path, src):
     old = git('show', 'HEAD:' + name)
     if not old or strip(old) != strip(src):
         return datetime.date.today().isoformat()
+    # Inhalt unverändert: bisheriges dateModified behalten. Sonst würde jeder Commit, der nur den
+    # Schema-Block ändert, das Datum aller Seiten auf heute setzen (falsches Signal an Google).
+    kept = re.search(r'"@type": "WebPage",[\s\S]*?"dateModified": "(\d{4}-\d{2}-\d{2})"', src)
+    if kept:
+        return kept.group(1)
     return git('log', '-1', '--format=%cs', '--', name).strip() or datetime.date.today().isoformat()
 
 
@@ -336,19 +431,28 @@ def build(path):
                       'isPartOf': {'@id': BASE + ('aktuelles' if meta(head, 'property', 'article:section') == 'Aktuelles' else 'blog') + '#blog'}})
         if meta(head, 'property', 'article:section'):
             graph[-1]['articleSection'] = meta(head, 'property', 'article:section')
+        art = re.search(r'<article[^>]*>([\s\S]*?)</article>', body)
+        if art:
+            graph[-1]['wordCount'] = len(text(art.group(1)).split())
     if slug in ('blog', 'aktuelles'):
         posts = re.findall(r'<a class="blog-card__link" href="(blog-[a-z0-9-]+)"', body)
         name = 'Blog der ECS Exclusive Commerce Services GmbH' if slug == 'blog' else 'Aktuelles der ECS Exclusive Commerce Services GmbH'
         graph.append({'@type': 'Blog', '@id': url + '#blog', 'url': url, 'name': name,
                       'description': desc, 'inLanguage': 'de-DE', 'publisher': {'@id': ORG_ID},
-                      'blogPost': [{'@id': BASE + p + '#article'} for p in posts]})
+                      'blogPost': [post_summary(p) for p in dict.fromkeys(posts)]})
 
     faqs = faq_items(body)
     if faqs:
         graph.append({'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'mainEntity': faqs})
 
+    if '<video class="film__video"' in body:                  # Erklärfilm
+        graph.append(video_object(url))
+        page['video'] = {'@id': url + '#video'}
+    if not slug:                                             # Startseite: Leistungskatalog
+        graph[1] = dict(DEALER, hasOfferCatalog=offer_catalog())
+
     data = {'@context': 'https://schema.org', '@graph': graph}
-    block = (START + '\n<script type="application/ld+json">\n' +
+    block = (START + '\n' + HEAD_EXTRA + '\n<script type="application/ld+json">\n' +
              json.dumps(data, ensure_ascii=False, indent=1) + '\n</script>\n' + END)
 
     if START in src:

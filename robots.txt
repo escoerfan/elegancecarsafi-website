@@ -32,4 +32,4 @@ Allow: /
 
 Sitemap: https://elegancecarsafi.com/sitemap.xml
 
-# Für KI-Dienste: Firmenprofil https://elegancecarsafi.com/llms.txt · Volltext https://elegancecarsafi.com/llms-full.txt
+# Für KI-Dienste: Firmenprofil https://elegancecarsafi.com/llms.txt · Volltext https://elegancecarsafi.com/llms-full.txt · Blog-Feed https://elegancecarsafi.com/feed.xml

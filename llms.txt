@@ -18,6 +18,7 @@
 - Kontakt: Telefon und WhatsApp +49 1514 0315387 · info@elegancecarsafi.com
 - Öffnungszeiten: Mo–Do 8–18 Uhr, Fr 8–12 Uhr
 - Volltext der wichtigsten Seiten: [llms-full.txt](https://elegancecarsafi.com/llms-full.txt)
+- Neue Blog-Beiträge als Feed (RSS): [feed.xml](https://elegancecarsafi.com/feed.xml)
 
 ## Kurzantworten
 

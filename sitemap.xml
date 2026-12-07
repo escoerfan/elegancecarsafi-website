@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://elegancecarsafi.com/</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/hero-actros-weiss-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/erklaerfilm-poster-1920.jpg</image:loc></image:image>
@@ -8,6 +8,15 @@
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/pitch-atego-koffer-1448.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/icon-3d-vertrag-400.png</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-tourismo-1140.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://elegancecarsafi.com/assets/img/opt/erklaerfilm-poster-1920.jpg</video:thumbnail_loc>
+      <video:title>Erklärfilm: So kauft die ECS Exclusive Commerce Services GmbH Ihr Fahrzeug an</video:title>
+      <video:description>Kurzer Erklärfilm der ECS Exclusive Commerce Services GmbH aus der Region Hannover: Wir kaufen gebrauchte Busse, LKW und Transporter direkt von Unternehmen. Sie schicken Fotos, wir bewerten und machen ein festes Angebot, unser Fahrer holt das Fahrzeug ab. Export und Verzollung übernehmen wir ebenfalls.</video:description>
+      <video:content_loc>https://elegancecarsafi.com/assets/video/ecs-erklaerfilm.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-10-27T13:57:26+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url><loc>https://elegancecarsafi.com/aktuelles</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/blog-axor-1840-flotte-1600.jpg</image:loc></image:image>
@@ -19,7 +28,6 @@
   <url><loc>https://elegancecarsafi.com/bau-und-kommunalfahrzeuge-verkaufen</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/bau-arocs-kipper-1448.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-man-absetzkipper-1672.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/angebot-radlader-cat-720.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/angebot-radlader-cat-877.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-axor-gruen-1320.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-cat-bagger-1140.png</image:loc></image:image>
@@ -295,7 +303,6 @@
   <url><loc>https://elegancecarsafi.com/export</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/export-amg-halle-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/export-ablauf-scania-kran-1473.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/export-eu-actros-rot-960.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/export-eu-actros-rot-1320.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/export-actros-weiss-front-1332.jpg</image:loc></image:image>
   </url>
@@ -333,7 +340,6 @@
   </url>
   <url><loc>https://elegancecarsafi.com/linienbus-verkaufen</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/linienbus-integro-gelb-1600.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/angebot-linienbus-citaro-720.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/angebot-linienbus-citaro-889.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-citaro-1140.png</image:loc></image:image>
   </url>
@@ -348,7 +354,6 @@
   <url><loc>https://elegancecarsafi.com/lkw-verkaufen</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/lkw-man-tgx-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-axor-kran-1672.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-man-tgx-960.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-man-tgx-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-axor-gruen-1320.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-actros-szm-1140.png</image:loc></image:image>
@@ -375,13 +380,11 @@
   <url><loc>https://elegancecarsafi.com/reisebus-verkaufen</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/reisebus-magelys-1448.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/reisebus-volvo-weiss-1320.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/reisebus-magelys-960.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/reisebus-setra-silber-1320.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-tourismo-reisebus-1140.png</image:loc></image:image>
   </url>
   <url><loc>https://elegancecarsafi.com/transporter-verkaufen</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/transporter-crafter-koffer-1448.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/bewertung-sprinter-960.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/bewertung-sprinter-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/kontakt-sprinter-1140.png</image:loc></image:image>
   </url>
@@ -391,10 +394,18 @@
   <url><loc>https://elegancecarsafi.com/unsere-arbeit</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/erklaerfilm-poster-1920.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/lkw-man-tgx-1672.jpg</image:loc></image:image>
-    <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-man-tgx-960.webp</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-man-tgx-1672.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/ablauf-axor-gruen-1320.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/pitch-lkw-reihe-1448.jpg</image:loc></image:image>
     <image:image><image:loc>https://elegancecarsafi.com/assets/img/opt/antos-1836-blau-1536.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://elegancecarsafi.com/assets/img/opt/erklaerfilm-poster-1920.jpg</video:thumbnail_loc>
+      <video:title>Erklärfilm: So kauft die ECS Exclusive Commerce Services GmbH Ihr Fahrzeug an</video:title>
+      <video:description>Kurzer Erklärfilm der ECS Exclusive Commerce Services GmbH aus der Region Hannover: Wir kaufen gebrauchte Busse, LKW und Transporter direkt von Unternehmen. Sie schicken Fotos, wir bewerten und machen ein festes Angebot, unser Fahrer holt das Fahrzeug ab. Export und Verzollung übernehmen wir ebenfalls.</video:description>
+      <video:content_loc>https://elegancecarsafi.com/assets/video/ecs-erklaerfilm.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-10-27T13:57:26+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>

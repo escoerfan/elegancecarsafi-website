@@ -1,9 +1,11 @@
 #!/bin/sh
-# Vor jedem Commit: Sitemap und strukturierte Daten (JSON-LD) neu erzeugen,
+# Vor jedem Commit: strukturierte Daten (JSON-LD), Sitemap und Blog-Feed neu erzeugen,
 # CSS/JS verkleinern (*.min.css / *.min.js) und geänderte Dateien mitcommitten.
+# Reihenfolge: schema.py zuerst – sitemap.py und feed.py lesen dessen JSON-LD.
 # Aktiviert über:  git config core.hooksPath _tools/hooks
-python3 _tools/sitemap.py >/dev/null && git add sitemap.xml
 for f in $(python3 _tools/schema.py); do git add "$f"; done
+python3 _tools/sitemap.py >/dev/null && git add sitemap.xml
+python3 _tools/feed.py >/dev/null && git add feed.xml
 python3 _tools/llms_full.py >/dev/null && git add llms-full.txt
 python3 _tools/minify.py >/dev/null || { echo "pre-commit: Verkleinern von CSS/JS fehlgeschlagen" >&2; exit 1; }
 git add css/*.min.css js/*.min.js
