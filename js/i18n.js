@@ -1,6 +1,6 @@
 /* =========================================================================
    ECS Exclusive Commerce Services GmbH – Sprachumschaltung
-   Deutsch ist die Originalsprache im HTML. Für EN/PL/RU/ES/AR liegen die
+   Deutsch ist die Originalsprache im HTML. Für EN/PL/UK/ES/AR liegen die
    Übersetzungen in js/lang/<code>.js (Schlüssel = deutscher Originaltext,
    Leerzeichen zusammengefasst). Die Engine ersetzt Textknoten und einige
    Attribute; per MutationObserver auch Inhalte, die Skripte nachladen
@@ -15,13 +15,13 @@
     ['de', 'Deutsch'],
     ['en', 'English'],
     ['pl', 'Polski'],
-    ['ru', 'Русский'],
+    ['uk', 'Українська'],
     ['es', 'Español'],
     ['ar', 'العربية']
   ];
   var RTL = { ar: true };
   var STORE_KEY = 'ecs-lang';
-  var VERSION = '20261207a';
+  var VERSION = '20261207b';
   var ATTRS = ['alt', 'aria-label', 'placeholder', 'title'];
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, svg: 1, SVG: 1, TEXTAREA: 1 };
 
@@ -41,8 +41,15 @@
     try { localStorage.setItem(STORE_KEY, code); } catch (e) { /* privat */ }
   }
 
+  /* Unbekannte Codes (z. B. eine früher gespeicherte, inzwischen entfernte Sprache)
+     fallen auf Deutsch zurück und werden aus dem Speicher gelöscht */
   var param = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1];
-  var lang = isKnown(param) ? param : (isKnown(readStored()) ? readStored() : 'de');
+  var stored = readStored();
+  if (stored && !isKnown(stored)) {
+    stored = null;
+    try { localStorage.removeItem(STORE_KEY); } catch (e) { /* privat */ }
+  }
+  var lang = isKnown(param) ? param : (stored || 'de');
   if (param && isKnown(param)) writeStored(param);
 
   /* ------------------------------------------------- Laden ohne Aufblitzen
@@ -255,7 +262,7 @@
 
   var LABEL = {
     de: 'Sprache wählen', en: 'Choose language', pl: 'Wybierz język',
-    ru: 'Выбрать язык', es: 'Elegir idioma', ar: 'اختر اللغة'
+    uk: 'Вибрати мову', es: 'Elegir idioma', ar: 'اختر اللغة'
   };
 
   function buildPicker() {

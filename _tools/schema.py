@@ -111,7 +111,7 @@ DEALER = {
                    'LKW Ankauf', 'LKW Verkauf', 'Import und Export von Nutzfahrzeugen', 'Reisebusse',
                    'Linienbusse', 'Kleinbusse', 'LKW', 'Sattelzugmaschinen', 'Transporter',
                    'Bau- und Kommunalfahrzeuge', 'Verzollung und Exportabwicklung'],
-    'knowsLanguage': ['de', 'en', 'pl', 'ru', 'es', 'ar'],
+    'knowsLanguage': ['de', 'en', 'pl', 'uk', 'es', 'ar'],
     'sameAs': SAME_AS,
 }
 
@@ -124,7 +124,7 @@ ORG_DESCRIPTION = ('B2B-Nutzfahrzeughändler aus der Region Hannover: Ankauf, Ve
                    'Angebot in der Regel innerhalb von 24 Stunden.')
 CONTACT = {'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': PHONES[0],
            'email': 'info@elegancecarsafi.com', 'areaServed': ['DE', 'Europa', 'Asien', 'Afrika'],
-           'availableLanguage': ['de', 'en', 'pl', 'ru', 'es', 'ar']}
+           'availableLanguage': ['de', 'en', 'pl', 'uk', 'es', 'ar']}
 ORGANIZATION.update({'description': ORG_DESCRIPTION, 'contactPoint': CONTACT,
                      'knowsAbout': DEALER['knowsAbout']})
 DEALER.update({'description': ORG_DESCRIPTION, 'contactPoint': CONTACT})   # audience steht am Service
@@ -203,7 +203,7 @@ VIDEO = {
     'thumbnail': ['assets/img/opt/erklaerfilm-poster-1920.jpg', 'assets/img/opt/erklaerfilm-poster-960.jpg',
                   'assets/img/opt/erklaerfilm-poster-hoch-1080.jpg'],
     'uploadDate': '2026-10-27T13:57:26+01:00',      # Commit des Films
-    'captions': ('de', 'en', 'pl', 'ru', 'es', 'ar'),
+    'captions': ('de', 'en', 'pl', 'uk', 'es', 'ar'),
 }
 
 

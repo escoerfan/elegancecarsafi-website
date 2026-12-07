@@ -2886,7 +2886,7 @@ html[dir="rtl"] .cta-band--bus .cta-band__copy { direction: rtl; }
 /* ====================================================================
    Feinschliff 17.11.2026
    ==================================================================== */
-/* Lange Einzelwörter (z. B. „Gelangensbestätigung“, russische Komposita)
+/* Lange Einzelwörter (z. B. „Gelangensbestätigung“, ukrainische Komposita)
    brechen auf kleinen Handys um, statt die Seite seitlich zu verbreitern */
 h1, h2, h3, h4, h5, h6 { overflow-wrap: anywhere; }
 
@@ -2898,7 +2898,7 @@ h1, h2, h3, h4, h5, h6 { overflow-wrap: anywhere; }
    (sonst springt der Inhalt beim Laden nach unten – Layout-Verschiebung) */
 .vw-status--loading { min-height: 100vh; }
 
-/* Sehr kleine Handys: Buttons mit langem Text (z. B. Russisch) umbrechen,
+/* Sehr kleine Handys: Buttons mit langem Text (z. B. Ukrainisch) umbrechen,
    statt über den Rand zu ragen. Was in eine Zeile passt, bleibt einzeilig. */
 @media (max-width: 479px) {
   .btn { white-space: normal; max-width: 100%; text-align: center; }

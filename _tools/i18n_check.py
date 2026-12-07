@@ -9,7 +9,7 @@ import glob, json, os, re, sys
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ['en', 'pl', 'ru', 'es', 'ar']
+LANGS = ['en', 'pl', 'uk', 'es', 'ar']
 ATTRS = ('alt', 'aria-label', 'placeholder', 'title')       # wie js/i18n.js
 SKIP = {'script', 'style', 'noscript', 'svg', 'textarea'}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
