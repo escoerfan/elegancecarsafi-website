@@ -179,6 +179,11 @@
   }
 
   function fmtPrice(v) {
+    /* Reservierte Fahrzeuge: Preis komplett ausblenden */
+    if (v.reserved) {
+      return { text: '', label: '', gross: '', onRequest: false, hidden: true, value: null };
+    }
+
     var n = toNumber(v.price);
 
     if (!n || isNaN(n)) {
@@ -664,9 +669,10 @@
           '<div class="vw-detail">Details und technische Daten</div>' +
           '<div class="vw-footer">' +
             '<div>' +
-              (p.label ? '<div class="vw-price-label">' + p.label + '</div>' : '') +
-              '<div class="vw-price' + (p.onRequest ? ' on-request' : '') + '">' + p.text + '</div>' +
-              (p.gross ? '<div class="vw-price-gross">' + p.gross + '</div>' : '') +
+              (p.hidden ? '' :
+                (p.label ? '<div class="vw-price-label">' + p.label + '</div>' : '') +
+                '<div class="vw-price' + (p.onRequest ? ' on-request' : '') + '">' + p.text + '</div>' +
+                (p.gross ? '<div class="vw-price-gross">' + p.gross + '</div>' : '')) +
             '</div>' +
             '<div class="vw-card-cta">Jetzt anfragen</div>' +
           '</div>' +
@@ -970,11 +976,12 @@
         '<div class="vw-d-gallery">' + gallery + '</div>' +
         '<aside class="vw-d-info">' +
           '<div class="vw-loc">' + ICO.pin + '<span>' + esc(v.location || STANDORT) + '</span></div>' +
-          '<div class="vw-d-price-block">' +
-            (p.label ? '<div class="vw-price-label">' + p.label + '</div>' : '') +
-            '<div class="vw-d-price' + (p.onRequest ? ' on-request' : '') + '">' + p.text + '</div>' +
-            (p.gross ? '<div class="vw-price-gross">' + p.gross + '</div>' : '') +
-          '</div>' +
+          (p.hidden ? '' :
+            '<div class="vw-d-price-block">' +
+              (p.label ? '<div class="vw-price-label">' + p.label + '</div>' : '') +
+              '<div class="vw-d-price' + (p.onRequest ? ' on-request' : '') + '">' + p.text + '</div>' +
+              (p.gross ? '<div class="vw-price-gross">' + p.gross + '</div>' : '') +
+            '</div>') +
           (sp ? '<div class="vw-specs">' + sp + '</div>' : '') +
           '<div class="vw-d-actions">' +
             '<a class="vw-btn vw-btn-primary" href="tel:' + TEL + '">Jetzt anrufen</a>' +
