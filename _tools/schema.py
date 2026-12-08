@@ -75,6 +75,18 @@ ORGANIZATION = {
     'sameAs': SAME_AS,
 }
 
+# Bildrechte für jedes ImageObject (Google „Bild-Metadaten“, Search Console 08.12.2026):
+# alle Fotos der Website sind eigene Aufnahmen der Firma. Lizenz = Abschnitt Urheberrecht im
+# Impressum, Nutzungsrechte anfragen über die Kontaktseite.
+IMAGE_RIGHTS = {
+    'creator': {'@type': 'Organization', '@id': ORG_ID, 'name': 'ECS Exclusive Commerce Services GmbH'},
+    'creditText': 'ECS Exclusive Commerce Services GmbH',
+    'copyrightHolder': {'@id': ORG_ID},
+    'copyrightNotice': '© ECS Exclusive Commerce Services GmbH',
+    'license': BASE + 'impressum#urheberrecht',
+    'acquireLicensePage': BASE + 'kontakt',
+}
+
 DEALER = {
     '@type': 'AutoDealer',
     '@id': DEALER_ID,
@@ -333,10 +345,10 @@ def post_images(body, url):
         cap = re.search(r'<figcaption>([\s\S]*?)</figcaption>', m.group(2))
         obj = {'@type': 'ImageObject', 'url': src, 'contentUrl': src, 'description': alt,
                'caption': text(cap.group(1)) if cap else alt, 'inLanguage': 'de-DE'}
-        if credit:
+        if 'ECS Exclusive Commerce Services GmbH' in credit:   # eigene Fotos (heute alle Beiträge)
+            obj.update(IMAGE_RIGHTS)
+        elif credit:
             obj['creditText'] = credit
-            if credit == 'ECS Exclusive Commerce Services GmbH':
-                obj['copyrightHolder'] = {'@id': ORG_ID}
         if m.group(1) == 'cover':
             obj['@id'] = url + '#primaryimage'
         out.append(obj)
@@ -391,7 +403,7 @@ def build(path):
     if img:
         page['primaryImageOfPage'] = {'@type': 'ImageObject', '@id': url + '#primaryimage',
                                       'url': img, 'contentUrl': img, 'caption': caption,
-                                      'inLanguage': 'de-DE'}
+                                      'inLanguage': 'de-DE', **IMAGE_RIGHTS}
         page['image'] = {'@id': url + '#primaryimage'}
     graph = [ORGANIZATION, DEALER]
     if not slug:
