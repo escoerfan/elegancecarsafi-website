@@ -90,7 +90,8 @@ def main():
         if not m:
             continue
         graph = jsonld(html)
-        page = node(graph, 'WebPage') or {}
+        page = next((n for n in graph if n.get('@type') in
+                     ('WebPage', 'ContactPage', 'AboutPage', 'CollectionPage')), None) or {}
         mod = page.get('dateModified') or lastmod(os.path.basename(path))
         entries.append((m.group(1), mod, images(html), node(graph, 'VideoObject')))
     # Startseite zuerst, dann alphabetisch

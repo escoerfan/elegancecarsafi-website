@@ -14,6 +14,8 @@
   erzeugt von _tools/blog.py) als BlogPosting unter Startseite > Blog bzw. > Aktuelles
 - Seiten mit Erklärfilm (<video class="film__video">): VideoObject (Dauer aus der MP4-Datei)
 - Startseite: AutoDealer.hasOfferCatalog mit allen Leistungsseiten
+- Seitentyp: ContactPage (Kontakt), AboutPage (Über uns), CollectionPage (Blog, Aktuelles, Fahrzeuge)
+- BlogPosting.about: Themen als Entitäten mit Wikipedia/Wikidata (_tools/seo_entitaeten.py)
 - Im selben Block (unsichtbar): <meta name="robots"> mit großen Bild-/Video-Vorschauen und der
   Link auf den RSS-Feed des Blogs (feed.xml, erzeugt von _tools/feed.py)
 Keine Bewertungen (Review/AggregateRating), weil es keine belegten gibt.
@@ -25,6 +27,7 @@ Aufruf:  python3 _tools/schema.py   (läuft auch im pre-commit-Hook)
 import glob, html, json, os, re
 
 from seo_begriffe import brands, keywords
+from seo_entitaeten import themen
 import datetime, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -266,6 +269,11 @@ def offer_catalog():
                 for g, keys in groups]}
 
 
+# Genauere Seitentypen statt WebPage (Kontakt, Über uns, Übersichtsseiten)
+PAGE_TYPE = {'kontakt': 'ContactPage', 'ueber-uns': 'AboutPage',
+             'blog': 'CollectionPage', 'aktuelles': 'CollectionPage', 'fahrzeuge': 'CollectionPage'}
+
+
 def post_summary(slug):
     """Kurzangaben eines Beitrags für die Beitragsliste auf /blog und /aktuelles."""
     path = os.path.join(ROOT, slug + '.html')
@@ -297,7 +305,7 @@ def modified(path, src):
     # Inhalt unverändert: bisheriges dateModified behalten. Sonst würde jeder Commit, der nur den
     # Schema-Block ändert, das Datum aller Seiten auf heute setzen (falsches Signal an Google).
     # blog.py schreibt Seiten ohne Schema-Block neu -> dann das Datum aus dem letzten Commit lesen.
-    pat = r'"@type": "WebPage",[\s\S]*?"dateModified": "(\d{4}-\d{2}-\d{2})"'
+    pat = r'"@type": "(?:WebPage|ContactPage|AboutPage|CollectionPage)",[\s\S]*?"dateModified": "(\d{4}-\d{2}-\d{2})"'
     kept = re.search(pat, src) or re.search(pat, old)
     if kept:
         return kept.group(1)
@@ -386,7 +394,7 @@ def build(path):
     img, caption = main_photo(body, head)
 
     page = {
-        '@type': 'WebPage',
+        '@type': PAGE_TYPE.get(slug, 'WebPage'),
         '@id': url + '#webpage',
         'url': url,
         'name': title,
@@ -443,6 +451,8 @@ def build(path):
                       'dateModified': meta(head, 'property', 'article:modified_time') or published,
                       'inLanguage': 'de-DE', 'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID},
                       'isPartOf': {'@id': BASE + ('aktuelles' if meta(head, 'property', 'article:section') == 'Aktuelles' else 'blog') + '#blog'}})
+        if themen(slug):                                     # Themen als Entitäten (_tools/seo_entitaeten.py)
+            graph[-1]['about'] = themen(slug)
         if meta(head, 'property', 'article:section'):
             graph[-1]['articleSection'] = meta(head, 'property', 'article:section')
         art = re.search(r'<article[^>]*>([\s\S]*?)</article>', body)
