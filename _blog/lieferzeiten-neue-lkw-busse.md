@@ -60,6 +60,6 @@ Ab dem 29. Mai 2028 müssen neue Typen von LKW und Bussen die Abgasnorm Euro 7 e
 
 ## Was das für Sie heißt
 
-**Sie suchen ein Fahrzeug?** Sehen Sie in unseren [Bestand](fahrzeuge). Dort finden Sie gebrauchte LKW, Sattelzugmaschinen, Busse und Transporter, die sofort verfügbar sind. Was wir regelmäßig anbieten, steht unter [Gebrauchte Nutzfahrzeuge](gebrauchte-nutzfahrzeuge).
+**Sie suchen ein Fahrzeug?** Sehen Sie in unseren [Bestand](fahrzeuge). Dort finden Sie [gebrauchte LKW](lkw-handel), Sattelzugmaschinen, [Busse](omnibushandel) und Transporter, die sofort verfügbar sind. Was wir regelmäßig anbieten, steht unter [Gebrauchte Nutzfahrzeuge](gebrauchte-nutzfahrzeuge).
 
 **Sie möchten verkaufen?** Bei dieser Nachfrage ist jetzt ein guter Zeitpunkt. Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft [LKW](lkw-verkaufen), [Reisebusse](reisebus-verkaufen), [Linienbusse](linienbus-verkaufen) und ganze [Fuhrparks](fuhrpark-verkaufen) deutschlandweit an. Nennen Sie uns Typ, Erstzulassung, Kilometerstand und Standort und schicken Sie ein paar Fotos. Sie bekommen ein konkretes Angebot, und unsere Fahrer holen das Fahrzeug ab. [Schreiben Sie uns](kontakt).

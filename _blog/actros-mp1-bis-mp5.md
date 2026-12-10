@@ -14,7 +14,7 @@ stichworte: Actros MP1, Actros MP2, Actros MP3, Actros MP4, Actros MP5, Actros G
 ---
 Wer mit Händlern, Werkstätten oder Fahrern über einen Actros spricht, hört schnell Kürzel wie MP2 oder MP4. MP steht für Modellpflege und bezeichnet die Generation. Seit 1996 hat Mercedes-Benz den Actros fünfmal grundlegend überarbeitet. Die Generation ist meist die erste Frage, wenn es um einen gebrauchten Actros geht, denn sie sagt viel über Technik, Abgasnorm und Einsatzmöglichkeiten.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und kaufen Actros aus allen Generationen an. In diesem Beitrag erklären wir, woran Sie die Baureihen erkennen und was beim Verkauf wirklich zählt.
+Wir bringen über 30 Jahre Erfahrung im [Fahrzeughandel](nutzfahrzeughandel) mit und kaufen Actros aus allen Generationen an. In diesem Beitrag erklären wir, woran Sie die Baureihen erkennen und was beim Verkauf wirklich zählt.
 
 ## Die fünf Generationen auf einen Blick
 

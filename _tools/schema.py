@@ -296,7 +296,9 @@ def modified(path, src):
         return datetime.date.today().isoformat()
     # Inhalt unverändert: bisheriges dateModified behalten. Sonst würde jeder Commit, der nur den
     # Schema-Block ändert, das Datum aller Seiten auf heute setzen (falsches Signal an Google).
-    kept = re.search(r'"@type": "WebPage",[\s\S]*?"dateModified": "(\d{4}-\d{2}-\d{2})"', src)
+    # blog.py schreibt Seiten ohne Schema-Block neu -> dann das Datum aus dem letzten Commit lesen.
+    pat = r'"@type": "WebPage",[\s\S]*?"dateModified": "(\d{4}-\d{2}-\d{2})"'
+    kept = re.search(pat, src) or re.search(pat, old)
     if kept:
         return kept.group(1)
     return git('log', '-1', '--format=%cs', '--', name).strip() or datetime.date.today().isoformat()

@@ -95,7 +95,7 @@ Je genauer Sie diese Angaben machen, desto genauer kann ein Angebot ausfallen.
 
 ## Wir kaufen Busse jeder Bauart an
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und kaufen Stadtbusse, Gelenkbusse, Überlandbusse, Reisebusse und Kleinbusse an, einzeln oder als ganze Serie. Mehr dazu finden Sie auf unseren Seiten [Linienbus verkaufen](linienbus-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen). Wenn Sie viele Busse auf einmal abgeben, lesen Sie unseren Beitrag über den [Verkauf einer ganzen Flotte](blog-flottenverkauf-im-paket).
+Wir bringen über 30 Jahre Erfahrung im [Fahrzeughandel](omnibushandel) mit und kaufen Stadtbusse, Gelenkbusse, Überlandbusse, Reisebusse und Kleinbusse an, einzeln oder als ganze Serie. Mehr dazu finden Sie auf unseren Seiten [Linienbus verkaufen](linienbus-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen). Wenn Sie viele Busse auf einmal abgeben, lesen Sie unseren Beitrag über den [Verkauf einer ganzen Flotte](blog-flottenverkauf-im-paket).
 
 1. Sie schicken uns die Daten Ihrer Busse, bei einer Serie gern als Liste, dazu einige Fotos.
 2. Wir bewerten jeden Bus und klären offene Fragen am Telefon.

@@ -20,7 +20,7 @@ Wer einen gebrauchten Kipper-LKW kaufen oder verkaufen will, sollte die Bauarten
 
 Ein Kipper ist ein LKW, dessen Ladefläche sich hydraulisch anheben lässt, sodass die Ladung von selbst herausrutscht. Der Aufbau heißt je nach Form Kippbrücke oder Kippmulde. Angehoben wird er von einem oder mehreren Hydraulikzylindern, die über einen Nebenabtrieb vom LKW-Motor versorgt werden.
 
-Kipper gibt es in allen Gewichtsklassen: vom 3,5-Tonner mit Führerschein B über den Atego-Kipper im Bauhof bis zur vierachsigen Baustellenmaschine mit 32 Tonnen. Dazu kommen Kippsattelauflieger und Kipperanhänger.
+Kipper gibt es in allen [Gewichtsklassen](blog-lkw-tonnenklassen): vom 3,5-Tonner mit Führerschein B über den Atego-Kipper im Bauhof bis zur vierachsigen Baustellenmaschine mit 32 Tonnen. Dazu kommen Kippsattelauflieger und Kipperanhänger.
 
 ## Die Kipper-Arten im Überblick
 

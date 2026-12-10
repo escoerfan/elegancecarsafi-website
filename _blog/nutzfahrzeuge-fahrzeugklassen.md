@@ -145,7 +145,7 @@ Je genauer Sie diese Angaben machen, desto schneller und genauer kann ein Angebo
 
 ## Wir kaufen Nutzfahrzeuge aller Klassen an
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und kaufen Nutzfahrzeuge aller Klassen an: Transporter, LKW, Sattelzugmaschinen, Auflieger, Kleinbusse, Linienbusse und Reisebusse, einzeln oder als ganze Flotte. Mehr dazu finden Sie auf unseren Seiten [Nutzfahrzeug Ankauf](nutzfahrzeug-ankauf), [LKW verkaufen](lkw-verkaufen), [Transporter verkaufen](transporter-verkaufen), [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen).
+Wir bringen über 30 Jahre Erfahrung im [Fahrzeughandel](nutzfahrzeughandel) mit und kaufen Nutzfahrzeuge aller Klassen an: Transporter, LKW, Sattelzugmaschinen, Auflieger, Kleinbusse, Linienbusse und Reisebusse, einzeln oder als ganze Flotte. Mehr dazu finden Sie auf unseren Seiten [Nutzfahrzeug Ankauf](nutzfahrzeug-ankauf), [LKW verkaufen](lkw-verkaufen), [Transporter verkaufen](transporter-verkaufen), [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen).
 
 1. Sie schicken uns ein Foto des Fahrzeugscheins und einige Fotos des Fahrzeugs.
 2. Wir ordnen das Fahrzeug ein, bewerten es und klären offene Fragen am Telefon.

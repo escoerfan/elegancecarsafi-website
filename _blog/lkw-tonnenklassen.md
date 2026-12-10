@@ -95,7 +95,7 @@ Für Sattel- und Hängerzüge braucht man die Klasse **CE**. Bei Volvo erkennt m
 
 ## Über 40 Tonnen: Schwertransporte
 
-Alles, was schwerer, breiter, höher oder länger ist als erlaubt, ist ein **Großraum- oder Schwertransport**. Typische Ladungen sind Windkraftteile, Transformatoren, Brückenträger, Kranteile und große Baumaschinen. Gefahren wird mit schweren Zugmaschinen, oft mit drei oder vier Achsen, und Tiefladern oder Modulfahrzeugen mit vielen Achsen.
+Alles, was schwerer, breiter, höher oder länger ist als erlaubt, ist ein **Großraum- oder Schwertransport**. Typische Ladungen sind Windkraftteile, Transformatoren, Brückenträger, Kranteile und große [Baumaschinen](baumaschinenhandel). Gefahren wird mit schweren Zugmaschinen, oft mit drei oder vier Achsen, und Tiefladern oder Modulfahrzeugen mit vielen Achsen.
 
 Für solche Fahrten braucht es zwei Dinge:
 
@@ -132,7 +132,7 @@ Welche Maut ein LKW konkret zahlt, hängt außerdem von Achszahl, Gewicht und Sc
 
 ## Warum die Tonnenklasse beim Verkauf zählt
 
-Die Tonnenklasse entscheidet, wer einen gebrauchten LKW überhaupt kaufen kann. Ein 7,5-Tonner kommt für jeden Betrieb infrage, dessen Fahrer C1 oder die alte Klasse 3 haben. Für einen 12-Tonner braucht der Käufer Fahrer mit Führerschein C, für einen 40-Tonner Fahrer mit CE.
+Die Tonnenklasse entscheidet, wer einen [gebrauchten LKW](lkw-handel) überhaupt kaufen kann. Ein 7,5-Tonner kommt für jeden Betrieb infrage, dessen Fahrer C1 oder die alte Klasse 3 haben. Für einen 12-Tonner braucht der Käufer Fahrer mit Führerschein C, für einen 40-Tonner Fahrer mit CE.
 
 Deshalb gehören zu jeder Anfrage das zulässige Gesamtgewicht aus Feld F.2 des Fahrzeugscheins und die Zahl der Achsen. Wurde ein Fahrzeug ab- oder aufgelastet, sollte das ebenfalls in den Papieren stehen.
 

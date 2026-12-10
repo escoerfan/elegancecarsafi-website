@@ -70,7 +70,7 @@ Typische Abrollbehälter sind:
 
 Viele Abrollkipper tragen eine Typbezeichnung mit zwei Zahlen. Bei Meiller steht die erste Zahl für die Nutzlast einschließlich Behälter in Tonnen, die zweite für die größte Behälterlänge in Dezimetern. Ein RS 26.70 nimmt also bis zu 26 Tonnen auf und transportiert Behälter bis 7,0 m Länge, ein RS 26.55 nur bis 5,5 m ([Meiller](https://www.meiller.com/media/Fahrzeugbau/DE/documents/produkte/abrollkipper/datenblaetter/DB_0000_0651_104_01-De-TECTRUMr_RK26.55-K_-_26.75-K.pdf)). Andere Hersteller wie Palfinger, Hiab mit Multilift oder Hyva verwenden eigene Bezeichnungen. Im Zweifel hilft das Typenschild am Hakengerät oder das Datenblatt des Herstellers.
 
-Wichtig für die Praxis: Wie viel ein Abrollkipper tatsächlich laden darf, hängt nicht nur vom Aufbau ab, sondern vom zulässigen Gesamtgewicht des Fahrgestells und dem Eigengewicht von LKW, Aufbau und Behälter.
+Wichtig für die Praxis: Wie viel ein Abrollkipper tatsächlich laden darf, hängt nicht nur vom Aufbau ab, sondern vom [zulässigen Gesamtgewicht](blog-lkw-tonnenklassen) des Fahrgestells und dem Eigengewicht von LKW, Aufbau und Behälter.
 
 ## Abrollkipper mit Anhänger
 

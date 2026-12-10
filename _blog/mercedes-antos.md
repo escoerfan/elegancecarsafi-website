@@ -48,7 +48,7 @@ Auf den ersten Blick sieht ein Antos aus wie ein Actros der Baureihe ab 2011. Da
 
 ## Was bedeuten 1840 oder 2543?
 
-Wie bei allen Mercedes-Benz LKW ist die Zahl an der Tür eine Kurzbeschreibung. Die ersten beiden Ziffern stehen für das zulässige Gesamtgewicht in Tonnen, die letzten beiden für die Motorleistung in PS, geteilt durch zehn:
+Wie bei allen Mercedes-Benz LKW ist die Zahl an der Tür eine Kurzbeschreibung. Die ersten beiden Ziffern stehen für das [zulässige Gesamtgewicht](blog-lkw-tonnenklassen) in Tonnen, die letzten beiden für die Motorleistung in PS, geteilt durch zehn:
 
 - **Antos 1840:** rund 18 Tonnen, rund 400 PS, ein Zweiachser
 - **Antos 2543:** rund 25 Tonnen, rund 430 PS, ein Dreiachser ([Eurotransport](https://www.eurotransport.de/fahrzeuge/lkw/mercedes-antos-2543-trockenfrachtkoffer-fuer-den-verteilerverkehr/))

@@ -14,7 +14,7 @@ stichworte: Retarder, Retarder LKW, was ist ein Retarder, Retarder Funktion, Ret
 ---
 Wer mit einem voll beladenen 40-Tonner eine lange Bergabfahrt vor sich hat, darf sich nicht allein auf die Betriebsbremse verlassen. Die Bremsscheiben würden heiß, die Bremswirkung ließe nach. Deshalb haben schwere LKW und Busse eine zweite Bremse, die Dauerbremse. Die stärkste Form davon ist der Retarder.
 
-Retarder steht in vielen Inseraten ganz oben in der Ausstattung, und Käufer fragen oft gezielt danach. In diesem Beitrag erklären wir, was ein Retarder ist, wie er funktioniert, welche Arten es gibt, was ihn von der Motorbremse unterscheidet und was er beim Kauf und Verkauf eines gebrauchten LKW bedeutet.
+Retarder steht in vielen Inseraten ganz oben in der Ausstattung, und Käufer fragen oft gezielt danach. In diesem Beitrag erklären wir, was ein Retarder ist, wie er funktioniert, welche Arten es gibt, was ihn von der Motorbremse unterscheidet und was er beim Kauf und Verkauf eines [gebrauchten LKW](lkw-handel) bedeutet.
 
 ## Was ist ein Retarder?
 

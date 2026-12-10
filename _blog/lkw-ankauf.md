@@ -26,7 +26,7 @@ Davon zu unterscheiden ist die Vermittlung. Ein Vermittler sucht nur einen Käuf
 
 Auf die Frage, wer gebrauchte LKW kauft, gibt es fünf typische Antworten:
 
-- **Nutzfahrzeughändler:** Sie kaufen regelmäßig an, kennen den Markt und übernehmen meist alle Gewichtsklassen und Aufbauten.
+- **[Nutzfahrzeughändler](nutzfahrzeughandel):** Sie kaufen regelmäßig an, kennen den Markt und übernehmen meist alle Gewichtsklassen und Aufbauten.
 - **Exporteure:** Sie suchen vor allem Fahrzeuge, die im Ausland gefragt sind. Manche Händler sind beides.
 - **Markenhändler und Gebrauchtzentren der Hersteller:** Sie nehmen LKW oft nur an, wenn Sie gleichzeitig ein anderes Fahrzeug kaufen. Mehr dazu in unserem Beitrag zur [LKW Inzahlungnahme](blog-lkw-inzahlungnahme).
 - **Andere Unternehmen:** Speditionen oder Baubetriebe kaufen direkt, wenn Sie über ein Inserat zueinanderfinden. Das kann gut funktionieren, kostet aber Zeit.
@@ -37,7 +37,7 @@ Auf die Frage, wer gebrauchte LKW kauft, gibt es fünf typische Antworten:
 Ein breit aufgestellter LKW Ankauf übernimmt fast alles, was im gewerblichen Einsatz läuft:
 
 - Sattelzugmaschinen und Sattelauflieger
-- Verteiler-LKW vom 7,5-Tonner bis zum 26-Tonner
+- Verteiler-LKW [vom 7,5-Tonner bis zum 26-Tonner](blog-lkw-tonnenklassen)
 - Koffer- und Kühlkoffer-LKW, auch mit Ladebordwand
 - Pritschen- und Planen-LKW, auch mit Ladekran
 - Kipper, Absetzkipper und Abrollkipper

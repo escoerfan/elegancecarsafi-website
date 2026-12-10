@@ -40,7 +40,7 @@ Deshalb kann ein Mischer mit 9-m³-Trommel auf deutschen Straßen oft nicht voll
 
 ## Was wiegt ein Betonmischer-LKW?
 
-Für das zulässige Gesamtgewicht gelten in Deutschland die Grenzen der StVZO für LKW:
+Für das [zulässige Gesamtgewicht](blog-lkw-tonnenklassen) gelten in Deutschland die Grenzen der StVZO für LKW:
 
 - **Zwei Achsen:** 18 Tonnen
 - **Drei Achsen:** bis 26 Tonnen, je nach Ausführung der Achsen

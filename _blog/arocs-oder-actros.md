@@ -14,7 +14,7 @@ stichworte: Arocs oder Actros, Arocs Actros Unterschied, Unterschied Arocs Actro
 ---
 Von vorne sehen sie sich ähnlich: dasselbe Fahrerhaus mit dem großen Stern, dieselben Motoren. Trotzdem sind Arocs und Actros zwei verschiedene Baureihen mit zwei verschiedenen Aufgaben. Der Actros ist für die Straße gebaut, vor allem für den Fernverkehr. Der Arocs ist der LKW für die Baustelle.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit, und beide Baureihen kommen bei uns regelmäßig auf den Hof. In diesem Beitrag zeigen wir, woran Sie die beiden unterscheiden, was technisch dahintersteckt und worauf es beim Verkauf ankommt.
+Wir bringen über 30 Jahre Erfahrung im [Fahrzeughandel](lkw-handel) mit, und beide Baureihen kommen bei uns regelmäßig auf den Hof. In diesem Beitrag zeigen wir, woran Sie die beiden unterscheiden, was technisch dahintersteckt und worauf es beim Verkauf ankommt.
 
 ## Kurz gesagt
 

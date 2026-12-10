@@ -14,7 +14,7 @@ stichworte: Mercedes Sprinter 519, Sprinter 519 CDI, Sprinter 519 Bus, Sprinter 
 ---
 Er bringt Fluggäste vom Terminal ins Hotel, Kinder zur Förderschule und die Fußballmannschaft zum Auswärtsspiel. Auf dem Land fährt er als Rufbus, in der Stadt als Shuttle für Messen und Firmen. Der Mercedes-Benz Sprinter als Kleinbus ist aus dem Personenverkehr nicht wegzudenken, und die Ausführung mit der Zahl 519 am Heck gehört zu den bekanntesten.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und haben den Sprinter 519 als Bus schon mehrfach angekauft. Die Fotos in diesem Beitrag zeigen einen davon. Hier erklären wir, was hinter der Zahl steckt, warum gerade die 5-Tonnen-Klasse für Busse so wichtig ist und worauf es beim Verkauf ankommt.
+Wir bringen über 30 Jahre Erfahrung im [Fahrzeughandel](omnibushandel) mit und haben den Sprinter 519 als Bus schon mehrfach angekauft. Die Fotos in diesem Beitrag zeigen einen davon. Hier erklären wir, was hinter der Zahl steckt, warum gerade die 5-Tonnen-Klasse für Busse so wichtig ist und worauf es beim Verkauf ankommt.
 
 ## Was bedeutet 519 CDI?
 
