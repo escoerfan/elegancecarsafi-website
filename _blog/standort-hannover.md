@@ -3,7 +3,7 @@ titel: Standort bei Hannover: nah an Hamburg, Bremerhaven und der A2
 seitentitel: Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH
 beschreibung: Warum die Region Hannover für Nutzfahrzeughandel und Export günstig liegt: kurze Wege zu den Häfen Hamburg und Bremerhaven, A2 und A7, zentral.
 datum: 2026-12-11
-kategorie: Wissen
+kategorie: Aktuelles
 bild: export-actros-weiss.webp
 bild_alt: Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet
 bild_text: Ein Mercedes-Benz Actros als Fahrgestell, bereit für einen neuen Aufbau. Für Nutzfahrzeuge wie diesen sind von der Region Hannover aus die Seehäfen im Norden, das Ruhrgebiet und Berlin jeweils in wenigen Stunden erreichbar.

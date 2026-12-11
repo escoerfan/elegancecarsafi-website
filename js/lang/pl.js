@@ -1552,7 +1552,6 @@
   "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Czas dostawy nowych ciężarówek i autobusów pod koniec 2026: używane w cenie | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Biały ciągnik siodłowy Volvo FH 4x2 z wysoką kabiną i belką świetlną na dachu, widok skośnie z przodu",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Biały ciągnik siodłowy Iveco Stralis 480 z wysoką kabiną i oznaczeniem 480 E6 na drzwiach, na placu",
-  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Kilka zielonych ciągników siodłowych Mercedes-Benz Axor 1840 w rzędzie na poboczu",
 
   /* ---- Absetzkipper Titelbild roter MAN TGS (04.12.) ---- */
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Czerwona bramowa MAN TGS 18.420 z białym zderzakiem, widok skośnie z przodu, za kabiną ramiona z łańcuchami, na placu z jesiennymi liśćmi",
@@ -1591,5 +1590,9 @@
 
   /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
   "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "Biała ciężarówka skrzyniowa Scania R 520 z żurawiem i przyczepą – eksport ciężarówek z żurawiem",
-  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Biały Mercedes-Benz Actros MP3 jako podwozie z kabiną dalekobieżną na ulicy w strefie przemysłowej"
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Biały Mercedes-Benz Actros MP3 jako podwozie z kabiną dalekobieżną na ulicy w strefie przemysłowej",
+
+  /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
+  "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Młody używany czerwony ciągnik siodłowy Mercedes-Benz Actros z przodu, dostępny od ręki zamiast czekania na nową ciężarówkę",
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Biały ciągnik siodłowy Mercedes-Benz Actros 1842 z dużą kabiną dalekobieżną z przodu"
 };

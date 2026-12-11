@@ -1552,7 +1552,6 @@
   "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Plazos de entrega de camiones y autobuses nuevos a finales de 2026: demanda de usados | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Cabeza tractora Volvo FH 4x2 blanca con cabina alta y barra de luces en el techo, vista frontal oblicua",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Cabeza tractora Iveco Stralis 480 blanca con cabina alta y la inscripción 480 E6 en la puerta, en un patio",
-  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "Varias cabezas tractoras Mercedes-Benz Axor 1840 verdes en fila al borde de la carretera",
 
   /* ---- Absetzkipper Titelbild roter MAN TGS (04.12.) ---- */
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "Camión portacontenedores de cadenas MAN TGS 18.420 rojo con parachoques blanco, vista frontal oblicua, con los brazos y cadenas tras la cabina, en un patio con hojas de otoño",
@@ -1591,5 +1590,9 @@
 
   /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
   "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "Camión de caja abierta Scania R 520 blanco con grúa y remolque – exportación de camiones con grúa",
-  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Mercedes-Benz Actros MP3 blanco como chasis con cabina de larga distancia en una calle de un polígono industrial"
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Mercedes-Benz Actros MP3 blanco como chasis con cabina de larga distancia en una calle de un polígono industrial",
+
+  /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
+  "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Cabeza tractora Mercedes-Benz Actros roja, usada y reciente, de frente: disponible de inmediato en lugar de esperar un camión nuevo",
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Cabeza tractora Mercedes-Benz Actros 1842 blanca con cabina grande de larga distancia, de frente"
 };

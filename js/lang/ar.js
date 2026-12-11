@@ -1552,7 +1552,6 @@
   "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "مدة تسليم الشاحنات والحافلات الجديدة نهاية 2026: إقبال على المستعملة | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "رأس قاطرة فولفو FH ‏4x2 بيضاء بكابينة عالية وعارضة أضواء على السقف، منظر أمامي جانبي",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "رأس قاطرة إيفيكو ستراليس 480 بيضاء بكابينة عالية وعلى الباب علامة 480 E6، في ساحة",
-  "Mehrere grüne Mercedes-Benz Axor 1840 Sattelzugmaschinen in einer Reihe am Straßenrand": "عدة رؤوس قاطرة مرسيدس-بنز أكسور 1840 خضراء مصطفة على جانب الطريق",
 
   /* ---- Absetzkipper Titelbild roter MAN TGS (04.12.) ---- */
   "Roter MAN TGS 18.420 Absetzkipper mit weißer Stoßstange von schräg vorne, dahinter die Schwenkarme mit Ketten, auf einem Platz mit Herbstlaub": "شاحنة حاويات بأذرع مان TGS 18.420 حمراء بمصد أبيض، منظر أمامي جانبي، وخلف الكابينة الأذرع المتأرجحة بالسلاسل، في ساحة عليها أوراق الخريف",
@@ -1591,5 +1590,9 @@
 
   /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
   "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "شاحنة سكانيا R 520 بيضاء بصندوق مفتوح ورافعة ومقطورة – تصدير الشاحنات المزودة برافعة",
-  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "مرسيدس-بنز أكتروس MP3 بيضاء كهيكل قاعدي بمقصورة للمسافات الطويلة على طريق في منطقة صناعية"
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "مرسيدس-بنز أكتروس MP3 بيضاء كهيكل قاعدي بمقصورة للمسافات الطويلة على طريق في منطقة صناعية",
+
+  /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
+  "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "رأس قاطرة مرسيدس-بنز أكتروس حمراء مستعملة حديثة من الأمام، متاحة فورًا بدلًا من انتظار شاحنة جديدة",
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "رأس قاطرة مرسيدس-بنز أكتروس 1842 بيضاء بمقصورة كبيرة للمسافات الطويلة من الأمام"
 };
