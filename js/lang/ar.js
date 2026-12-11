@@ -1267,7 +1267,6 @@
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "شاحنة جرّ مرسيدس-بنز أكتروس MP4 حمراء من الأمام للتصدير إلى شركة في الاتحاد الأوروبي",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "مرسيدس-بنز أتيغو 1230 بيضاء مستعملة بهيكل مغطى بالقماش للتصدير إلى دولة في الاتحاد الأوروبي",
   "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "مرسيدس-AMG GT صفراء في صالة عرض – تصدير المركبات إلى جميع أنحاء العالم مع ECS Exclusive Commerce Services GmbH",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "شاحنة سكانيا R 520 بيضاء بصندوق مفتوح ورافعة ومقطورة في ساحة ECS Exclusive Commerce Services GmbH قرب هانوفر قبل التصدير",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "مرسيدس-بنز أكتروس حمراء عند التسليم مع جميع أوراق التصدير",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "شاحنة جرّ مرسيدس-بنز أكتروس 1842 بيضاء بمقصورة كبيرة للمسافات الطويلة للتصدير",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "حافلة سياحية سكانيا حمراء في ساحة شركة – بيع أساطيل الحافلات والمركبات دفعة واحدة",
@@ -1585,5 +1584,12 @@
   "LKW Ankauf bei Hannover": "شراء الشاحنات قرب هانوفر",
   "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "نشتري الشاحنات المستعملة من شركات الشحن والشركات – من هانوفر والمنطقة المحيطة وجميع أنحاء ألمانيا.",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "يقع مركز شراء الشاحنات لدينا بالقرب من هانوفر. ومن هنا نشتري الشاحنات في هانوفر ولانغنهاغن وغاربسن ولاتسن وفي منطقة هانوفر بأكملها، وفي ساكسونيا السفلى وجميع أنحاء ألمانيا، من هامبورغ وبريمن مرورًا بشمال الراين-وستفاليا حتى بافاريا وبرلين، وكذلك في النمسا وسويسرا والتشيك – من مركبة واحدة حتى الأسطول الكامل لشركة شحن. ولأننا نصدّر بأنفسنا، نشتري أيضًا شاحنات للتصدير.",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "رأس قاطرة مرسيدس-بنز أكتروس 4x2 رمادي من الأمام: بيع الشاحنات قرب هانوفر"
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "رأس قاطرة مرسيدس-بنز أكتروس 4x2 رمادي من الأمام: بيع الشاحنات قرب هانوفر",
+
+  /* ---- Blog Standort bei Hannover (11.12.2026) ---- */
+  "Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH": "موقعنا قرب هانوفر: على مقربة من هامبورغ وبريمرهافن | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "شاحنة سكانيا R 520 بيضاء بصندوق مفتوح ورافعة ومقطورة – تصدير الشاحنات المزودة برافعة",
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "مرسيدس-بنز أكتروس MP3 بيضاء كهيكل قاعدي بمقصورة للمسافات الطويلة على طريق في منطقة صناعية"
 };

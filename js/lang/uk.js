@@ -1267,7 +1267,6 @@
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Червоний сідельний тягач Mercedes-Benz Actros MP4 спереду для експорту компанії в ЄС",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "Білий вживаний Mercedes-Benz Atego 1230 з тентованим кузовом для експорту до країни ЄС",
   "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Жовтий Mercedes-AMG GT у виставковій залі – експорт автомобілів ECS Exclusive Commerce Services GmbH по всьому світу",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "Біла бортова вантажівка Scania R 520 з краном-маніпулятором і причепом на майданчику ECS Exclusive Commerce Services GmbH поблизу Ганновера перед експортом",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Червоний Mercedes-Benz Actros під час передачі з усіма експортними документами",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "Білий сідельний тягач Mercedes-Benz Actros 1842 з великою кабіною для далеких рейсів на експорт",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Червоний туристичний автобус Scania на майданчику – продаж автобусних парків і автопарків пакетом",
@@ -1585,5 +1584,12 @@
   "LKW Ankauf bei Hannover": "Викуп вантажівок поблизу Ганновера",
   "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Ми викуповуємо вживані вантажівки в транспортних компаній і підприємств – з Ганновера, регіону та всієї Німеччини.",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Наш викуп вантажівок розташований поблизу Ганновера. Звідси ми викуповуємо вантажівки в Ганновері, Лангенгагені, Гарбсені, Лаацені та по всьому регіону Ганновер, у Нижній Саксонії та по всій Німеччині, від Гамбурга й Бремена через Північний Рейн-Вестфалію до Баварії та Берліна, а також в Австрії, Швейцарії та Чехії – від однієї машини до всього парку транспортної компанії. Оскільки ми самі займаємося експортом, ми викуповуємо й вантажівки на експорт.",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Сірий сідельний тягач Mercedes-Benz Actros 4x2 спереду: продати вантажівку поблизу Ганновера"
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Сірий сідельний тягач Mercedes-Benz Actros 4x2 спереду: продати вантажівку поблизу Ганновера",
+
+  /* ---- Blog Standort bei Hannover (11.12.2026) ---- */
+  "Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH": "Розташування поблизу Ганновера: близько до Гамбурга й Бремергафена | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "Біла бортова вантажівка Scania R 520 з краном-маніпулятором і причепом – експорт вантажівок із краном",
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Білий Mercedes-Benz Actros MP3 у вигляді шасі з кабіною для далеких рейсів на вулиці промислової зони"
 };

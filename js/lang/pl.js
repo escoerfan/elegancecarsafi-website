@@ -1267,7 +1267,6 @@
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Czerwony ciągnik siodłowy Mercedes-Benz Actros MP4 z przodu na eksport do firmy w UE",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "Biały używany Mercedes-Benz Atego 1230 z zabudową plandekową na eksport do kraju UE",
   "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Żółty Mercedes-AMG GT w hali wystawowej – eksport pojazdów na cały świat przez ECS Exclusive Commerce Services GmbH",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "Biały Scania R 520 ze skrzynią, żurawiem i przyczepą na placu ECS Exclusive Commerce Services GmbH koło Hanoweru przed eksportem",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Czerwony Mercedes-Benz Actros przy przekazaniu ze wszystkimi dokumentami eksportowymi",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "Biały ciągnik siodłowy Mercedes-Benz Actros 1842 z dużą kabiną dalekobieżną na eksport",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Czerwony autokar Scania na placu zajezdni – sprzedaż flot autobusów i pojazdów w pakiecie",
@@ -1585,5 +1584,12 @@
   "LKW Ankauf bei Hannover": "Skup ciężarówek koło Hanoweru",
   "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Skupujemy używane ciężarówki od firm spedycyjnych i przedsiębiorstw – z Hanoweru, regionu i całych Niemiec.",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nasz skup ciężarówek ma siedzibę koło Hanoweru. Stąd skupujemy ciężarówki w Hanowerze, Langenhagen, Garbsen, Laatzen i całym regionie Hanoweru, w Dolnej Saksonii i w całych Niemczech, od Hamburga i Bremy przez Nadrenię Północną-Westfalię po Bawarię i Berlin, a także w Austrii, Szwajcarii i Czechach – od pojedynczego pojazdu po kompletną flotę firmy spedycyjnej. Ponieważ sami eksportujemy, skupujemy także ciężarówki na eksport.",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Szary ciągnik siodłowy Mercedes-Benz Actros 4x2 z przodu: sprzedaż ciężarówki koło Hanoweru"
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Szary ciągnik siodłowy Mercedes-Benz Actros 4x2 z przodu: sprzedaż ciężarówki koło Hanoweru",
+
+  /* ---- Blog Standort bei Hannover (11.12.2026) ---- */
+  "Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH": "Siedziba koło Hanoweru: blisko Hamburga i Bremerhaven | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "Biała ciężarówka skrzyniowa Scania R 520 z żurawiem i przyczepą – eksport ciężarówek z żurawiem",
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Biały Mercedes-Benz Actros MP3 jako podwozie z kabiną dalekobieżną na ulicy w strefie przemysłowej"
 };

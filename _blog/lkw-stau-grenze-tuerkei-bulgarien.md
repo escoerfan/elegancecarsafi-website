@@ -31,7 +31,7 @@ Viele Fahrer wichen nach Hamzabeyli–Lesovo aus. Dort war die Schlange am 13. O
 
 Auch auf der türkischen Seite in Kapıkule wird gebaut. Nach Angaben des türkischen Transportverbands UND kamen dort zeitweise nur noch 250 bis 300 LKW am Tag hinaus. Für Kleintransporter wurde zur Entlastung der Übergang Dereköy geöffnet ([Lojiport](https://www.lojiport.com/kapikulede-insaat-kuyrugu-cikislar-coktu-lojistik-kilitlendi-120299h.htm)).
 
-![Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover](export-ablauf-scania-kran.webp "Ein Scania R 520 mit Pritsche, Ladekran und Anhänger auf unserem Hof. Für LKW zwischen der Türkei und Mitteleuropa führt der kürzeste Landweg über Bulgarien.")
+![Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger im internationalen Fernverkehr](export-ablauf-scania-kran.webp "Ein Scania R 520 mit Pritsche, Ladekran und Anhänger. Für LKW zwischen der Türkei und Mitteleuropa führt der kürzeste Landweg über Bulgarien.")
 
 ## Grund 2: Die Schengen-Regel 90/180
 

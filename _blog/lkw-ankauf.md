@@ -129,7 +129,7 @@ Mit diesen Punkten trennen Sie schnell die guten Angebote von den schlechten:
 
 ## LKW Ankauf bei der ECS Exclusive Commerce Services GmbH
 
-Wir kaufen gebrauchte LKW und Sattelzugmaschinen aller Gewichtsklassen und Aufbauarten an, vom einzelnen Fahrzeug bis zur ganzen Flotte. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland sowie in Österreich, der Schweiz und Tschechien.
+Wir kaufen gebrauchte LKW und Sattelzugmaschinen aller Gewichtsklassen und Aufbauarten an, vom einzelnen Fahrzeug bis zur ganzen Flotte. [Unser Sitz liegt bei Hannover](blog-standort-hannover), angekauft wird in ganz Deutschland sowie in Österreich, der Schweiz und Tschechien.
 
 - **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
 - **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH

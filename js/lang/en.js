@@ -1283,7 +1283,6 @@
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Red Mercedes-Benz Actros MP4 tractor unit from the front for export to a company in the EU",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "White used Mercedes-Benz Atego 1230 with curtainside body for export to an EU country",
   "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Yellow Mercedes-AMG GT in a showroom – worldwide vehicle export by ECS Exclusive Commerce Services GmbH",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "White Scania R 520 flatbed truck with loading crane and trailer in the ECS Exclusive Commerce Services GmbH yard near Hanover before export",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Red Mercedes-Benz Actros at handover with all export documents",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "White Mercedes-Benz Actros 1842 tractor unit with large long-haul cab for export",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Red Scania coach in a depot – sell bus fleets and vehicle fleets as a package",
@@ -1601,5 +1600,12 @@
   "LKW Ankauf bei Hannover": "Truck buying near Hanover",
   "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "We buy used trucks from haulage companies and businesses – in Hanover, the surrounding region and all over Germany.",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Our truck buying is based near Hanover. From here we buy trucks in Hanover, Langenhagen, Garbsen, Laatzen and the whole Hanover region, throughout Lower Saxony and all over Germany, from Hamburg and Bremen via North Rhine-Westphalia to Bavaria and Berlin, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company. Because we export ourselves, we also buy trucks for export.",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Grey Mercedes-Benz Actros 4x2 tractor unit from the front: sell your truck near Hanover"
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Grey Mercedes-Benz Actros 4x2 tractor unit from the front: sell your truck near Hanover",
+
+  /* ---- Blog Standort bei Hannover (11.12.2026) ---- */
+  "Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH": "Location near Hanover: close to Hamburg and Bremerhaven | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "White Scania R 520 flatbed truck with loading crane and trailer – export of trucks with loading cranes",
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "White Mercedes-Benz Actros MP3 chassis with long-haul cab on a road in an industrial area"
 };

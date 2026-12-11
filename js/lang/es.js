@@ -1267,7 +1267,6 @@
   "Roter Mercedes-Benz Actros MP4 Sattelzugmaschine von vorne für den Export an ein Unternehmen in der EU": "Cabeza tractora Mercedes-Benz Actros MP4 roja de frente para exportar a una empresa de la UE",
   "Weißer gebrauchter Mercedes-Benz Atego 1230 mit Planenaufbau für den Export in ein EU-Land": "Mercedes-Benz Atego 1230 blanco usado con carrocería de lona para exportar a un país de la UE",
   "Gelber Mercedes-AMG GT in einer Ausstellungshalle – weltweiter Fahrzeugexport der ECS Exclusive Commerce Services GmbH": "Mercedes-AMG GT amarillo en una sala de exposición – exportación de vehículos a todo el mundo con ECS Exclusive Commerce Services GmbH",
-  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger auf dem Hof der ECS Exclusive Commerce Services GmbH bei Hannover vor dem Export": "Camión de plataforma Scania R 520 blanco con grúa y remolque en el patio de ECS Exclusive Commerce Services GmbH cerca de Hannover antes de la exportación",
   "Roter Mercedes-Benz Actros bei der Übergabe mit allen Exportpapieren": "Mercedes-Benz Actros rojo en la entrega con todos los documentos de exportación",
   "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus für den Export": "Cabeza tractora Mercedes-Benz Actros 1842 blanca con cabina grande de larga distancia para la exportación",
   "Roter Scania Reisebus auf einem Betriebshof – Busflotten und Fuhrparks im Paket verkaufen": "Autocar Scania rojo en unas cocheras – vender flotas de autobuses y vehículos en un solo paquete",
@@ -1585,5 +1584,12 @@
   "LKW Ankauf bei Hannover": "Compra de camiones cerca de Hannover",
   "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Compramos camiones usados a empresas de transporte y otras compañías, en Hannover, la región y toda Alemania.",
   "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nuestra compra de camiones tiene su sede cerca de Hannover. Desde aquí compramos camiones en Hannover, Langenhagen, Garbsen, Laatzen y toda la región de Hannover, en la Baja Sajonia y en toda Alemania, desde Hamburgo y Bremen, pasando por Renania del Norte-Westfalia, hasta Baviera y Berlín, además de en Austria, Suiza y la República Checa, desde un solo vehículo hasta la flota completa de una empresa de transporte. Como exportamos nosotros mismos, también compramos camiones para la exportación.",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Cabeza tractora Mercedes-Benz Actros 4x2 gris de frente: vender su camión cerca de Hannover"
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Cabeza tractora Mercedes-Benz Actros 4x2 gris de frente: vender su camión cerca de Hannover",
+
+  /* ---- Blog Standort bei Hannover (11.12.2026) ---- */
+  "Standort bei Hannover: nah an Hamburg und Bremerhaven | ECS Exclusive Commerce Services GmbH": "Ubicación cerca de Hannover: próximos a Hamburgo y Bremerhaven | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- Scania ohne Hof-Angabe (11.12.2026) ---- */
+  "Weißer Scania R 520 Pritschen-LKW mit Ladekran und Anhänger – Export von LKW mit Ladekran": "Camión de caja abierta Scania R 520 blanco con grúa y remolque – exportación de camiones con grúa",
+  "Weißer Mercedes-Benz Actros MP3 als Fahrgestell mit Fernverkehrs-Fahrerhaus auf einer Straße im Gewerbegebiet": "Mercedes-Benz Actros MP3 blanco como chasis con cabina de larga distancia en una calle de un polígono industrial"
 };
