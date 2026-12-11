@@ -1489,7 +1489,7 @@
   "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Camión volquete usado: tipos, compra y venta | ECS Exclusive Commerce Services GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "Mercedes-Benz Arocs verde de tres ejes con calandra angulosa de obra, un chasis pesado de construcción como el que también llevan las autobombas de hormigón",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "Camión hormigonera Mercedes-Benz Actros 2641 rojo de tres ejes con cuba de rayas rojas y blancas, vista lateral completa en una explanada mojada",
-  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "Volquete Mercedes-Benz Actros 2646 plateado de tres ejes con la caja basculante de aluminio muy levantada en el patio de una empresa, vista lateral delantera",
+  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "Volquete de tres ejes Mercedes-Benz Actros 2646 plateado con caja basculante de aluminio levantada, de frente en un amplio patio",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
   "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Retarder en camiones: funcionamiento, tipos y diferencia con el freno motor | ECS Exclusive Commerce Services GmbH",

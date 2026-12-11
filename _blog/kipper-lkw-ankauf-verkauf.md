@@ -5,9 +5,9 @@ beschreibung: Dreiseitenkipper, Hinterkipper, Absetz- oder Abrollkipper? Die Kip
 datum: 2026-11-17
 zeit: 12:00
 kategorie: Wissen
-bild: blog-actros-2646-kipper-seite.webp
-bild_alt: Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne
-bild_text: Ein Mercedes-Benz Actros 2646 mit angehobener Kippbrücke. Dreiachsige Kipper wie dieser fahren Sand, Kies und Schotter auf Baustellen.
+bild: blog-actros-2646-kipper-front.webp
+bild_alt: Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof
+bild_text: Ein Mercedes-Benz Actros 2646 von vorne mit angehobener Kippbrücke. Dreiachsige Kipper wie dieser fahren Sand, Kies und Schotter auf Baustellen.
 bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Kipper ist nicht gleich Kipper. Was Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper unterscheidet, was Zahlen wie 2646 oder 6x4 bedeuten und worauf Käufer und Verkäufer achten sollten.
 stichworte: Kipper, Kipper LKW, Kipper LKW gebraucht, Kipper LKW kaufen, Kipper LKW gebraucht kaufen, Kipper verkaufen, Kipper Ankauf, Kipper LKW verkaufen, Dreiseitenkipper, Hinterkipper, Muldenkipper, Absetzkipper, Abrollkipper, Kippsattelauflieger, Kipper mit Kran, Kipper LKW 3,5 t, Allrad Kipper, Kipper 6x4, Kipper 8x4, Baustellen LKW verkaufen, Baufahrzeuge verkaufen, LKW Ankauf
@@ -67,7 +67,7 @@ Die Radformel beschreibt Räder und Antrieb:
 
 Für die Zulassung in Deutschland gelten 18 Tonnen bei zwei Achsen, bis 26 Tonnen bei drei und 32 Tonnen bei vier Achsen. Geländegängige Kipper tragen im Fahrzeugschein oft den Zusatz G, etwa N3G. Was hinter den Fahrzeugklassen steckt, erklärt unser Beitrag [Fahrzeugklassen N1 bis M3](blog-nutzfahrzeuge-fahrzeugklassen).
 
-![Silberner Mercedes-Benz Actros 2646 Kipper mit angehobener Mulde, frontal auf einem weiten Betriebshof](blog-actros-2646-kipper-front.webp "Die Typenbezeichnung 2646 auf der Tür verrät beim Actros das Gewicht und die Leistung: 26 Tonnen und rund 460 PS.")
+![Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium, seitlich von vorne](blog-actros-2646-kipper-seite.webp "Derselbe Actros 2646 von der Seite. Die Typenbezeichnung verrät beim Actros das Gewicht und die Leistung: 26 Tonnen und rund 460 PS.")
 
 ## Hersteller und Aufbauten
 

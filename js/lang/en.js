@@ -1505,7 +1505,7 @@
   "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "Used Tipper Trucks: Types, Buying and Selling | ECS Exclusive Commerce Services GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "Green three-axle Mercedes-Benz Arocs with angular construction grille, a heavy construction chassis of the kind that also carries truck-mounted concrete pumps",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "Red three-axle Mercedes-Benz Actros 2641 concrete mixer truck with red and white striped mixing drum, full-length side view on a wet yard",
-  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "Silver three-axle Mercedes-Benz Actros 2646 tipper with its aluminium tipping body fully raised in a company yard, front side view",
+  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "Silver Mercedes-Benz Actros 2646 three-axle tipper with raised aluminium tipping body, from the front in a large depot yard",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
   "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Truck Retarder: How It Works, Types and Difference from the Engine Brake | ECS Exclusive Commerce Services GmbH",

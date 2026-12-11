@@ -1489,7 +1489,7 @@
   "Kipper LKW gebraucht: Arten, Ankauf und Verkauf | ECS Exclusive Commerce Services GmbH": "شاحنة قلاب مستعملة: الأنواع والشراء والبيع | ECS Exclusive Commerce Services GmbH",
   "Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-Kühlergrill, ein schweres Baustellen-Fahrgestell, wie es auch Autobetonpumpen trägt": "مرسيدس-بنز أروكس خضراء بثلاثة محاور وشبك أمامي مخصص لمواقع البناء، هيكل ثقيل من النوع الذي تُركَّب عليه أيضًا مضخات الخرسانة",
   "Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz": "شاحنة خلط خرسانة مرسيدس-بنز أكتروس 2641 حمراء بثلاثة محاور وخلاطة مخططة بالأحمر والأبيض، منظر جانبي كامل في ساحة مبللة",
-  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit weit angehobener Kippbrücke aus Aluminium auf einem Betriebshof, seitlich von vorne": "قلاب مرسيدس-بنز أكتروس 2646 فضي بثلاثة محاور وصندوق ألومنيوم مرفوع عاليًا في ساحة شركة، منظر جانبي أمامي",
+  "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "شاحنة قلابة مرسيدس-بنز أكتروس 2646 فضية بثلاثة محاور وصندوق ألمنيوم مرفوع، من الأمام في ساحة واسعة",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
   "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "المثبط (Retarder) في الشاحنات: طريقة العمل والأنواع والفرق عن فرامل المحرك | ECS Exclusive Commerce Services GmbH",
