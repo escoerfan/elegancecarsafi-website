@@ -1036,7 +1036,6 @@
   "Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.": "Mercedes-Benz Travego, Tourino and Tourismo, Setra and other coaches and buses.",
   "Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.": "Excavators, wheel loaders, ride-on mowers and landscaping machines.",
   /* ---- Seitenköpfe kurz wie FAQ, Einleitung darunter (01.11.2026) ---- */
-  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an.": "We buy used trucks from haulage companies and businesses.",
   "Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an.": "We buy used coaches directly from bus companies.",
   "Ob ein einzelner Reisebus oder mehrere Busse: Sie bekommen eine schnelle Bewertung, eine klare Zahlung und die Abholung durch unsere eigenen Fahrer.": "Whether a single coach or several buses: you get a fast valuation, clear payment and collection by our own drivers.",
   "Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an.": "We buy city, articulated and intercity buses from transport companies.",
@@ -1228,8 +1227,6 @@
   "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12-tonne truck: TGL and TGM at a glance | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Truck buying near Hanover: sell your truck, also for export | ECS Exclusive Commerce Services GmbH",
-  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Our truck buying is based near Hanover. From here we buy trucks in Hanover, throughout Lower Saxony and all over Germany, from Hamburg and Bremen via North Rhine-Westphalia to Bavaria and Berlin, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company. Because we export ourselves, we also buy trucks for export.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Our van buying is based near Hanover. We buy throughout Germany, from Hamburg and Berlin to North Rhine-Westphalia and Bavaria, as well as in Austria, Switzerland and the Czech Republic. We also buy vans for export. With several vans we are happy to value all vehicles together.",
   "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Buying construction machinery & municipal vehicles: tippers, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "From the construction sector we buy, among others, tippers and three-way tippers, concrete mixers, hook-lift trucks, skip loaders, trucks with loader cranes and low-loader tractor units. We also buy construction machinery such as excavators and wheel loaders, including for export.",
@@ -1585,7 +1582,6 @@
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Used green Mercedes-Benz Axor box truck from the front, example of trucks in stock",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Yellow Cat wheel loader on a low-loader during transport to the destination country",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Black Mercedes-Benz Tourismo coach from the front: sell your coach near Hanover",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Grey Mercedes-Benz Actros 4x2 tractor unit from the front: truck purchase",
   "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Red Mercedes-Benz Citaro low-floor city bus: sell your city bus",
   "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Orange Mercedes-Benz Sprinter high-roof panel van: van purchase",
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Green four-axle Mercedes-Benz Actros concrete mixer: commercial vehicle purchase",
@@ -1598,5 +1594,12 @@
   "Ihre Preisvorstellung": "Your asking price",
   "Paketpreis": "Package price",
   "z. B. 45.000 € (bei Verkauf)": "e.g. €45,000 (if you are selling)",
-  "z. B. 45.000 € netto": "e.g. €45,000 net"
+  "z. B. 45.000 € netto": "e.g. €45,000 net",
+
+  /* ---- LKW verkaufen Hannover (11.12.2026) ---- */
+  "LKW verkaufen & LKW Ankauf bei Hannover, auch Export | ECS Exclusive Commerce Services GmbH": "Sell your truck: truck buying near Hanover, also for export | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover": "Truck buying near Hanover",
+  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "We buy used trucks from haulage companies and businesses – in Hanover, the surrounding region and all over Germany.",
+  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Our truck buying is based near Hanover. From here we buy trucks in Hanover, Langenhagen, Garbsen, Laatzen and the whole Hanover region, throughout Lower Saxony and all over Germany, from Hamburg and Bremen via North Rhine-Westphalia to Bavaria and Berlin, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company. Because we export ourselves, we also buy trucks for export.",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Grey Mercedes-Benz Actros 4x2 tractor unit from the front: sell your truck near Hanover"
 };

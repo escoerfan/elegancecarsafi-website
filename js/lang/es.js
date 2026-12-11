@@ -1020,7 +1020,6 @@
   "Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.": "Mercedes-Benz Travego, Tourino y Tourismo, Setra y otros autocares y autobuses.",
   "Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.": "Excavadoras, cargadoras de ruedas, cortacéspedes con asiento y maquinaria de jardinería y paisajismo.",
   /* ---- Seitenköpfe kurz wie FAQ, Einleitung darunter (01.11.2026) ---- */
-  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an.": "Compramos camiones usados a empresas de transporte y otras compañías.",
   "Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an.": "Compramos autocares usados directamente a empresas de autobuses.",
   "Ob ein einzelner Reisebus oder mehrere Busse: Sie bekommen eine schnelle Bewertung, eine klare Zahlung und die Abholung durch unsere eigenen Fahrer.": "Ya sea un solo autocar o varios autobuses: recibe una valoración rápida, un pago claro y la recogida por nuestros propios conductores.",
   "Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an.": "Compramos autobuses urbanos, articulados e interurbanos a empresas de transporte.",
@@ -1212,8 +1211,6 @@
   "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "Camión MAN de 12 toneladas: TGL y TGM de un vistazo | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Compra de camiones cerca de Hannover: venda su camión, también para exportación | ECS Exclusive Commerce Services GmbH",
-  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nuestra compra de camiones tiene su sede cerca de Hannover. Desde aquí compramos camiones en Hannover, en toda la Baja Sajonia y en toda Alemania, desde Hamburgo y Bremen, pasando por Renania del Norte-Westfalia, hasta Baviera y Berlín, además de en Austria, Suiza y la República Checa, desde un solo vehículo hasta la flota completa de una empresa de transporte. Como exportamos nosotros mismos, también compramos camiones para la exportación.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Nuestra compra de furgonetas tiene su sede cerca de Hannover. Compramos en toda Alemania, desde Hamburgo y Berlín hasta Renania del Norte-Westfalia y Baviera, además de en Austria, Suiza y la República Checa. También compramos furgonetas para la exportación. Con varias furgonetas, valoramos con gusto todos los vehículos juntos.",
   "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Compra de maquinaria de obra y vehículos municipales: volquetes, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "Del sector de la construcción compramos, entre otros, volquetes y volquetes trilaterales, camiones hormigonera, camiones con gancho portacontenedores, portacontenedores de cadenas, camiones con grúa y tractoras para góndolas. También compramos maquinaria de obra como excavadoras y palas cargadoras, también para la exportación.",
@@ -1569,7 +1566,6 @@
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Mercedes-Benz Axor verde usado con caja cerrada, vista frontal, ejemplo de camiones en stock",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Cargadora de ruedas Cat amarilla sobre una góndola durante el transporte al país de destino",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Autocar Mercedes-Benz Tourismo negro de frente: vender su autocar cerca de Hannover",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Cabeza tractora Mercedes-Benz Actros 4x2 gris de frente: compra de camiones",
   "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Autobús urbano de piso bajo Mercedes-Benz Citaro rojo: vender su autobús urbano",
   "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Furgoneta Mercedes-Benz Sprinter naranja de techo alto: compra de furgonetas",
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Camión hormigonera Mercedes-Benz Actros verde de cuatro ejes: compra de vehículos industriales",
@@ -1582,5 +1578,12 @@
   "Ihre Preisvorstellung": "Su precio deseado",
   "Paketpreis": "Precio del lote",
   "z. B. 45.000 € (bei Verkauf)": "p. ej. 45.000 € (si vende)",
-  "z. B. 45.000 € netto": "p. ej. 45.000 € netos"
+  "z. B. 45.000 € netto": "p. ej. 45.000 € netos",
+
+  /* ---- LKW verkaufen Hannover (11.12.2026) ---- */
+  "LKW verkaufen & LKW Ankauf bei Hannover, auch Export | ECS Exclusive Commerce Services GmbH": "Vender su camión: compra de camiones cerca de Hannover, también para exportación | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover": "Compra de camiones cerca de Hannover",
+  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Compramos camiones usados a empresas de transporte y otras compañías, en Hannover, la región y toda Alemania.",
+  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nuestra compra de camiones tiene su sede cerca de Hannover. Desde aquí compramos camiones en Hannover, Langenhagen, Garbsen, Laatzen y toda la región de Hannover, en la Baja Sajonia y en toda Alemania, desde Hamburgo y Bremen, pasando por Renania del Norte-Westfalia, hasta Baviera y Berlín, además de en Austria, Suiza y la República Checa, desde un solo vehículo hasta la flota completa de una empresa de transporte. Como exportamos nosotros mismos, también compramos camiones para la exportación.",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Cabeza tractora Mercedes-Benz Actros 4x2 gris de frente: vender su camión cerca de Hannover"
 };

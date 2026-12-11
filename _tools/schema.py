@@ -148,7 +148,7 @@ DEALER.update({'description': ORG_DESCRIPTION, 'contactPoint': CONTACT})   # aud
 SERVICES = {
     'reisebus-verkaufen': ('Ankauf von Reisebussen und Kleinbussen', 'Ankauf gebrauchter Reisebusse'),
     'linienbus-verkaufen': ('Ankauf von Linienbussen', 'Ankauf gebrauchter Linienbusse'),
-    'lkw-verkaufen': ('Ankauf von LKW und Sattelzugmaschinen', 'Ankauf gebrauchter LKW'),
+    'lkw-verkaufen': ('LKW Ankauf bei Hannover: LKW und Sattelzugmaschinen verkaufen', 'Ankauf gebrauchter LKW'),
     'transporter-verkaufen': ('Ankauf von Transportern', 'Ankauf gebrauchter Transporter'),
     'bau-und-kommunalfahrzeuge-verkaufen': ('Ankauf von Bau- und Kommunalfahrzeugen', 'Ankauf gebrauchter Bau- und Kommunalfahrzeuge'),
     'fuhrpark-verkaufen': ('Ankauf von Fuhrparks', 'Ankauf von Firmenfahrzeugen und Flotten'),
@@ -199,6 +199,10 @@ AREA = {
 }
 AREA.update({k: [{'@type': 'Country', 'name': 'Deutschland'}] + EXPORT_AREA
              for k in ('nutzfahrzeughandel', 'lkw-handel', 'omnibushandel', 'baumaschinenhandel')})
+# LKW-Ankauf (11.12.2026, Suchbegriff „LKW verkaufen Hannover“): zuerst Hannover und Nachbarstädte, dann die Ankaufländer
+AREA['lkw-verkaufen'] = ([{'@type': 'AdministrativeArea', 'name': 'Region Hannover'}]
+                         + [{'@type': 'City', 'name': n} for n in ('Hannover', 'Langenhagen', 'Garbsen', 'Laatzen')]
+                         + [{'@type': 'State', 'name': 'Niedersachsen'}] + BUY_COUNTRIES)
 
 # Unsichtbare Kopfzeilen, die im Schema-Block mitgeschrieben werden (07.12.2026):
 # große Bildvorschau in Google (Suche, Bilder, Discover), Snippet- und Videovorschau ohne Längengrenze,
@@ -298,7 +302,9 @@ def modified(path, src):
     def git(*a):
         return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True).stdout
     name = os.path.basename(path)
-    strip = lambda t: re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), '', t)
+    # Schema-Block und Cache-Parameter (?v=…) zählen nicht als Inhaltsänderung (11.12.2026:
+    # ein VERSION-Sprung in i18n.js hätte sonst das Datum aller Seiten auf heute gesetzt)
+    strip = lambda t: re.sub(r'\?v=[0-9a-z]+', '', re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), '', t))
     old = git('show', 'HEAD:' + name)
     if not old or strip(old) != strip(src):
         return datetime.date.today().isoformat()

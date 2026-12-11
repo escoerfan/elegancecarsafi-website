@@ -1020,7 +1020,6 @@
   "Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.": "مرسيدس-بنز ترافيغو وتورينو وتوريزمو وسيترا وحافلات سياحة وحافلات كبيرة أخرى.",
   "Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.": "حفارات ولوادر وجزازات عشب راكبة وآلات تنسيق الحدائق.",
   /* ---- Seitenköpfe kurz wie FAQ, Einleitung darunter (01.11.2026) ---- */
-  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an.": "نشتري الشاحنات المستعملة من شركات الشحن والشركات.",
   "Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an.": "نشتري الحافلات السياحية المستعملة مباشرة من شركات الحافلات.",
   "Ob ein einzelner Reisebus oder mehrere Busse: Sie bekommen eine schnelle Bewertung, eine klare Zahlung und die Abholung durch unsere eigenen Fahrer.": "سواء كانت حافلة سياحية واحدة أو عدة حافلات: تحصلون على تقييم سريع ودفع واضح واستلام من قِبل سائقينا.",
   "Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an.": "نشتري حافلات المدن والحافلات المفصلية وحافلات الخطوط بين المدن من شركات النقل.",
@@ -1212,8 +1211,6 @@
   "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "شاحنة مان 12 طن: TGL و TGM في لمحة | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "شراء الشاحنات قرب هانوفر: بيع شاحنتكم، للتصدير أيضًا | ECS Exclusive Commerce Services GmbH",
-  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "يقع مركز شراء الشاحنات لدينا بالقرب من هانوفر. ومن هنا نشتري الشاحنات في هانوفر وفي جميع أنحاء ساكسونيا السفلى وألمانيا، من هامبورغ وبريمن مرورًا بشمال الراين-وستفاليا حتى بافاريا وبرلين، وكذلك في النمسا وسويسرا والتشيك – من مركبة واحدة حتى الأسطول الكامل لشركة شحن. ولأننا نصدّر بأنفسنا، نشتري أيضًا شاحنات للتصدير.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "يقع مركز شراء الفانات لدينا بالقرب من هانوفر. نشتري في جميع أنحاء ألمانيا، من هامبورغ وبرلين حتى شمال الراين-وستفاليا وبافاريا، وكذلك في النمسا وسويسرا والتشيك. ونشتري أيضًا فانات للتصدير. ومع عدة فانات يسعدنا تقييم جميع المركبات معًا.",
   "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "شراء آلات البناء ومركبات البلديات: قلابات، Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "من قطاع البناء نشتري، من بين أمور أخرى، القلابات والقلابات ثلاثية الاتجاه، وخلاطات الخرسانة، وشاحنات الحاويات بالخطاف، وشاحنات حاويات السلاسل، والشاحنات المزودة برافعة تحميل، ورؤوس القاطرات للمقطورات المنخفضة. ونشتري أيضًا آلات البناء مثل الحفارات واللوادر ذات العجلات، للتصدير أيضًا.",
@@ -1569,7 +1566,6 @@
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "شاحنة مرسيدس-بنز أكسور خضراء مستعملة بصندوق مغلق من الأمام، مثال على الشاحنات المتوفرة",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "لودر بعجلات Cat أصفر على مقطورة منخفضة أثناء النقل إلى بلد الوجهة",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "حافلة سياحية مرسيدس-بنز توريزمو سوداء من الأمام: بيع الحافلة السياحية قرب هانوفر",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "رأس قاطرة مرسيدس-بنز أكتروس 4x2 رمادي من الأمام: شراء الشاحنات",
   "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "حافلة مدينة مرسيدس-بنز سيتارو حمراء منخفضة الأرضية: بيع حافلة النقل العام",
   "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "فان مرسيدس-بنز سبرينتر برتقالي مغلق بسقف مرتفع: شراء الفانات",
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "خلاطة خرسانة مرسيدس-بنز أكتروس خضراء بأربعة محاور: شراء المركبات التجارية",
@@ -1582,5 +1578,12 @@
   "Ihre Preisvorstellung": "السعر الذي تطلبونه",
   "Paketpreis": "سعر الحزمة",
   "z. B. 45.000 € (bei Verkauf)": "مثلاً 45.000 يورو (عند البيع)",
-  "z. B. 45.000 € netto": "مثلاً 45.000 يورو صافي"
+  "z. B. 45.000 € netto": "مثلاً 45.000 يورو صافي",
+
+  /* ---- LKW verkaufen Hannover (11.12.2026) ---- */
+  "LKW verkaufen & LKW Ankauf bei Hannover, auch Export | ECS Exclusive Commerce Services GmbH": "بيع شاحنتكم: شراء الشاحنات قرب هانوفر، للتصدير أيضًا | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover": "شراء الشاحنات قرب هانوفر",
+  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "نشتري الشاحنات المستعملة من شركات الشحن والشركات – من هانوفر والمنطقة المحيطة وجميع أنحاء ألمانيا.",
+  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "يقع مركز شراء الشاحنات لدينا بالقرب من هانوفر. ومن هنا نشتري الشاحنات في هانوفر ولانغنهاغن وغاربسن ولاتسن وفي منطقة هانوفر بأكملها، وفي ساكسونيا السفلى وجميع أنحاء ألمانيا، من هامبورغ وبريمن مرورًا بشمال الراين-وستفاليا حتى بافاريا وبرلين، وكذلك في النمسا وسويسرا والتشيك – من مركبة واحدة حتى الأسطول الكامل لشركة شحن. ولأننا نصدّر بأنفسنا، نشتري أيضًا شاحنات للتصدير.",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "رأس قاطرة مرسيدس-بنز أكتروس 4x2 رمادي من الأمام: بيع الشاحنات قرب هانوفر"
 };

@@ -1020,7 +1020,6 @@
   "Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.": "Mercedes-Benz Travego, Tourino і Tourismo, Setra та інші туристичні автобуси й омнібуси.",
   "Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.": "Екскаватори, фронтальні навантажувачі, райдери та техніка для ландшафтних робіт.",
   /* ---- Seitenköpfe kurz wie FAQ, Einleitung darunter (01.11.2026) ---- */
-  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an.": "Ми викуповуємо вживані вантажівки в транспортних компаній і підприємств.",
   "Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an.": "Ми викуповуємо вживані туристичні автобуси напряму в автобусних компаній.",
   "Ob ein einzelner Reisebus oder mehrere Busse: Sie bekommen eine schnelle Bewertung, eine klare Zahlung und die Abholung durch unsere eigenen Fahrer.": "Один туристичний автобус чи кілька: ви отримуєте швидку оцінку, зрозумілу оплату та вивезення нашими власними водіями.",
   "Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an.": "Ми викуповуємо міські, зчленовані та приміські автобуси в транспортних підприємств.",
@@ -1212,8 +1211,6 @@
   "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12 тонн: огляд TGL і TGM | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Викуп вантажівок поблизу Ганновера: продати вантажівку, зокрема на експорт | ECS Exclusive Commerce Services GmbH",
-  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Наш викуп вантажівок розташований поблизу Ганновера. Звідси ми викуповуємо вантажівки в Ганновері, по всій Нижній Саксонії та по всій Німеччині, від Гамбурга й Бремена через Північний Рейн-Вестфалію до Баварії та Берліна, а також в Австрії, Швейцарії та Чехії – від однієї машини до всього парку транспортної компанії. Оскільки ми самі займаємося експортом, ми викуповуємо й вантажівки на експорт.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Наш викуп фургонів розташований поблизу Ганновера. Ми викуповуємо техніку по всій Німеччині, від Гамбурга й Берліна до Північного Рейну-Вестфалії та Баварії, а також в Австрії, Швейцарії та Чехії. Ми викуповуємо й фургони на експорт. За кількох фургонів ми охоче оцінимо всі машини разом.",
   "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Викуп будівельної та комунальної техніки: самоскиди, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "З будівельної галузі ми викуповуємо, зокрема, самоскиди та тристоронні самоскиди, автобетонозмішувачі, мультиліфти, бункеровози, вантажівки з краном-маніпулятором і тягачі для низькорамних трейлерів. Ми викуповуємо й будівельні машини, наприклад екскаватори та фронтальні навантажувачі, зокрема на експорт.",
@@ -1569,7 +1566,6 @@
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Вживаний зелений Mercedes-Benz Axor з фургоном, вигляд спереду, приклад вантажівок у наявності",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Жовтий фронтальний навантажувач Cat на низькорамному трейлері під час перевезення до країни призначення",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Чорний туристичний автобус Mercedes-Benz Tourismo спереду: продати автобус поблизу Ганновера",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Сірий сідельний тягач Mercedes-Benz Actros 4x2 спереду: викуп вантажівок",
   "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Червоний низькопідлоговий міський автобус Mercedes-Benz Citaro: продати міський автобус",
   "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Помаранчевий суцільнометалевий фургон Mercedes-Benz Sprinter з високим дахом: викуп фургонів",
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Зелений чотиривісний бетонозмішувач Mercedes-Benz Actros: викуп комерційного транспорту",
@@ -1582,5 +1578,12 @@
   "Ihre Preisvorstellung": "Ваша бажана ціна",
   "Paketpreis": "Ціна за пакет",
   "z. B. 45.000 € (bei Verkauf)": "напр. 45 000 € (у разі продажу)",
-  "z. B. 45.000 € netto": "напр. 45 000 € нетто"
+  "z. B. 45.000 € netto": "напр. 45 000 € нетто",
+
+  /* ---- LKW verkaufen Hannover (11.12.2026) ---- */
+  "LKW verkaufen & LKW Ankauf bei Hannover, auch Export | ECS Exclusive Commerce Services GmbH": "Продати вантажівку: викуп вантажівок поблизу Ганновера, зокрема на експорт | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover": "Викуп вантажівок поблизу Ганновера",
+  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Ми викуповуємо вживані вантажівки в транспортних компаній і підприємств – з Ганновера, регіону та всієї Німеччини.",
+  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Наш викуп вантажівок розташований поблизу Ганновера. Звідси ми викуповуємо вантажівки в Ганновері, Лангенгагені, Гарбсені, Лаацені та по всьому регіону Ганновер, у Нижній Саксонії та по всій Німеччині, від Гамбурга й Бремена через Північний Рейн-Вестфалію до Баварії та Берліна, а також в Австрії, Швейцарії та Чехії – від однієї машини до всього парку транспортної компанії. Оскільки ми самі займаємося експортом, ми викуповуємо й вантажівки на експорт.",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Сірий сідельний тягач Mercedes-Benz Actros 4x2 спереду: продати вантажівку поблизу Ганновера"
 };

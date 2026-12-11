@@ -1020,7 +1020,6 @@
   "Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.": "Mercedes-Benz Travego, Tourino i Tourismo, Setra oraz inne autokary i autobusy.",
   "Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.": "Koparki, ładowarki kołowe, kosiarki samojezdne i maszyny z branży ogrodniczo-krajobrazowej.",
   /* ---- Seitenköpfe kurz wie FAQ, Einleitung darunter (01.11.2026) ---- */
-  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an.": "Skupujemy używane ciężarówki od firm spedycyjnych i przedsiębiorstw.",
   "Wir kaufen gebrauchte Reisebusse direkt von Busunternehmen an.": "Skupujemy używane autokary bezpośrednio od firm autobusowych.",
   "Ob ein einzelner Reisebus oder mehrere Busse: Sie bekommen eine schnelle Bewertung, eine klare Zahlung und die Abholung durch unsere eigenen Fahrer.": "Jeden autokar czy kilka autobusów: otrzymujesz szybką wycenę, jasną płatność i odbiór przez naszych własnych kierowców.",
   "Wir kaufen Stadt-, Gelenk- und Überlandbusse von Verkehrsunternehmen an.": "Skupujemy autobusy miejskie, przegubowe i międzymiastowe od przedsiębiorstw komunikacyjnych.",
@@ -1212,8 +1211,6 @@
   "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12-tonowy: TGL i TGM w skrócie | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
-  "LKW Ankauf bei Hannover: LKW verkaufen, auch Export | ECS Exclusive Commerce Services GmbH": "Skup ciężarówek koło Hanoweru: sprzedaż ciężarówki, także na eksport | ECS Exclusive Commerce Services GmbH",
-  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, in ganz Niedersachsen und deutschlandweit an, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nasz skup ciężarówek ma siedzibę koło Hanoweru. Stąd skupujemy ciężarówki w Hanowerze, w całej Dolnej Saksonii i w całych Niemczech, od Hamburga i Bremy przez Nadrenię Północną-Westfalię po Bawarię i Berlin, a także w Austrii, Szwajcarii i Czechach – od pojedynczego pojazdu po kompletną flotę firmy spedycyjnej. Ponieważ sami eksportujemy, skupujemy także ciężarówki na eksport.",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Nasz skup samochodów dostawczych ma siedzibę koło Hanoweru. Skupujemy w całych Niemczech, od Hamburga i Berlina po Nadrenię Północną-Westfalię i Bawarię, a także w Austrii, Szwajcarii i Czechach. Skupujemy również samochody dostawcze na eksport. Przy kilku samochodach dostawczych chętnie wycenimy wszystkie pojazdy razem.",
   "Baumaschinen & Kommunalfahrzeuge Ankauf: Kipper, Unimog | ECS Exclusive Commerce Services GmbH": "Skup maszyn budowlanych i pojazdów komunalnych: wywrotki, Unimog | ECS Exclusive Commerce Services GmbH",
   "Aus dem Baubereich kaufen wir unter anderem Kipper und Dreiseitenkipper, Betonmischer, Abrollkipper, Absetzkipper, LKW mit Ladekran und Tieflader-Zugmaschinen an. Auch Baumaschinen wie Bagger und Radlader kaufen wir an, auch für den Export.": "Z branży budowlanej skupujemy m.in. wywrotki i wywrotki trójstronne, betonomieszarki, hakowce, bramowce, ciężarówki z żurawiem przeładunkowym oraz ciągniki do niskopodwoziowych naczep. Skupujemy również maszyny budowlane, takie jak koparki i ładowarki kołowe, także na eksport.",
@@ -1569,7 +1566,6 @@
   "Gebrauchter grüner Mercedes-Benz Axor mit Kofferaufbau von vorne, Beispiel für LKW im Bestand": "Używany zielony Mercedes-Benz Axor z zabudową kontenerową z przodu, przykład ciężarówek w ofercie",
   "Gelber Cat Radlader auf einem Tieflader beim Transport ins Zielland": "Żółta ładowarka kołowa Cat na niskopodwoziowej naczepie w transporcie do kraju docelowego",
   "Schwarzer Mercedes-Benz Tourismo Reisebus von vorne: Reisebus verkaufen bei Hannover": "Czarny autokar Mercedes-Benz Tourismo z przodu: sprzedaż autokaru w okolicach Hanoweru",
-  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW Ankauf": "Szary ciągnik siodłowy Mercedes-Benz Actros 4x2 z przodu: skup ciężarówek",
   "Roter Mercedes-Benz Citaro Linienbus in Niederflurbauweise: Linienbus verkaufen": "Czerwony niskopodłogowy autobus miejski Mercedes-Benz Citaro: sprzedaż autobusu miejskiego",
   "Orangefarbener Mercedes-Benz Sprinter Kastenwagen mit Hochdach: Transporter Ankauf": "Pomarańczowy furgon Mercedes-Benz Sprinter z wysokim dachem: skup busów dostawczych",
   "Grüner Mercedes-Benz Actros Betonmischer mit vier Achsen: Nutzfahrzeug Ankauf": "Zielona czteroosiowa betoniarka Mercedes-Benz Actros: skup pojazdów użytkowych",
@@ -1582,5 +1578,12 @@
   "Ihre Preisvorstellung": "Twoja oczekiwana cena",
   "Paketpreis": "Cena za pakiet",
   "z. B. 45.000 € (bei Verkauf)": "np. 45 000 € (przy sprzedaży)",
-  "z. B. 45.000 € netto": "np. 45 000 € netto"
+  "z. B. 45.000 € netto": "np. 45 000 € netto",
+
+  /* ---- LKW verkaufen Hannover (11.12.2026) ---- */
+  "LKW verkaufen & LKW Ankauf bei Hannover, auch Export | ECS Exclusive Commerce Services GmbH": "Sprzedaż ciężarówki i skup ciężarówek koło Hanoweru, także na eksport | ECS Exclusive Commerce Services GmbH",
+  "LKW Ankauf bei Hannover": "Skup ciężarówek koło Hanoweru",
+  "Wir kaufen gebrauchte LKW von Speditionen und Unternehmen an – aus Hannover, der Region und ganz Deutschland.": "Skupujemy używane ciężarówki od firm spedycyjnych i przedsiębiorstw – z Hanoweru, regionu i całych Niemiec.",
+  "Unser LKW Ankauf sitzt bei Hannover. Von hier aus kaufen wir LKW in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover an, in Niedersachsen und deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Nasz skup ciężarówek ma siedzibę koło Hanoweru. Stąd skupujemy ciężarówki w Hanowerze, Langenhagen, Garbsen, Laatzen i całym regionie Hanoweru, w Dolnej Saksonii i w całych Niemczech, od Hamburga i Bremy przez Nadrenię Północną-Westfalię po Bawarię i Berlin, a także w Austrii, Szwajcarii i Czechach – od pojedynczego pojazdu po kompletną flotę firmy spedycyjnej. Ponieważ sami eksportujemy, skupujemy także ciężarówki na eksport.",
+  "Graue Mercedes-Benz Actros Sattelzugmaschine 4x2 von vorne: LKW verkaufen bei Hannover": "Szary ciągnik siodłowy Mercedes-Benz Actros 4x2 z przodu: sprzedaż ciężarówki koło Hanoweru"
 };
