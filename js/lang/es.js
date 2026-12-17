@@ -1621,10 +1621,19 @@
   "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Diez áreas en las que compramos regularmente.",
   "Ihr Fahrzeug ist nicht dabei?": "¿Su vehículo no aparece aquí?",
   "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Hable con nosotros. También compramos vehículos que no encajan en ninguna de las diez áreas.",
-  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Autocar Mercedes-Benz turquesa de tres ejes con el maletero abierto, vista frontal en diagonal",
+  "Türkiser Mercedes-Benz Travego Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Autocar Mercedes-Benz Travego turquesa de tres ejes con el maletero abierto, vista frontal en diagonal",
   "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Mercedes-Benz Sprinter blanca con carrocería de caja y deflector de techo en un patio adoquinado",
 
   /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
   "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Minibús Mercedes-Benz Sprinter blanco con techo alto, fila continua de ventanas y aire acondicionado en el techo, en invierno",
-  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Vehículo municipal Mercedes-Benz Econic blanco con carrocería de caja y acceso bajo a la cabina"
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Vehículo municipal Mercedes-Benz Econic blanco con carrocería de caja y acceso bajo a la cabina",
+
+  /* ---- Was wir ankaufen: Actros-Slider (17.12.2026) ---- */
+  "Fotos Mercedes-Benz Actros": "Fotos del Mercedes-Benz Actros",
+  "Schwarzer Mercedes-Benz Actros MP3 als Sattelzugmaschine von vorne, gut zu erkennen am Kühlergrill mit drei Chromspangen": "Cabeza tractora Mercedes-Benz Actros MP3 negra vista de frente, reconocible por la parrilla con tres barras cromadas",
+  "Grüne Mercedes-Benz Actros Sattelzugmaschine, frontal auf einem gepflasterten Platz": "Cabeza tractora Mercedes-Benz Actros verde, vista frontal en un patio adoquinado",
+  "Foto 1 von 4": "Foto 1 de 4",
+  "Foto 2 von 4": "Foto 2 de 4",
+  "Foto 3 von 4": "Foto 3 de 4",
+  "Foto 4 von 4": "Foto 4 de 4"
 };

@@ -1621,10 +1621,19 @@
   "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "عشرة مجالات نشتري فيها بانتظام.",
   "Ihr Fahrzeug ist nicht dabei?": "مركبتكم غير مذكورة هنا؟",
   "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "تواصلوا معنا. نشتري أيضًا المركبات التي لا تندرج تحت أي من المجالات العشرة.",
-  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "حافلة سياحية مرسيدس-بنز فيروزية بثلاثة محاور وحجرة أمتعة مفتوحة، منظر أمامي مائل",
+  "Türkiser Mercedes-Benz Travego Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "حافلة سياحية مرسيدس-بنز ترافيغو فيروزية بثلاثة محاور وحجرة أمتعة مفتوحة، منظر أمامي مائل",
   "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "مرسيدس-بنز سبرينتر بيضاء بصندوق مغلق وعاكس هواء على السقف في ساحة مرصوفة",
 
   /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
   "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "حافلة صغيرة مرسيدس-بنز سبرينتر بيضاء بسقف مرتفع وصف نوافذ متصل ومكيف على السقف في الشتاء",
-  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "مركبة بلدية مرسيدس-بنز إيكونيك بيضاء بصندوق مغلق ومدخل منخفض إلى المقصورة"
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "مركبة بلدية مرسيدس-بنز إيكونيك بيضاء بصندوق مغلق ومدخل منخفض إلى المقصورة",
+
+  /* ---- Was wir ankaufen: Actros-Slider (17.12.2026) ---- */
+  "Fotos Mercedes-Benz Actros": "صور مرسيدس-بنز أكتروس",
+  "Schwarzer Mercedes-Benz Actros MP3 als Sattelzugmaschine von vorne, gut zu erkennen am Kühlergrill mit drei Chromspangen": "رأس شاحنة مرسيدس-بنز أكتروس MP3 سوداء من الأمام، يسهل تمييزها من شبك المبرد بثلاثة قضبان كروم",
+  "Grüne Mercedes-Benz Actros Sattelzugmaschine, frontal auf einem gepflasterten Platz": "رأس شاحنة مرسيدس-بنز أكتروس خضراء، منظر أمامي في ساحة مرصوفة",
+  "Foto 1 von 4": "الصورة 1 من 4",
+  "Foto 2 von 4": "الصورة 2 من 4",
+  "Foto 3 von 4": "الصورة 3 من 4",
+  "Foto 4 von 4": "الصورة 4 من 4"
 };

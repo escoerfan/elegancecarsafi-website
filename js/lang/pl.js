@@ -1621,10 +1621,19 @@
   "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Dziesięć obszarów, w których regularnie skupujemy.",
   "Ihr Fahrzeug ist nicht dabei?": "Nie ma tu Twojego pojazdu?",
   "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Porozmawiaj z nami. Skupujemy też pojazdy, które nie pasują do żadnego z dziesięciu obszarów.",
-  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turkusowy autokar Mercedes-Benz z trzema osiami i otwartym bagażnikiem, widok skośnie z przodu",
+  "Türkiser Mercedes-Benz Travego Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turkusowy autokar Mercedes-Benz Travego z trzema osiami i otwartym bagażnikiem, widok skośnie z przodu",
   "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Biały Mercedes-Benz Sprinter z zabudową skrzyniową i spojlerem dachowym na wybrukowanym placu",
 
   /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
   "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Biały minibus Mercedes-Benz Sprinter z wysokim dachem, ciągłym rzędem okien i klimatyzacją na dachu, zimą",
-  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Biały pojazd komunalny Mercedes-Benz Econic z zabudową skrzyniową i niskim wejściem do kabiny"
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Biały pojazd komunalny Mercedes-Benz Econic z zabudową skrzyniową i niskim wejściem do kabiny",
+
+  /* ---- Was wir ankaufen: Actros-Slider (17.12.2026) ---- */
+  "Fotos Mercedes-Benz Actros": "Zdjęcia Mercedes-Benz Actros",
+  "Schwarzer Mercedes-Benz Actros MP3 als Sattelzugmaschine von vorne, gut zu erkennen am Kühlergrill mit drei Chromspangen": "Czarny ciągnik siodłowy Mercedes-Benz Actros MP3 z przodu, łatwy do rozpoznania po osłonie chłodnicy z trzema chromowanymi listwami",
+  "Grüne Mercedes-Benz Actros Sattelzugmaschine, frontal auf einem gepflasterten Platz": "Zielony ciągnik siodłowy Mercedes-Benz Actros, widok z przodu na wybrukowanym placu",
+  "Foto 1 von 4": "Zdjęcie 1 z 4",
+  "Foto 2 von 4": "Zdjęcie 2 z 4",
+  "Foto 3 von 4": "Zdjęcie 3 z 4",
+  "Foto 4 von 4": "Zdjęcie 4 z 4"
 };

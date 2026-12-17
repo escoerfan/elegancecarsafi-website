@@ -1621,10 +1621,19 @@
   "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Десять напрямів, у яких ми регулярно купуємо.",
   "Ihr Fahrzeug ist nicht dabei?": "Вашої машини немає у списку?",
   "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Зверніться до нас. Ми купуємо й техніку, яка не підходить до жодного з десяти напрямів.",
-  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Бірюзовий туристичний автобус Mercedes-Benz із трьома осями та відкритим багажним відсіком, вигляд спереду збоку",
+  "Türkiser Mercedes-Benz Travego Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Бірюзовий туристичний автобус Mercedes-Benz Travego із трьома осями та відкритим багажним відсіком, вигляд спереду збоку",
   "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Білий Mercedes-Benz Sprinter із фургоном і спойлером на даху на вимощеному бруківкою майданчику",
 
   /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
   "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Білий мікроавтобус Mercedes-Benz Sprinter із високим дахом, суцільним рядом вікон і кондиціонером на даху взимку",
-  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Білий комунальний автомобіль Mercedes-Benz Econic із фургоном і низьким входом до кабіни"
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Білий комунальний автомобіль Mercedes-Benz Econic із фургоном і низьким входом до кабіни",
+
+  /* ---- Was wir ankaufen: Actros-Slider (17.12.2026) ---- */
+  "Fotos Mercedes-Benz Actros": "Фотографії Mercedes-Benz Actros",
+  "Schwarzer Mercedes-Benz Actros MP3 als Sattelzugmaschine von vorne, gut zu erkennen am Kühlergrill mit drei Chromspangen": "Чорний сідловий тягач Mercedes-Benz Actros MP3 спереду, його легко впізнати за решіткою радіатора з трьома хромованими планками",
+  "Grüne Mercedes-Benz Actros Sattelzugmaschine, frontal auf einem gepflasterten Platz": "Зелений сідловий тягач Mercedes-Benz Actros, вигляд спереду на вимощеному бруківкою майданчику",
+  "Foto 1 von 4": "Фото 1 з 4",
+  "Foto 2 von 4": "Фото 2 з 4",
+  "Foto 3 von 4": "Фото 3 з 4",
+  "Foto 4 von 4": "Фото 4 з 4"
 };

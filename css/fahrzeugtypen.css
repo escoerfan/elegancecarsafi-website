@@ -88,27 +88,36 @@
 .mp-feature .eyebrow, .mp-feature .h2 { color: var(--ink); }
 .mp-feature__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
-  gap: clamp(40px, 7vw, 110px);
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(40px, 5vw, 80px);
   align-items: center;
 }
 .mp-feature__content { max-width: 680px; }
 .mp-feature__text { display: grid; gap: 16px; margin-top: 28px; }
 .mp-feature__text .lead { color: var(--ink-soft); }
-.mp-feature__media { aspect-ratio: 3 / 2; overflow: hidden; }
-.mp-feature__media picture { display: block; height: 100%; }
-.mp-feature__media img { width: 100%; height: 100%; object-fit: cover; }
+/* Foto-Slider (js/foto-slider.js): läuft langsam von selbst weiter; mit der Maus von links
+   nach rechts über das Foto fahren = durchblättern, auf dem Handy wischen */
+.foto-slider { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #ececec; direction: ltr; touch-action: pan-y; }
+.foto-slider__track { display: flex; height: 100%; transition: transform 0.9s var(--ease); will-change: transform; }
+.foto-slider__slide { display: block; flex: 0 0 100%; height: 100%; }
+.foto-slider__slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.foto-slider__nav { position: absolute; inset: auto 0 0; display: flex; gap: 8px; padding: 0 20px 6px; background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.35)); }
+.foto-slider__nav button { flex: 1; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
+.foto-slider__nav button::before { content: ""; display: block; height: 3px; background: rgba(255, 255, 255, 0.45); transition: background 0.3s var(--ease); }
+.foto-slider__nav button[aria-current]::before { background: var(--white); }
+.mp-feature .foto-slider :focus-visible { outline-color: var(--white); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) { .foto-slider__track { transition: none; } }
 .mp-feature + .faq { border-top: 1px solid var(--line-dark); }
 
 /* Handy und kleines Tablet: Titel, Text, Foto in voller Breite untereinander */
 @media (max-width: 767px) {
-  .mp-feature__grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .typo__row, .typo__row--plain { grid-template-columns: minmax(0, 1fr); row-gap: 22px; padding-block: 36px; }
   .typo__row--plain .typo__body { grid-template-columns: minmax(0, 1fr); }
   .typo__title { font-size: clamp(26px, 7vw, 32px); }
   .typo__text { font-size: 17px; }
 }
 @media (max-width: 991px) {
+  .mp-feature__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .statement__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 @media (max-width: 640px) {

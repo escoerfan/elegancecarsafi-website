@@ -1637,10 +1637,19 @@
   "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Ten areas in which we buy regularly.",
   "Ihr Fahrzeug ist nicht dabei?": "Is your vehicle not listed?",
   "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Talk to us. We also buy vehicles that do not fit any of the ten areas.",
-  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turquoise Mercedes-Benz coach with three axles and open luggage compartment, front three-quarter view",
+  "Türkiser Mercedes-Benz Travego Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turquoise Mercedes-Benz Travego coach with three axles and open luggage compartment, front three-quarter view",
   "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "White Mercedes-Benz Sprinter van with box body and roof spoiler on a paved yard",
 
   /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
   "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "White Mercedes-Benz Sprinter minibus with high roof, continuous row of windows and rooftop air conditioning in winter",
-  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "White Mercedes-Benz Econic municipal vehicle with box body and low entry to the cab"
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "White Mercedes-Benz Econic municipal vehicle with box body and low entry to the cab",
+
+  /* ---- Was wir ankaufen: Actros-Slider (17.12.2026) ---- */
+  "Fotos Mercedes-Benz Actros": "Mercedes-Benz Actros photos",
+  "Schwarzer Mercedes-Benz Actros MP3 als Sattelzugmaschine von vorne, gut zu erkennen am Kühlergrill mit drei Chromspangen": "Black Mercedes-Benz Actros MP3 tractor unit from the front, easy to recognise by the grille with three chrome bars",
+  "Grüne Mercedes-Benz Actros Sattelzugmaschine, frontal auf einem gepflasterten Platz": "Green Mercedes-Benz Actros tractor unit, front view on a paved yard",
+  "Foto 1 von 4": "Photo 1 of 4",
+  "Foto 2 von 4": "Photo 2 of 4",
+  "Foto 3 von 4": "Photo 3 of 4",
+  "Foto 4 von 4": "Photo 4 of 4"
 };
