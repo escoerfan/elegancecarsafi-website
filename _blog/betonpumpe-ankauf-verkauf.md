@@ -10,7 +10,7 @@ bild_alt: Grüner Mercedes-Benz Arocs mit drei Achsen und kantigem Baustellen-K�
 bild_text: Ein Mercedes-Benz Arocs mit Baustellen-Fahrgestell. Auf mehrachsigen Fahrgestellen dieser Art werden auch Autobetonpumpen aufgebaut.
 bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Was bedeuten Angaben wie 36-5, welche Unterlagen gehören zu einer gebrauchten Autobetonpumpe und warum ist sie oft weniger wert, als der Neupreis vermuten lässt? Ein Überblick für Käufer und Verkäufer.
-stichworte: Betonpumpe, Autobetonpumpe, Betonpumpe gebraucht, Betonpumpe kaufen, Betonpumpe gebraucht kaufen, Betonpumpe verkaufen, Autobetonpumpe verkaufen, Betonpumpe Ankauf, Autobetonpumpe Ankauf, Betonpumpe LKW, Mastpumpe, Betonpumpe Reichhöhe, Betonpumpe Mast, Betonpumpe Maut, Betonpumpe Prüfbuch, Pumpenstunden, Autobetonpumpe Schwing, Autobetonpumpe Putzmeister, Pumpen-Fahrmischer, Betonmischer mit Pumpe, Baumaschinen Ankauf, Baufahrzeuge verkaufen
+stichworte: Betonpumpe, Autobetonpumpe, Betonpumpe gebraucht, Betonpumpe kaufen, Betonpumpe gebraucht kaufen, Betonpumpe verkaufen, Autobetonpumpe verkaufen, Betonpumpe Ankauf, Autobetonpumpe Ankauf, Betonpumpe LKW, Mastpumpe, Betonpumpe Reichhöhe, Betonpumpe Mast, Betonpumpe Prüfbuch, Pumpenstunden, Autobetonpumpe Schwing, Autobetonpumpe Putzmeister, Pumpen-Fahrmischer, Betonmischer mit Pumpe, Baumaschinen Ankauf, Baufahrzeuge verkaufen
 ---
 Eine Autobetonpumpe ist auf der Baustelle oft das teuerste Fahrzeug. Sie fährt den Beton nicht selbst, sondern pumpt ihn aus dem Fahrmischer über einen langen Mast genau dorthin, wo er gebraucht wird: in die Decke im fünften Stock, in das Fundament hinter dem Haus oder in die Schalung einer Brücke.
 

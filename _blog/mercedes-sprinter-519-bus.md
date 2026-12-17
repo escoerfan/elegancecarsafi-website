@@ -10,7 +10,7 @@ bild_alt: Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit 
 bild_text: Ein brauner Sprinter 519 CDI mit Hochdach und langem Radstand, wie wir ihn schon mehrfach angekauft haben. Hinter den dunklen Scheiben sitzt ein voll ausgebauter Fahrgastraum.
 bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: Shuttle, Schülerverkehr, Vereinsbus: Der Sprinter 519 ist der Klassiker unter den Kleinbussen. Was die Zahl bedeutet, warum 5 Tonnen so wichtig sind und welcher Führerschein nötig ist.
-stichworte: Mercedes Sprinter 519, Sprinter 519 CDI, Sprinter 519 Bus, Sprinter 519 Kleinbus, Mercedes Sprinter Bus, Sprinter Kleinbus, Sprinter 519 V6, Sprinter 519 BlueTEC, Sprinter 5 Tonnen, Sprinter W906, Sprinter NCV3, Sprinter Travel, Sprinter Transfer, Sprinter City, Kleinbus Führerschein D1, Kleinbus Tempo 100, Kleinbus Maut, Sprinter 518 CDI, Sprinter Bus verkaufen, Kleinbus verkaufen, Sprinter 519 verkaufen, Kleinbus Ankauf, Sprinter Ankauf
+stichworte: Mercedes Sprinter 519, Sprinter 519 CDI, Sprinter 519 Bus, Sprinter 519 Kleinbus, Mercedes Sprinter Bus, Sprinter Kleinbus, Sprinter 519 V6, Sprinter 519 BlueTEC, Sprinter 5 Tonnen, Sprinter W906, Sprinter NCV3, Sprinter Travel, Sprinter Transfer, Sprinter City, Kleinbus Führerschein D1, Kleinbus Tempo 100, Sprinter 518 CDI, Sprinter Bus verkaufen, Kleinbus verkaufen, Sprinter 519 verkaufen, Kleinbus Ankauf, Sprinter Ankauf
 ---
 Er bringt Fluggäste vom Terminal ins Hotel, Kinder zur Förderschule und die Fußballmannschaft zum Auswärtsspiel. Auf dem Land fährt er als Rufbus, in der Stadt als Shuttle für Messen und Firmen. Der Mercedes-Benz Sprinter als Kleinbus ist aus dem Personenverkehr nicht wegzudenken, und die Ausführung mit der Zahl 519 am Heck gehört zu den bekanntesten.
 

@@ -97,4 +97,4 @@ So läuft es ab:
 4. Nach Ihrer Zusage erstellen wir den Kaufvertrag und schließen das Geschäft ab.
 5. Wir holen das Fahrzeug ab, deutschlandweit.
 
-Mehr zum Ablauf lesen Sie unter [Unsere Arbeit](unsere-arbeit), alle Fahrzeugtypen, die wir ankaufen, unter [Was wir ankaufen](nutzfahrzeug-ankauf). Sie möchten Ihren MAN 12-Tonner verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.
+Mehr zum Ablauf lesen Sie unter [Unsere Arbeit](unsere-arbeit), alle Fahrzeugtypen, die wir ankaufen, unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf). Sie möchten Ihren MAN 12-Tonner verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.

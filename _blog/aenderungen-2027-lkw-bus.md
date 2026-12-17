@@ -10,7 +10,7 @@ bild_alt: Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernver
 bild_text: Eine Actros-Sattelzugmaschine für den Fernverkehr. Für LKW mit Euro 6 bleiben Maut und CO2-Preis 2027 auf dem Niveau von 2026, die Lohnkosten steigen, und für neue Actros kündigt Daimler Truck weitere Assistenzsysteme an.
 bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
 anriss: CO2-Preis, Mindestlohn, Maut, THG-Quote, Gefahrgut und Euro 7: Was sich zum Jahreswechsel und im Lauf des Jahres 2027 für Transport- und Busunternehmen ändert und was gleich bleibt.
-stichworte: Änderungen 2027 LKW, Was ändert sich 2027 Transportunternehmen, Neuerungen 2027 Spedition, Busunternehmen 2027, CO2-Preis 2027 Diesel, CO2-Preis 2027 55 bis 65 Euro, BEHG 2027, ETS2 2028, Mindestlohn 2027 14,60, LKW-Maut 2027, Maut 2027 Deutschland, THG-Quote 2027 E-LKW, THG-Quote 2027 E-Bus, ADR 2027, ADR 2027 Übergangsfrist, Euro 7 LKW, Euro 7 Bus, Fuhrpark 2027
+stichworte: Änderungen 2027 LKW, Was ändert sich 2027 Transportunternehmen, Neuerungen 2027 Spedition, Busunternehmen 2027, CO2-Preis 2027 Diesel, CO2-Preis 2027 55 bis 65 Euro, BEHG 2027, ETS2 2028, Mindestlohn 2027 14,60, THG-Quote 2027 E-LKW, THG-Quote 2027 E-Bus, ADR 2027, ADR 2027 Übergangsfrist, Euro 7 LKW, Euro 7 Bus, Fuhrpark 2027
 ---
 Zum 1. Januar 2027 ändert sich für Transport- und Busunternehmen weniger, als viele befürchtet hatten. Der CO2-Preis auf Diesel bleibt stabil, die deutschen Mautsätze auch. Teurer wird dagegen die Arbeit: Der Mindestlohn steigt deutlich. Für Gefahrgut gelten neue Regeln, und am Horizont steht die Abgasnorm Euro 7.
 

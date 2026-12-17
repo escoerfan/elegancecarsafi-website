@@ -1,7 +1,7 @@
 ---
 titel: LKW-Tonnenklassen von 3,5 bis 40 Tonnen: Gewichte, Führerscheine und Schwertransporte
 seitentitel: LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH
-beschreibung: 7,5-, 12-, 18- oder 40-Tonner? Alle LKW-Tonnenklassen mit Achsen, Führerschein, Maut und Tempo im Überblick, dazu Regeln für Schwertransporte.
+beschreibung: 7,5-, 12-, 18- oder 40-Tonner? Alle LKW-Tonnenklassen mit Gewicht, Achsen, Führerschein und Tempo im Überblick, dazu Regeln für Schwertransporte.
 datum: 2026-11-22
 zeit: 20:00
 kategorie: Wissen
@@ -148,4 +148,4 @@ So läuft es ab:
 4. Nach Ihrer Zusage erstellen wir den Kaufvertrag und schließen das Geschäft ab.
 5. Wir holen das Fahrzeug ab, deutschlandweit.
 
-Mehr zum Ablauf lesen Sie unter [Unsere Arbeit](unsere-arbeit). Sie möchten Ihren LKW verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.
+Mehr zum Ablauf lesen Sie im Beitrag [LKW Ankauf](blog-lkw-ankauf), alle Fahrzeugtypen finden Sie unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf). Sie möchten Ihren LKW verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.

@@ -107,4 +107,4 @@ So läuft es ab:
 4. Nach Ihrer Zusage erstellen wir den Kaufvertrag und schließen das Geschäft ab.
 5. Wir holen das Fahrzeug ab, deutschlandweit.
 
-Mehr zum Ablauf lesen Sie unter [Unsere Arbeit](unsere-arbeit). Sie möchten Ihren LKW oder Bus verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.
+Mehr zum Ablauf lesen Sie im Beitrag [LKW Ankauf](blog-lkw-ankauf), alle Fahrzeugtypen finden Sie unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf). Sie möchten Ihren LKW oder Bus verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.

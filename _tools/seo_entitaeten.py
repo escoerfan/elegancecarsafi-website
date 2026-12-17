@@ -5,7 +5,8 @@ und das Wikidata-Objekt. So erkennen Google und KI-Dienste eindeutig, worüber e
 schreibt (z. B. „Retarder“ = Dauerbremse beim LKW, nicht etwas anderes).
 
 Titel und Wikidata-Nummern am 10.12.2026 über die Wikipedia-/Wikidata-API geprüft
-(keine Begriffsklärungsseiten). Neue Beiträge: Slug ergänzen, Titel vorher prüfen.
+(keine Begriffsklärungsseiten). Maut bewusst nicht (17.12.2026): nur Neuigkeit, kein SEO-Ziel.
+Neue Beiträge: Slug ergänzen, Titel vorher prüfen.
 """
 from urllib.parse import quote
 
@@ -23,8 +24,6 @@ ENTITAETEN = {
     'Volvo FH': 'Q1809816',
     'Volvo FM': 'Q582522',
     'Zugmaschine': 'Q59569',
-    'Lkw-Maut in Deutschland': 'Q913676',
-    'Schwerverkehrsabgabe (Schweiz)': 'Q1389924',
     'Brennstoffemissionshandelsgesetz': 'Q77568672',
     'Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße': 'Q900482',
     'Abgasnorm': 'Q1745938',
@@ -51,13 +50,13 @@ THEMEN = {
     'blog-abrollkipper': ['Abrollcontainer-Transportsystem', 'Abrollbehälter', 'Lastkraftwagen'],
     'blog-absetzkipper': ['Absetzmulde', 'Lastkraftwagen'],
     'blog-actros-mp1-bis-mp5': ['Mercedes-Benz Actros', 'Zugmaschine'],
-    'blog-aenderungen-2027-lkw-bus': ['Lkw-Maut in Deutschland', 'Brennstoffemissionshandelsgesetz',
+    'blog-aenderungen-2027-lkw-bus': ['Brennstoffemissionshandelsgesetz',
                                       'Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße',
                                       'Abgasnorm'],
     'blog-arocs-oder-actros': ['Mercedes-Benz Arocs', 'Mercedes-Benz Actros'],
     'blog-betonmischer-lkw-ankauf-verkauf': ['Fahrmischer'],
     'blog-betonpumpe-ankauf-verkauf': ['Autobetonpumpe', 'Fahrmischer'],
-    'blog-euro-normen-lkw-bus': ['Abgasnorm', 'Lkw-Maut in Deutschland', 'Lastkraftwagen', 'Omnibus'],
+    'blog-euro-normen-lkw-bus': ['Abgasnorm', 'Lastkraftwagen', 'Omnibus'],
     'blog-fahrzeugeinkauf-jahreswechsel-2026-2027': ['Nutzfahrzeug'],
     'blog-flottenverkauf-im-paket': ['Fuhrpark', 'Nutzfahrzeug'],
     'blog-kipper-lkw-ankauf-verkauf': ['Lastkraftwagen', 'Absetzmulde', 'Abrollcontainer-Transportsystem'],
@@ -65,7 +64,6 @@ THEMEN = {
     'blog-linienbus-ueberlandbus-reisebus': ['Linienbus', 'Reisebus', 'Omnibus'],
     'blog-lkw-ankauf': ['Lastkraftwagen', 'Nutzfahrzeug'],
     'blog-lkw-inzahlungnahme': ['Lastkraftwagen', 'Nutzfahrzeug'],
-    'blog-lkw-maut-2027': ['Lkw-Maut in Deutschland', 'Schwerverkehrsabgabe (Schweiz)'],
     'blog-lkw-stau-grenze-tuerkei-bulgarien': ['Grenzübergang Kapitan Andreewo–Kapıkule'],
     'blog-lkw-tonnenklassen': ['Zulässige Gesamtmasse', 'Lastkraftwagen', 'Schwertransport'],
     'blog-man-12-tonner': ['MAN Truck & Bus', 'Lastkraftwagen'],
