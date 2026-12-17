@@ -37,7 +37,7 @@ Sie wissen nicht, ob Ihr Fahrzeug dazugehört? Schicken Sie uns einfach die Date
 
 ## So kommen Sie zu einem Angebot
 
-1. **Anfrage:** Schicken Sie uns Fotos und die wichtigsten Daten, am einfachsten per WhatsApp an +49 1514 0315387 oder per E-Mail an info@elegancecarsafi.com.
+1. **Anfrage:** Schicken Sie uns Fotos und die wichtigsten Daten, am einfachsten per WhatsApp an +49 1514 0315387 oder per E-Mail an kontakt@elegancecarsafi.com.
 2. **Bewertung:** Wir prüfen die Angaben und stellen Rückfragen, wenn etwas fehlt.
 3. **Angebot:** Sie bekommen einen konkreten Preis. Bis zur Unterschrift ist alles unverbindlich.
 4. **Kaufvertrag:** Nach Ihrer Zusage erstellen wir den Kaufvertrag und schließen das Geschäft ab.

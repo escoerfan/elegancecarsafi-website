@@ -68,7 +68,7 @@ ORGANIZATION = {
     'alternateName': ['Elegance Car Safi', 'ECS GmbH'],
     'url': BASE,
     'logo': {'@type': 'ImageObject', 'url': BASE + 'assets/img/logo-ecs.png', 'width': 1000, 'height': 562},
-    'email': 'info@elegancecarsafi.com',
+    'email': 'kontakt@elegancecarsafi.com',
     'telephone': PHONES,
     'vatID': 'DE452884436',
     # Handelsregister wie im Impressum – verknüpft die Firma mit Registereinträgen
@@ -103,7 +103,7 @@ DEALER = {
               BASE + 'assets/img/og-hero-weiss.jpg'],
     'logo': BASE + 'assets/img/logo-ecs.png',
     'telephone': PHONES,
-    'email': 'info@elegancecarsafi.com',
+    'email': 'kontakt@elegancecarsafi.com',
     'address': ADDRESS,
     'geo': {'@type': 'GeoCoordinates', 'latitude': 52.3225528, 'longitude': 9.5968503},
     'openingHoursSpecification': [
@@ -138,7 +138,7 @@ ORG_DESCRIPTION = ('B2B-Nutzfahrzeughändler aus der Region Hannover: Ankauf, Ve
                    'Export in ganz Europa, Asien und Afrika, darunter VAE, Saudi-Arabien und weitere Golfstaaten. '
                    'Angebot in der Regel innerhalb von 24 Stunden.')
 CONTACT = {'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': PHONES[0],
-           'email': 'info@elegancecarsafi.com', 'areaServed': ['DE', 'Europa', 'Asien', 'Afrika'],
+           'email': 'kontakt@elegancecarsafi.com', 'areaServed': ['DE', 'Europa', 'Asien', 'Afrika'],
            'availableLanguage': ['de', 'en', 'pl', 'uk', 'es', 'ar']}
 ORGANIZATION.update({'description': ORG_DESCRIPTION, 'contactPoint': CONTACT,
                      'knowsAbout': DEALER['knowsAbout']})
@@ -304,7 +304,11 @@ def modified(path, src):
     name = os.path.basename(path)
     # Schema-Block und Cache-Parameter (?v=…) zählen nicht als Inhaltsänderung (11.12.2026:
     # ein VERSION-Sprung in i18n.js hätte sonst das Datum aller Seiten auf heute gesetzt)
-    strip = lambda t: re.sub(r'\?v=[0-9a-z]+', '', re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), '', t))
+    # Fußzeile ebenso (17.12.2026: neue Mailadresse kontakt@ steht dort auf jeder Seite)
+    def strip(t):
+        t = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), '', t)
+        t = re.sub(r'<footer class="site-footer[\s\S]*?</footer>', '', t)
+        return re.sub(r'\?v=[0-9a-z]+', '', t)
     old = git('show', 'HEAD:' + name)
     if not old or strip(old) != strip(src):
         return datetime.date.today().isoformat()

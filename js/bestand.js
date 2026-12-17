@@ -622,7 +622,7 @@
   var DETAIL_SEITE = 'fahrzeug';
   var TEL = '+4915140315387';
   var WHATSAPP = '4915140315387';
-  var MAIL = 'info@elegancecarsafi.com';
+  var MAIL = 'kontakt@elegancecarsafi.com';
 
   /* mobile.de liefert Bilder in mehreren Größen – für die Einzelseite größer */
   function bigImage(url) {
