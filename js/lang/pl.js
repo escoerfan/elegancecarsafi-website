@@ -1594,5 +1594,26 @@
 
   /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
   "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Młody używany czerwony ciągnik siodłowy Mercedes-Benz Actros z przodu, dostępny od ręki zamiast czekania na nową ciężarówkę",
-  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Biały ciągnik siodłowy Mercedes-Benz Actros 1842 z dużą kabiną dalekobieżną z przodu"
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Biały ciągnik siodłowy Mercedes-Benz Actros 1842 z dużą kabiną dalekobieżną z przodu",
+
+  /* ---- LKW-Seiten Ausbau (17.12.2026) ---- */
+  "Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger": "Używane ciężarówki, ciągniki siodłowe, wywrotki i naczepy",
+  "Speditionen, Bauunternehmen und Händler im In- und Ausland": "Spedycje, firmy budowlane i handlarze w Niemczech i za granicą",
+  "Auswahl": "Wybór",
+  "Welcher LKW passt zu Ihrem Einsatz?": "Która ciężarówka pasuje do Twojej pracy?",
+  "Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.": "W dystrybucji liczą się klasa tonażowa, wymiary zabudowy i winda załadowcza, na budowie konfiguracja osi i zabudowa wywrotki, a w transporcie dalekobieżnym moc, kabina i norma Euro.",
+  "So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.": "Tak przebiega zakup: wybierają Państwo pojazd z naszej oferty, umawiają termin oględzin i otrzymują ofertę. Dotychczasową ciężarówkę można oddać w rozliczeniu.",
+  "LKW-Tonnenklassen im Überblick": "Klasy tonażowe ciężarówek w skrócie",
+  "Deutschlandweit und für den Export": "W całych Niemczech i na eksport",
+  "LKW verkaufen & LKW Ankauf": "Sprzedaż i skup ciężarówek",
+  "LKW Ankauf nach Fahrzeugart": "Skup ciężarówek według rodzaju pojazdu",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.": "Im dokładniejsze dane, tym konkretniejsza nasza oferta. Oto, co liczy się przy poszczególnych ciężarówkach.",
+  "Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.": "Ciągniki dwu- i trzyosiowe do transportu dalekobieżnego, dystrybucji i na budowę. Dla oferty liczą się data pierwszej rejestracji, przebieg, moc, norma Euro i kabina.",
+  "Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.": "Wywrotki trójstronne i tylnozsypowe, bramowce i hakowce. Oprócz danych pojazdu prosimy podać konfigurację osi oraz producenta i rok budowy zabudowy.",
+  "Koffer- und Verteiler-LKW": "Ciężarówki kontenerowe i dystrybucyjne",
+  "Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.": "Kontener, chłodnia, plandeka i skrzynia od 7,5 do 18 ton. Ważne są wymiary zabudowy, winda załadowcza, a przy chłodniach motogodziny agregatu chłodniczego.",
+  "LKW mit Ladekran": "Ciężarówki z żurawiem",
+  "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Ciężarówki skrzyniowe i ciągniki z żurawiem przeładunkowym. Producent, zasięg i motogodziny żurawia oraz dokumenty z przeglądów pomagają nam w wycenie.",
+  "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Naczepy plandekowe, kontenerowe i wywrotki oraz przyczepy, najlepiej razem z ciągnikiem. Jeśli sprzedają Państwo tylko naczepę, prosimy o kontakt.",
+  "Nutzfahrzeuge Ankauf": "Skup pojazdów użytkowych"
 };

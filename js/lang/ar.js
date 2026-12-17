@@ -1594,5 +1594,26 @@
 
   /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
   "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "رأس قاطرة مرسيدس-بنز أكتروس حمراء مستعملة حديثة من الأمام، متاحة فورًا بدلًا من انتظار شاحنة جديدة",
-  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "رأس قاطرة مرسيدس-بنز أكتروس 1842 بيضاء بمقصورة كبيرة للمسافات الطويلة من الأمام"
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "رأس قاطرة مرسيدس-بنز أكتروس 1842 بيضاء بمقصورة كبيرة للمسافات الطويلة من الأمام",
+
+  /* ---- LKW-Seiten Ausbau (17.12.2026) ---- */
+  "Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger": "شاحنات مستعملة ورؤوس قاطرة وقلابات ونصف مقطورات",
+  "Speditionen, Bauunternehmen und Händler im In- und Ausland": "شركات النقل وشركات البناء والتجار داخل ألمانيا وخارجها",
+  "Auswahl": "الاختيار",
+  "Welcher LKW passt zu Ihrem Einsatz?": "ما الشاحنة المناسبة لعملك؟",
+  "Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.": "في النقل التوزيعي تهم فئة الوزن وأبعاد الصندوق والرافعة الخلفية، وفي مواقع البناء توزيع المحاور وصندوق القلاب، وفي النقل لمسافات طويلة قوة المحرك والمقصورة ومعيار يورو.",
+  "So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.": "هكذا تتم عملية الشراء: تختار مركبة من المعروض لدينا، وتحدد موعدًا للمعاينة، وتحصل على عرضك. ويمكنك تسليم شاحنتك الحالية كجزء من الثمن.",
+  "LKW-Tonnenklassen im Überblick": "نظرة عامة على فئات أوزان الشاحنات",
+  "Deutschlandweit und für den Export": "في جميع أنحاء ألمانيا وللتصدير",
+  "LKW verkaufen & LKW Ankauf": "بيع الشاحنات وشراؤها",
+  "LKW Ankauf nach Fahrzeugart": "شراء الشاحنات حسب النوع",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.": "كلما كانت بياناتك أدق، كان عرضنا أكثر تحديدًا. إليك ما يهم في كل نوع من الشاحنات.",
+  "Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.": "رؤوس قاطرة بمحورين أو ثلاثة محاور للنقل الطويل والتوزيع ومواقع البناء. ويعتمد العرض على تاريخ أول تسجيل والمسافة المقطوعة وقوة المحرك ومعيار يورو والمقصورة.",
+  "Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.": "قلابات ثلاثية الاتجاه وخلفية، وشاحنات نقل الحاويات بالسلاسل وبالخطاف. إلى جانب بيانات المركبة، يرجى ذكر توزيع المحاور والشركة المصنعة للصندوق وسنة صنعه.",
+  "Koffer- und Verteiler-LKW": "شاحنات الصندوق والتوزيع",
+  "Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.": "صندوق مغلق وصندوق مبرد وستارة ومنصة مسطحة من 7.5 إلى 18 طنًا. وتهم أبعاد الصندوق والرافعة الخلفية، وفي الصناديق المبردة ساعات تشغيل وحدة التبريد.",
+  "LKW mit Ladekran": "شاحنات مزودة برافعة",
+  "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "شاحنات مسطحة ورؤوس قاطرة مزودة برافعة تحميل. تساعدنا الشركة المصنعة للرافعة ومداها وساعات تشغيلها وشهادات الفحص في التقييم.",
+  "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "نصف مقطورات بستارة أو بصندوق أو قلابة ومقطورات، ويفضل مع رأس القاطرة. وإذا كنت تبيع نصف المقطورة فقط، فتواصل معنا.",
+  "Nutzfahrzeuge Ankauf": "شراء المركبات التجارية"
 };

@@ -1594,5 +1594,26 @@
 
   /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
   "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Cabeza tractora Mercedes-Benz Actros roja, usada y reciente, de frente: disponible de inmediato en lugar de esperar un camión nuevo",
-  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Cabeza tractora Mercedes-Benz Actros 1842 blanca con cabina grande de larga distancia, de frente"
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Cabeza tractora Mercedes-Benz Actros 1842 blanca con cabina grande de larga distancia, de frente",
+
+  /* ---- LKW-Seiten Ausbau (17.12.2026) ---- */
+  "Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger": "Camiones usados, cabezas tractoras, volquetes y semirremolques",
+  "Speditionen, Bauunternehmen und Händler im In- und Ausland": "Empresas de transporte, constructoras y comerciantes en Alemania y en el extranjero",
+  "Auswahl": "Elección",
+  "Welcher LKW passt zu Ihrem Einsatz?": "¿Qué camión se adapta a su trabajo?",
+  "Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.": "En la distribución cuentan la clase de peso, las medidas de la carrocería y la trampilla elevadora; en la obra, la configuración de ejes y la caja basculante; en larga distancia, la potencia, la cabina y la norma Euro.",
+  "So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.": "Así funciona la compra: elige un vehículo de nuestro stock, acuerda una cita para verlo y recibe su oferta. Puede entregar su camión actual como parte del pago.",
+  "LKW-Tonnenklassen im Überblick": "Clases de tonelaje de camiones",
+  "Deutschlandweit und für den Export": "En toda Alemania y para la exportación",
+  "LKW verkaufen & LKW Ankauf": "Vender su camión y compra de camiones",
+  "LKW Ankauf nach Fahrzeugart": "Compra de camiones por tipo de vehículo",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.": "Cuanto más precisos sean sus datos, más concreta será nuestra oferta. Esto es lo que importa en cada tipo de camión.",
+  "Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.": "Cabezas tractoras de dos o tres ejes para larga distancia, distribución y obra. Para la oferta cuentan la primera matriculación, el kilometraje, la potencia, la norma Euro y la cabina.",
+  "Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.": "Volquetes trilaterales y traseros, portacontenedores de cadenas y de gancho. Además de los datos del vehículo, indíquenos la configuración de ejes y el fabricante y año de la carrocería.",
+  "Koffer- und Verteiler-LKW": "Camiones de caja y de distribución",
+  "Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.": "Caja cerrada, frigorífica, lona y plataforma de 7,5 a 18 toneladas. Son importantes las medidas de la carrocería, la trampilla elevadora y, en los frigoríficos, las horas de servicio del equipo de frío.",
+  "LKW mit Ladekran": "Camiones con grúa",
+  "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Camiones de plataforma y cabezas tractoras con grúa de carga. El fabricante, el alcance y las horas de servicio de la grúa, así como los certificados de inspección, nos ayudan en la valoración.",
+  "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Semirremolques de lona, de caja y basculantes, así como remolques, preferiblemente junto con la cabeza tractora. Si solo vende el semirremolque, consúltenos.",
+  "Nutzfahrzeuge Ankauf": "Compra de vehículos industriales"
 };

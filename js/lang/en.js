@@ -1610,5 +1610,26 @@
 
   /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
   "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Young used red Mercedes-Benz Actros tractor unit from the front, available immediately instead of waiting for a new truck",
-  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "White Mercedes-Benz Actros 1842 tractor unit with large long-haul cab from the front"
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "White Mercedes-Benz Actros 1842 tractor unit with large long-haul cab from the front",
+
+  /* ---- LKW-Seiten Ausbau (17.12.2026) ---- */
+  "Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger": "Used trucks, tractor units, tippers and semi-trailers",
+  "Speditionen, Bauunternehmen und Händler im In- und Ausland": "Hauliers, construction companies and dealers in Germany and abroad",
+  "Auswahl": "Choosing a truck",
+  "Welcher LKW passt zu Ihrem Einsatz?": "Which truck suits your work?",
+  "Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.": "For distribution, weight class, body dimensions and tail lift matter; on construction sites, axle configuration and tipper body; in long-haul transport, engine power, cab and Euro standard.",
+  "So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.": "How buying works: you choose a vehicle from our stock, arrange a viewing appointment and receive your offer. You can trade in your current truck.",
+  "LKW-Tonnenklassen im Überblick": "Truck weight classes at a glance",
+  "Deutschlandweit und für den Export": "Throughout Germany and for export",
+  "LKW verkaufen & LKW Ankauf": "Sell your truck & truck buying",
+  "LKW Ankauf nach Fahrzeugart": "Truck buying by vehicle type",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.": "The more precise your details, the more specific our offer. This is what matters for each type of truck.",
+  "Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.": "Tractor units with two or three axles for long-haul, distribution and construction. First registration, mileage, engine power, Euro standard and cab count towards the offer.",
+  "Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.": "Three-way tippers, rear tippers, skip loaders and roll-off tippers. Besides the vehicle data, please tell us the axle configuration and the manufacturer and year of the body.",
+  "Koffer- und Verteiler-LKW": "Box and distribution trucks",
+  "Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.": "Box, refrigerated box, curtain and flatbed trucks from 7.5 to 18 tonnes. Body dimensions, tail lift and, for refrigerated bodies, the operating hours of the cooling unit are important.",
+  "LKW mit Ladekran": "Trucks with loading crane",
+  "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Flatbed trucks and tractor units with a loading crane. The crane's manufacturer, reach and operating hours as well as inspection records help us with the valuation.",
+  "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Curtain, box and tipping semi-trailers as well as trailers, ideally together with the tractor unit. If you only want to sell the semi-trailer, please contact us.",
+  "Nutzfahrzeuge Ankauf": "Commercial vehicle purchase"
 };

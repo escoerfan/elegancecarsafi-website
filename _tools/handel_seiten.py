@@ -84,6 +84,10 @@ SEITEN = {
         lead='LKW Ankauf, LKW Verkauf und Export.',
         intro='Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. '
               'Wir verkaufen sie an Speditionen, Bauunternehmen und Händler im In- und Ausland.',
+        fakten=[('Wir handeln', 'Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger'),
+                ('Für wen', 'Speditionen, Bauunternehmen und Händler im In- und Ausland'),
+                ('Export', 'Ganz Europa, Asien und Afrika, auch VAE, Saudi-Arabien und weitere Golfstaaten'),
+                ('Angebot', 'In der Regel innerhalb von 24 Stunden')],
         verkauf_h2='LKW Verkauf: gebrauchte LKW kaufen',
         verkauf='Im LKW Verkauf bieten wir Verteiler-LKW, Sattelzugmaschinen, Kipper, Fahrgestelle und Auflieger an. '
                 'Die Fahrzeuge stammen von Mercedes-Benz, MAN, Scania, Volvo, DAF und Iveco.',
@@ -99,6 +103,13 @@ SEITEN = {
             ('Sattelauflieger und Anhänger', 'Planen-, Koffer- und Kippauflieger sowie Anhänger.',
              'Sattelauflieger und Anhänger', None),
         ],
+        # Zusatzabschnitt nach den Fahrzeugtypen (17.12.2026, nur /lkw-handel)
+        extra=('Auswahl', 'Welcher LKW passt zu Ihrem Einsatz?',
+               ['Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration '
+                'und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.',
+                'So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung '
+                'und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.'],
+               [('blog-lkw-tonnenklassen', 'LKW-Tonnenklassen im Überblick')]),
         export_h2='LKW Export',
         export='Viele LKW verkaufen wir in den Export: in ganz Europa, nach Asien und Afrika, auch in die VAE, nach Saudi-Arabien und in weitere Golfstaaten.',
         faq_h2='Häufige Fragen zum LKW Handel',
@@ -331,6 +342,8 @@ def main_html(slug, s, bilder):
   </div>
 </section>
 ''' % (e(s['liste_h2']), ''.join(zeile(t, x, bilder[f] if f else None, l) for t, x, f, l in s['zeilen']))
+    if s.get('extra'):
+        out += statement(*s['extra'])
     out += statement('Export', s['export_h2'], [s['export'], EXPORT], [('export', 'Export im Überblick')])
     out += faq(s['faq_h2'], s['faq'])
     links = [(k, v) for k, v in NAMEN.items() if k != slug] + s['mehr'] + [

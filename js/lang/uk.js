@@ -1594,5 +1594,26 @@
 
   /* ---- Titelbilder Lieferzeiten + 2027 (11.12.2026) ---- */
   "Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW": "Молодий вживаний червоний сідельний тягач Mercedes-Benz Actros спереду, доступний одразу замість очікування нової вантажівки",
-  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Білий сідельний тягач Mercedes-Benz Actros 1842 з великою кабіною для далеких рейсів спереду"
+  "Weiße Mercedes-Benz Actros 1842 Sattelzugmaschine mit großem Fernverkehrs-Fahrerhaus von vorne": "Білий сідельний тягач Mercedes-Benz Actros 1842 з великою кабіною для далеких рейсів спереду",
+
+  /* ---- LKW-Seiten Ausbau (17.12.2026) ---- */
+  "Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger": "Вживані вантажівки, сідельні тягачі, самоскиди та напівпричепи",
+  "Speditionen, Bauunternehmen und Händler im In- und Ausland": "Транспортні та будівельні компанії і дилери в Німеччині та за кордоном",
+  "Auswahl": "Вибір",
+  "Welcher LKW passt zu Ihrem Einsatz?": "Яка вантажівка підходить для ваших завдань?",
+  "Im Verteilerverkehr zählen Gewichtsklasse, Aufbaumaße und Ladebordwand, auf der Baustelle Achskonfiguration und Kipperaufbau, im Fernverkehr Leistung, Fahrerhaus und Euro-Norm.": "Для розвезення важливі клас маси, розміри кузова та гідроборт, на будівництві – колісна формула та самоскидний кузов, у далеких перевезеннях – потужність, кабіна та норма Євро.",
+  "So läuft der Kauf ab: Sie wählen ein Fahrzeug aus dem Bestand, vereinbaren einen Termin zur Besichtigung und erhalten Ihr Angebot. Ihren bisherigen LKW können Sie in Zahlung geben.": "Як проходить купівля: ви обираєте автомобіль із наявних, домовляєтеся про огляд і отримуєте пропозицію. Свою теперішню вантажівку можна здати в залік.",
+  "LKW-Tonnenklassen im Überblick": "Огляд класів вантажівок за масою",
+  "Deutschlandweit und für den Export": "По всій Німеччині та на експорт",
+  "LKW verkaufen & LKW Ankauf": "Продаж і викуп вантажівок",
+  "LKW Ankauf nach Fahrzeugart": "Викуп вантажівок за типом",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.": "Що точніші ваші дані, то конкретніша наша пропозиція. Ось що важливо для кожного типу вантажівок.",
+  "Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.": "Двовісні та тривісні тягачі для далеких перевезень, розвезення та будівництва. Для пропозиції важливі перша реєстрація, пробіг, потужність, норма Євро та кабіна.",
+  "Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.": "Самоскиди з тристороннім і заднім розвантаженням, портальні та гакові контейнеровози. Окрім даних автомобіля, вкажіть колісну формулу, виробника та рік випуску кузова.",
+  "Koffer- und Verteiler-LKW": "Фургони та розвізні вантажівки",
+  "Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.": "Фургон, рефрижератор, тент і бортова платформа від 7,5 до 18 тонн. Важливі розміри кузова, гідроборт, а для рефрижераторів – мотогодини холодильного агрегату.",
+  "LKW mit Ladekran": "Вантажівки з краном-маніпулятором",
+  "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Бортові вантажівки та тягачі з краном-маніпулятором. Виробник, виліт і мотогодини крана, а також документи про перевірки допомагають нам в оцінці.",
+  "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Тентові, фургонні та самоскидні напівпричепи, а також причепи, найкраще разом із тягачем. Якщо продаєте лише напівпричіп, зверніться до нас.",
+  "Nutzfahrzeuge Ankauf": "Викуп комерційного транспорту"
 };
