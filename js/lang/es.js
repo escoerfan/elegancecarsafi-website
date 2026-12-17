@@ -1615,5 +1615,16 @@
   "LKW mit Ladekran": "Camiones con grúa",
   "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Camiones de plataforma y cabezas tractoras con grúa de carga. El fabricante, el alcance y las horas de servicio de la grúa, así como los certificados de inspección, nos ayudan en la valoración.",
   "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Semirremolques de lona, de caja y basculantes, así como remolques, preferiblemente junto con la cabeza tractora. Si solo vende el semirremolque, consúltenos.",
-  "Nutzfahrzeuge Ankauf": "Compra de vehículos industriales"
+  "Nutzfahrzeuge Ankauf": "Compra de vehículos industriales",
+
+  /* ---- Was wir ankaufen: Karten-Raster (17.12.2026) ---- */
+  "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Diez áreas en las que compramos regularmente.",
+  "Ihr Fahrzeug ist nicht dabei?": "¿Su vehículo no aparece aquí?",
+  "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Hable con nosotros. También compramos vehículos que no encajan en ninguna de las diez áreas.",
+  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Autocar Mercedes-Benz turquesa de tres ejes con el maletero abierto, vista frontal en diagonal",
+  "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Mercedes-Benz Sprinter blanca con carrocería de caja y deflector de techo en un patio adoquinado",
+
+  /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
+  "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Minibús Mercedes-Benz Sprinter blanco con techo alto, fila continua de ventanas y aire acondicionado en el techo, en invierno",
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Vehículo municipal Mercedes-Benz Econic blanco con carrocería de caja y acceso bajo a la cabina"
 };

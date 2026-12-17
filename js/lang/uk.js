@@ -1615,5 +1615,16 @@
   "LKW mit Ladekran": "Вантажівки з краном-маніпулятором",
   "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Бортові вантажівки та тягачі з краном-маніпулятором. Виробник, виліт і мотогодини крана, а також документи про перевірки допомагають нам в оцінці.",
   "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Тентові, фургонні та самоскидні напівпричепи, а також причепи, найкраще разом із тягачем. Якщо продаєте лише напівпричіп, зверніться до нас.",
-  "Nutzfahrzeuge Ankauf": "Викуп комерційного транспорту"
+  "Nutzfahrzeuge Ankauf": "Викуп комерційного транспорту",
+
+  /* ---- Was wir ankaufen: Karten-Raster (17.12.2026) ---- */
+  "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Десять напрямів, у яких ми регулярно купуємо.",
+  "Ihr Fahrzeug ist nicht dabei?": "Вашої машини немає у списку?",
+  "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Зверніться до нас. Ми купуємо й техніку, яка не підходить до жодного з десяти напрямів.",
+  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Бірюзовий туристичний автобус Mercedes-Benz із трьома осями та відкритим багажним відсіком, вигляд спереду збоку",
+  "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Білий Mercedes-Benz Sprinter із фургоном і спойлером на даху на вимощеному бруківкою майданчику",
+
+  /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
+  "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Білий мікроавтобус Mercedes-Benz Sprinter із високим дахом, суцільним рядом вікон і кондиціонером на даху взимку",
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Білий комунальний автомобіль Mercedes-Benz Econic із фургоном і низьким входом до кабіни"
 };

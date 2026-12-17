@@ -305,9 +305,11 @@ def modified(path, src):
     # Schema-Block und Cache-Parameter (?v=…) zählen nicht als Inhaltsänderung (11.12.2026:
     # ein VERSION-Sprung in i18n.js hätte sonst das Datum aller Seiten auf heute gesetzt)
     # Fußzeile ebenso (17.12.2026: neue Mailadresse kontakt@ steht dort auf jeder Seite)
+    # und die Kopfzeile mit dem Menü (17.12.2026: Reihenfolge unter „Unsere Arbeit“ getauscht)
     def strip(t):
         t = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), '', t)
         t = re.sub(r'<footer class="site-footer[\s\S]*?</footer>', '', t)
+        t = re.sub(r'<header class="site-header[\s\S]*?</header>', '', t)
         return re.sub(r'\?v=[0-9a-z]+', '', t)
     old = git('show', 'HEAD:' + name)
     if not old or strip(old) != strip(src):

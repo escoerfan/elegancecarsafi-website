@@ -1615,5 +1615,16 @@
   "LKW mit Ladekran": "Ciężarówki z żurawiem",
   "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Ciężarówki skrzyniowe i ciągniki z żurawiem przeładunkowym. Producent, zasięg i motogodziny żurawia oraz dokumenty z przeglądów pomagają nam w wycenie.",
   "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Naczepy plandekowe, kontenerowe i wywrotki oraz przyczepy, najlepiej razem z ciągnikiem. Jeśli sprzedają Państwo tylko naczepę, prosimy o kontakt.",
-  "Nutzfahrzeuge Ankauf": "Skup pojazdów użytkowych"
+  "Nutzfahrzeuge Ankauf": "Skup pojazdów użytkowych",
+
+  /* ---- Was wir ankaufen: Karten-Raster (17.12.2026) ---- */
+  "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Dziesięć obszarów, w których regularnie skupujemy.",
+  "Ihr Fahrzeug ist nicht dabei?": "Nie ma tu Twojego pojazdu?",
+  "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Porozmawiaj z nami. Skupujemy też pojazdy, które nie pasują do żadnego z dziesięciu obszarów.",
+  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turkusowy autokar Mercedes-Benz z trzema osiami i otwartym bagażnikiem, widok skośnie z przodu",
+  "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "Biały Mercedes-Benz Sprinter z zabudową skrzyniową i spojlerem dachowym na wybrukowanym placu",
+
+  /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
+  "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "Biały minibus Mercedes-Benz Sprinter z wysokim dachem, ciągłym rzędem okien i klimatyzacją na dachu, zimą",
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "Biały pojazd komunalny Mercedes-Benz Econic z zabudową skrzyniową i niskim wejściem do kabiny"
 };

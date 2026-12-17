@@ -34,9 +34,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.min.css?v=20261206a">
-<link rel="stylesheet" href="css/fahrzeugtypen.min.css?v=20261117a">
+<link rel="stylesheet" href="css/fahrzeugtypen.min.css?v=20261217a">
 
-<script src="js/i18n.min.js?v=20261217c"></script>
+<script src="js/i18n.min.js?v=20261217d"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"conservative"}]}</script>
 <!-- schema:start -->
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -508,8 +508,8 @@
       <div class="nav-item nav-item--sub">
         <button class="nav-sub__toggle" type="button" aria-expanded="false" aria-controls="nav-sub-ankauf">Unsere Arbeit</button>
         <div class="nav-sub" id="nav-sub-ankauf">
-          <a href="unsere-arbeit">So läuft ein Ankauf ab</a>
           <a href="nutzfahrzeug-ankauf" aria-current="page">Was wir ankaufen</a>
+          <a href="unsere-arbeit">So läuft ein Ankauf ab</a>
           <span class="nav-sub__sep" aria-hidden="true"></span>
           <a href="reisebus-verkaufen">Reisebus verkaufen</a>
           <a href="linienbus-verkaufen">Linienbus verkaufen</a>
@@ -625,95 +625,159 @@
 </section>
 
 <!-- ========================================================= Fahrzeugtypen -->
-<section class="typo" id="fahrzeugtypen">
+<section class="kauf" id="fahrzeugtypen">
   <div class="container">
-    <div class="typo__head reveal">
-      <p class="eyebrow">Fahrzeugtypen</p>
-      <div>
-        <h2 class="h2">Diese Fahrzeuge kaufen wir an</h2>
-        <p class="lead">Zehn Bereiche, in denen wir regelmäßig ankaufen. Ihr Fahrzeug passt in keinen davon? Sprechen Sie uns an.</p>
-      </div>
-      <a class="btn btn--primary" href="#anfrage">Fahrzeug anbieten</a>
+    <div class="kauf__head reveal">
+      <p class="eyebrow eyebrow--center">Fahrzeugtypen</p>
+      <h2 class="h2">Diese Fahrzeuge kaufen wir an</h2>
+      <p class="lead">Zehn Bereiche, in denen wir regelmäßig ankaufen.</p>
     </div>
-    <ul class="typo__list">
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">LKW aller Gewichtsklassen</h3>
+    <ul class="kauf__grid">
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="lkw-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-atego-koffer-720.avif 720w, assets/img/opt/angebot-atego-koffer-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-atego-koffer-720.webp 720w, assets/img/opt/angebot-atego-koffer-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-atego-koffer-1320.jpg" srcset="assets/img/opt/angebot-atego-koffer-720.jpg 720w, assets/img/opt/angebot-atego-koffer-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter Mercedes-Benz Atego 1224 Verteiler-LKW mit Kofferaufbau und Lampenbügel" width="1320" height="945" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Vom 7,5-Tonner bis zum 40-Tonner: Koffer, Plane, Pritsche, Kühlkoffer und Fahrgestelle von MAN, Mercedes-Benz, Scania, Volvo, DAF und Iveco.</p>
-        </div>
+          <h3 class="kauf-card__title">LKW aller Gewichtsklassen</h3>
+          <p class="kauf-card__text">Vom 7,5-Tonner bis zum 40-Tonner: Koffer, Plane, Pritsche, Kühlkoffer und Fahrgestelle von MAN, Mercedes-Benz, Scania, Volvo, DAF und Iveco.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Sattelzugmaschinen und Auflieger</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="lkw-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/blog-volvo-fh-sattelzug-720.avif 720w, assets/img/opt/blog-volvo-fh-sattelzug-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/blog-volvo-fh-sattelzug-720.webp 720w, assets/img/opt/blog-volvo-fh-sattelzug-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/blog-volvo-fh-sattelzug-1448.jpg" srcset="assets/img/opt/blog-volvo-fh-sattelzug-720.jpg 720w, assets/img/opt/blog-volvo-fh-sattelzug-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne" width="1448" height="1086" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Sattelzugmaschinen wie Mercedes-Benz Actros, Scania R und Volvo FH, dazu Sattelauflieger und Anhänger von Krone, Schmitz Cargobull und Langendorf.</p>
-        </div>
+          <h3 class="kauf-card__title">Sattelzugmaschinen und Auflieger</h3>
+          <p class="kauf-card__text">Sattelzugmaschinen wie Mercedes-Benz Actros, Scania R und Volvo FH, dazu Sattelauflieger und Anhänger von Krone, Schmitz Cargobull und Langendorf.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Kipper und Baustellen-LKW</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="blog-kipper-lkw-ankauf-verkauf">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-atego-kipper-720.avif 720w, assets/img/opt/angebot-atego-kipper-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-atego-kipper-720.webp 720w, assets/img/opt/angebot-atego-kipper-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-atego-kipper-1320.jpg" srcset="assets/img/opt/angebot-atego-kipper-720.jpg 720w, assets/img/opt/angebot-atego-kipper-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter roter Mercedes-Benz Atego Kipper, ein kompakter Baustellen-LKW, im Schnee" width="1320" height="933" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper, zum Beispiel MAN TGS mit Meiller-Kipper oder Mercedes-Benz Arocs.</p>
-        </div>
+          <h3 class="kauf-card__title">Kipper und Baustellen-LKW</h3>
+          <p class="kauf-card__text">Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper, zum Beispiel MAN TGS mit Meiller-Kipper oder Mercedes-Benz Arocs.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Betonmischer und Betonpumpen</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="blog-betonmischer-lkw-ankauf-verkauf">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/blog-actros-2641-betonmischer-seite-720.avif 720w, assets/img/opt/blog-actros-2641-betonmischer-seite-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/blog-actros-2641-betonmischer-seite-720.webp 720w, assets/img/opt/blog-actros-2641-betonmischer-seite-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/blog-actros-2641-betonmischer-seite-1448.jpg" srcset="assets/img/opt/blog-actros-2641-betonmischer-seite-720.jpg 720w, assets/img/opt/blog-actros-2641-betonmischer-seite-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Roter Mercedes-Benz Actros 2641 Betonmischer mit drei Achsen und rot-weiß gestreifter Mischtrommel, in voller Länge von der Seite auf einem nassen Platz" width="1448" height="1086" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Fahrmischer und Autobetonpumpen, vor allem auf Mercedes-Benz Actros und Arocs.</p>
-        </div>
+          <h3 class="kauf-card__title">Betonmischer und Betonpumpen</h3>
+          <p class="kauf-card__text">Fahrmischer und Autobetonpumpen, vor allem auf Mercedes-Benz Actros und Arocs.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Kleinbusse</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="reisebus-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/blog-sprinter-kleinbus-winter-720.avif 720w, assets/img/opt/blog-sprinter-kleinbus-winter-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/blog-sprinter-kleinbus-winter-720.webp 720w, assets/img/opt/blog-sprinter-kleinbus-winter-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/blog-sprinter-kleinbus-winter-1448.jpg" srcset="assets/img/opt/blog-sprinter-kleinbus-winter-720.jpg 720w, assets/img/opt/blog-sprinter-kleinbus-winter-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter" width="1448" height="1086" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Kleinbusse und Midibusse auf Basis des Mercedes-Benz Sprinter und anderer Transporter.</p>
-        </div>
+          <h3 class="kauf-card__title">Kleinbusse</h3>
+          <p class="kauf-card__text">Kleinbusse und Midibusse auf Basis des Mercedes-Benz Sprinter und anderer Transporter.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Reisebusse und Omnibusse</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="reisebus-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/reisebus-mercedes-tuerkis-720.avif 720w, assets/img/opt/reisebus-mercedes-tuerkis-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/reisebus-mercedes-tuerkis-720.webp 720w, assets/img/opt/reisebus-mercedes-tuerkis-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/reisebus-mercedes-tuerkis-1448.jpg" srcset="assets/img/opt/reisebus-mercedes-tuerkis-720.jpg 720w, assets/img/opt/reisebus-mercedes-tuerkis-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne" width="1448" height="1086" style="object-position: 50% 35%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.</p>
-        </div>
+          <h3 class="kauf-card__title">Reisebusse und Omnibusse</h3>
+          <p class="kauf-card__text">Mercedes-Benz Travego, Tourino und Tourismo, Setra und weitere Reise- und Omnibusse.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Linienbusse</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="linienbus-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/linienbus-integro-gelb-720.avif 720w, assets/img/opt/linienbus-integro-gelb-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/linienbus-integro-gelb-720.webp 720w, assets/img/opt/linienbus-integro-gelb-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/linienbus-integro-gelb-1600.jpg" srcset="assets/img/opt/linienbus-integro-gelb-720.jpg 720w, assets/img/opt/linienbus-integro-gelb-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter gelber Mercedes-Benz Integro Überlandbus, ein typischer Linienbus im Ankauf" width="1600" height="900" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Mercedes-Benz Citaro und Integro, MAN Lion’s City und weitere Stadt- und Überlandbusse.</p>
-        </div>
+          <h3 class="kauf-card__title">Linienbusse</h3>
+          <p class="kauf-card__text">Mercedes-Benz Citaro und Integro, MAN Lion’s City und weitere Stadt- und Überlandbusse.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Transporter und Kastenwagen</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="transporter-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/transporter-sprinter-koffer-720.avif 720w, assets/img/opt/transporter-sprinter-koffer-1086.avif 1086w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/transporter-sprinter-koffer-720.webp 720w, assets/img/opt/transporter-sprinter-koffer-1086.webp 1086w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/transporter-sprinter-koffer-1086.jpg" srcset="assets/img/opt/transporter-sprinter-koffer-720.jpg 720w, assets/img/opt/transporter-sprinter-koffer-1086.jpg 1086w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof" width="1086" height="1448" style="object-position: 50% 58%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Mercedes-Benz Sprinter, VW Crafter, Ford Transit und Transit Custom.</p>
-        </div>
+          <h3 class="kauf-card__title">Transporter und Kastenwagen</h3>
+          <p class="kauf-card__text">Mercedes-Benz Sprinter, VW Crafter, Ford Transit und Transit Custom.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Kommunal- und Sonderfahrzeuge</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="bau-und-kommunalfahrzeuge-verkaufen">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-spezial-econic-720.avif 720w, assets/img/opt/angebot-spezial-econic-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-spezial-econic-720.webp 720w, assets/img/opt/angebot-spezial-econic-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-spezial-econic-1448.jpg" srcset="assets/img/opt/angebot-spezial-econic-720.jpg 720w, assets/img/opt/angebot-spezial-econic-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine" width="1448" height="1086" style="object-position: 50% 30%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Mercedes-Benz Econic, Kehrmaschinen, Rettungsfahrzeuge und Fahrzeuge mit Spezialaufbau.</p>
-        </div>
+          <h3 class="kauf-card__title">Kommunal- und Sonderfahrzeuge</h3>
+          <p class="kauf-card__text">Mercedes-Benz Econic, Kehrmaschinen, Rettungsfahrzeuge und Fahrzeuge mit Spezialaufbau.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Bagger und Radlader</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="baumaschinenhandel">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/baumaschinen-kubota-radlader-720.avif 720w, assets/img/opt/baumaschinen-kubota-radlader-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/baumaschinen-kubota-radlader-720.webp 720w, assets/img/opt/baumaschinen-kubota-radlader-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/baumaschinen-kubota-radlader-1600.jpg" srcset="assets/img/opt/baumaschinen-kubota-radlader-720.jpg 720w, assets/img/opt/baumaschinen-kubota-radlader-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter Kubota R090 Radlader mit Rundumleuchte und Arbeitsscheinwerfern, Ansicht von hinten" width="1600" height="1200" style="object-position: 50% 20%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.</p>
+          <h3 class="kauf-card__title">Bagger und Radlader</h3>
+          <p class="kauf-card__text">Bagger, Radlader, Aufsitzmäher und Maschinen aus dem Garten- und Landschaftsbau.</p>
+          <span class="kauf-card__more" aria-hidden="true">Mehr erfahren</span>
+        </a>
+      </li>
+      <li class="kauf__item kauf__item--cta reveal">
+        <div class="kauf-cta">
+          <h3 class="kauf-cta__title">Ihr Fahrzeug ist nicht dabei?</h3>
+          <p class="kauf-cta__text">Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.</p>
+          <a class="btn btn--dark" href="#anfrage">Fahrzeug anbieten</a>
         </div>
       </li>
     </ul>

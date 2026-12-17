@@ -1631,5 +1631,16 @@
   "LKW mit Ladekran": "Trucks with loading crane",
   "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "Flatbed trucks and tractor units with a loading crane. The crane's manufacturer, reach and operating hours as well as inspection records help us with the valuation.",
   "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "Curtain, box and tipping semi-trailers as well as trailers, ideally together with the tractor unit. If you only want to sell the semi-trailer, please contact us.",
-  "Nutzfahrzeuge Ankauf": "Commercial vehicle purchase"
+  "Nutzfahrzeuge Ankauf": "Commercial vehicle purchase",
+
+  /* ---- Was wir ankaufen: Karten-Raster (17.12.2026) ---- */
+  "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "Ten areas in which we buy regularly.",
+  "Ihr Fahrzeug ist nicht dabei?": "Is your vehicle not listed?",
+  "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "Talk to us. We also buy vehicles that do not fit any of the ten areas.",
+  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "Turquoise Mercedes-Benz coach with three axles and open luggage compartment, front three-quarter view",
+  "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "White Mercedes-Benz Sprinter van with box body and roof spoiler on a paved yard",
+
+  /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
+  "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "White Mercedes-Benz Sprinter minibus with high roof, continuous row of windows and rooftop air conditioning in winter",
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "White Mercedes-Benz Econic municipal vehicle with box body and low entry to the cab"
 };

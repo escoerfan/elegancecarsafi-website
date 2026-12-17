@@ -1615,5 +1615,16 @@
   "LKW mit Ladekran": "شاحنات مزودة برافعة",
   "Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.": "شاحنات مسطحة ورؤوس قاطرة مزودة برافعة تحميل. تساعدنا الشركة المصنعة للرافعة ومداها وساعات تشغيلها وشهادات الفحص في التقييم.",
   "Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.": "نصف مقطورات بستارة أو بصندوق أو قلابة ومقطورات، ويفضل مع رأس القاطرة. وإذا كنت تبيع نصف المقطورة فقط، فتواصل معنا.",
-  "Nutzfahrzeuge Ankauf": "شراء المركبات التجارية"
+  "Nutzfahrzeuge Ankauf": "شراء المركبات التجارية",
+
+  /* ---- Was wir ankaufen: Karten-Raster (17.12.2026) ---- */
+  "Zehn Bereiche, in denen wir regelmäßig ankaufen.": "عشرة مجالات نشتري فيها بانتظام.",
+  "Ihr Fahrzeug ist nicht dabei?": "مركبتكم غير مذكورة هنا؟",
+  "Sprechen Sie uns an. Wir kaufen auch Fahrzeuge an, die in keinen der zehn Bereiche passen.": "تواصلوا معنا. نشتري أيضًا المركبات التي لا تندرج تحت أي من المجالات العشرة.",
+  "Türkiser Mercedes-Benz Reisebus mit drei Achsen und geöffnetem Gepäckraum, schräg von vorne": "حافلة سياحية مرسيدس-بنز فيروزية بثلاثة محاور وحجرة أمتعة مفتوحة، منظر أمامي مائل",
+  "Weißer Mercedes-Benz Sprinter Transporter mit Kofferaufbau und Dachspoiler auf einem gepflasterten Hof": "مرسيدس-بنز سبرينتر بيضاء بصندوق مغلق وعاكس هواء على السقف في ساحة مرصوفة",
+
+  /* ---- Was wir ankaufen: Bildtexte (17.12.2026) ---- */
+  "Weißer Mercedes-Benz Sprinter Kleinbus mit Hochdach, durchgehender Fensterreihe und Klimaanlage auf dem Dach im Winter": "حافلة صغيرة مرسيدس-بنز سبرينتر بيضاء بسقف مرتفع وصف نوافذ متصل ومكيف على السقف في الشتاء",
+  "Weißer Mercedes-Benz Econic Kommunalfahrzeug mit Kofferaufbau und tiefem Einstieg in die Fahrerkabine": "مركبة بلدية مرسيدس-بنز إيكونيك بيضاء بصندوق مغلق ومدخل منخفض إلى المقصورة"
 };

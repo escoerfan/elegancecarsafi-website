@@ -49,6 +49,9 @@ PHOTOS = {
     'angebot-radlader-cat.webp': [720, 877],        # nur 877 px aus dem Chat
     'angebot-linienbus-citaro.webp': [720, 889],    # nur 889 px aus dem Chat
     'angebot-spezial-econic.webp': [720, 960, 1448],
+    # Nutzfahrzeug-Ankauf: Karten-Raster (Fotos aus dem Chat, 17.12.2026, unbearbeitet)
+    'transporter-sprinter-koffer.webp': [720, 1086],
+    'reisebus-mercedes-tuerkis.webp': [720, 960, 1448],
     # Foto-Box neben dem Kontaktformular (Hochformat, object-fit: cover)
     'kontakt-atego-reihe.webp': [720, 1086],
     # Instagram-Fotos vom 01.11.2026: Originaldateien aus Bilder/Echt/Insta, unbearbeitet

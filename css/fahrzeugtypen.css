@@ -125,3 +125,60 @@
 .statement + .statement { border-top: 1px solid var(--line-dark); }
 .typo__title a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .typo__title a:hover { opacity: 0.7; }
+
+/* ------------------------------------------ Karten-Raster „Was wir ankaufen“
+   Hellgraue Fläche, weiße eckige Karten: Foto 3:2, Titel, Text, Link.
+   Letzte Reihe: zehnte Karte + helles Feld über zwei Spalten. */
+.kauf { padding-block: clamp(80px, 8vw, 120px); background: #f6f6f6; color: var(--ink-soft); border-top: 1px solid var(--line-dark); }
+.statement:has(+ .kauf) { padding-bottom: clamp(64px, 7vw, 100px); }
+.kauf .h2, .kauf .eyebrow { color: var(--ink); }
+.kauf :focus-visible { outline-color: var(--ink); }
+.kauf__head { max-width: 860px; margin: 0 auto clamp(40px, 4.4vw, 60px); text-align: center; }
+.kauf__head .lead { margin-top: 18px; color: var(--ink-soft); }
+.kauf__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.kauf__item { display: grid; }
+.kauf-card {
+  display: flex; flex-direction: column;
+  padding: 28px 28px 30px;
+  background: var(--white); color: inherit;
+  border: 1px solid rgba(38, 38, 38, 0.08);
+  transition: border-color 0.3s var(--ease);
+}
+.kauf-card__media { aspect-ratio: 3 / 2; overflow: hidden; background: #ececec; }
+.kauf-card__media picture { display: block; height: 100%; }
+.kauf-card__media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s var(--ease); }
+.kauf-card__title { margin-top: 26px; font-size: 27px; line-height: 1.2; letter-spacing: -0.015em; color: var(--ink); text-wrap: balance; }
+.kauf-card__text { margin-top: 14px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); text-wrap: pretty; }
+/* Link sitzt immer unten, damit er in jeder Reihe auf einer Höhe steht */
+.kauf-card__more {
+  margin-top: auto; padding-top: 22px; font-size: 16px; color: var(--ink);
+  text-decoration: underline; text-decoration-color: rgba(38, 38, 38, 0.35); text-underline-offset: 5px;
+}
+.kauf-card__more::after { content: " \2192"; }
+[dir="rtl"] .kauf-card__more::after { content: " \2190"; }
+@media (hover: hover) {
+  .kauf-card:hover { border-color: rgba(38, 38, 38, 0.3); }
+  .kauf-card:hover .kauf-card__media img { transform: scale(1.03); }
+  .kauf-card:hover .kauf-card__more { text-decoration-color: var(--ink); }
+}
+.kauf__item--cta { grid-column: span 2; }
+.kauf-cta {
+  display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start;
+  padding: clamp(28px, 4vw, 56px);
+  background: var(--white); color: var(--ink-soft);
+  border: 1px solid rgba(38, 38, 38, 0.08);
+}
+.kauf-cta__title { font-size: clamp(30px, 3.2vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: var(--ink); text-wrap: balance; }
+.kauf-cta__text { max-width: 520px; margin-top: 18px; font-size: 18px; line-height: 1.6; }
+.kauf-cta .btn { margin-top: 32px; }
+.kauf + .mp-feature { border-top: 1px solid var(--line-dark); }
+@media (max-width: 991px) {
+  .kauf__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .kauf-card { padding: 20px 20px 24px; }
+  .kauf-card__title { margin-top: 22px; font-size: 24px; }
+}
+@media (max-width: 640px) {
+  .kauf__grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .kauf__item--cta { grid-column: auto; }
+  .kauf-cta { padding: 36px 24px; }
+}
