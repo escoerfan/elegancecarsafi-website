@@ -1648,5 +1648,8 @@
   "Midibusse und Kleinbusse": "الحافلات المتوسطة والصغيرة",
   "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "حافلات للنقل المكوكي ونقل التلاميذ والمجموعات الصغيرة. يرجى ذكر عدد المقاعد والوزن الإجمالي المسموح به والشركة المصنعة للتجهيز.",
   "Mehrere Busse und ganze Busunternehmen": "عدة حافلات وشركات حافلات كاملة",
-  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "تكفي قائمة بالطراز وتاريخ أول تسجيل وعدد الكيلومترات والموقع. نقيّم جميع الحافلات معًا، حتى إذا كنتم ستغلقون شركة الحافلات."
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "تكفي قائمة بالطراز وتاريخ أول تسجيل وعدد الكيلومترات والموقع. نقيّم جميع الحافلات معًا، حتى إذا كنتم ستغلقون شركة الحافلات.",
+
+  /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
+  "Wir kaufen an": "نشتري"
 };

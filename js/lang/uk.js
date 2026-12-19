@@ -1648,5 +1648,8 @@
   "Midibusse und Kleinbusse": "Мідібуси та мікроавтобуси",
   "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Автобуси для трансферів, шкільних перевезень і невеликих груп. Вкажіть кількість місць, повну допустиму масу та виробника переобладнання.",
   "Mehrere Busse und ganze Busunternehmen": "Кілька автобусів і цілі автобусні компанії",
-  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Достатньо списку з моделлю, першою реєстрацією, пробігом і місцезнаходженням. Ми оцінюємо всі автобуси разом, навіть якщо ви закриваєте автобусну компанію."
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Достатньо списку з моделлю, першою реєстрацією, пробігом і місцезнаходженням. Ми оцінюємо всі автобуси разом, навіть якщо ви закриваєте автобусну компанію.",
+
+  /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
+  "Wir kaufen an": "Ми купуємо"
 };

@@ -1648,5 +1648,8 @@
   "Midibusse und Kleinbusse": "Midibusy i minibusy",
   "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Autobusy do transferów, przewozów szkolnych i małych grup. Prosimy podać liczbę miejsc, dopuszczalną masę całkowitą i producenta zabudowy.",
   "Mehrere Busse und ganze Busunternehmen": "Kilka autobusów i całe firmy autobusowe",
-  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Wystarczy lista z modelem, datą pierwszej rejestracji, przebiegiem i lokalizacją. Wyceniamy wszystkie autobusy razem, także gdy zamykają Państwo firmę autobusową."
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Wystarczy lista z modelem, datą pierwszej rejestracji, przebiegiem i lokalizacją. Wyceniamy wszystkie autobusy razem, także gdy zamykają Państwo firmę autobusową.",
+
+  /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
+  "Wir kaufen an": "Skupujemy"
 };

@@ -1860,6 +1860,7 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
 .facts__item { padding-block: 18px 6px; border-top: 1px solid var(--line-dark); }
 .facts__item dt { margin-bottom: 6px; font-size: 14px; color: var(--muted-light); }
 .facts__item dd { margin: 0; font-size: 17px; line-height: 1.5; letter-spacing: -0.2px; color: var(--ink); }
+.facts__links a { display: block; width: fit-content; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 @media (max-width: 640px) {
   .facts__list { grid-template-columns: minmax(0, 1fr); }
   .facts__item dd { font-size: 16px; }

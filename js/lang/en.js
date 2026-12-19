@@ -1664,5 +1664,8 @@
   "Midibusse und Kleinbusse": "Midibuses and minibuses",
   "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Buses for shuttles, school transport and small groups. Please tell us the number of seats, the gross vehicle weight and the manufacturer of the conversion.",
   "Mehrere Busse und ganze Busunternehmen": "Several buses and entire bus companies",
-  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "A list with model, first registration, mileage and location is enough. We value all buses together, even if you are closing your bus company."
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "A list with model, first registration, mileage and location is enough. We value all buses together, even if you are closing your bus company.",
+
+  /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
+  "Wir kaufen an": "We buy"
 };

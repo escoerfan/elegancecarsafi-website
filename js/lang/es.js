@@ -1648,5 +1648,8 @@
   "Midibusse und Kleinbusse": "Midibuses y microbuses",
   "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Autobuses para traslados, transporte escolar y grupos pequeños. Indíquenos las plazas, la masa máxima autorizada y el fabricante de la carrocería.",
   "Mehrere Busse und ganze Busunternehmen": "Varios autobuses y empresas de autobuses completas",
-  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Basta una lista con modelo, primera matriculación, kilometraje y ubicación. Valoramos todos los autobuses en conjunto, también si cierra su empresa de autobuses."
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Basta una lista con modelo, primera matriculación, kilometraje y ubicación. Valoramos todos los autobuses en conjunto, también si cierra su empresa de autobuses.",
+
+  /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
+  "Wir kaufen an": "Compramos"
 };
