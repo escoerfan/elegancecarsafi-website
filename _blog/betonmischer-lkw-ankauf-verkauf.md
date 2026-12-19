@@ -16,6 +16,8 @@ Ein Betonmischer-LKW ist auf jeder Baustelle zu sehen, auf der betoniert wird. E
 
 Wer einen gebrauchten Betonmischer kaufen oder verkaufen will, stellt sich meist dieselben Fragen: Wie viel Beton passt hinein, was wiegt das Fahrzeug und worauf kommt es bei der Bewertung an? Die Antworten haben wir hier zusammengefasst.
 
+**Sie möchten einen Betonmischer verkaufen?** Wir kaufen Fahrmischer und Baufahrzeuge von Unternehmen an, einzeln oder als ganze Flotte: [Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
+
 ## Wie funktioniert ein Fahrmischer?
 
 Auf dem LKW-Fahrgestell sitzt eine schräg gelagerte Trommel mit innen angeschweißten Mischwendeln. Dreht die Trommel in die eine Richtung, wird der Beton nach innen gefördert und in Bewegung gehalten. Dreht sie in die Gegenrichtung, fördern die Wendeln den Beton nach außen, und er läuft über die Schurre, eine schwenkbare Rinne am Heck, in die Schalung, den Kübel oder die Betonpumpe.

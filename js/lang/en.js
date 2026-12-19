@@ -783,14 +783,14 @@
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "Have the registration certificate parts I and II, all keys and the inspection reports ready. Before handover, deregister the toll device, download the tachograph data and block fuel cards and telematics. You will find the detailed checklist further up on this page.",
   "Kaufen Sie LKW auch für den Export an?": "Do you also buy trucks for export?",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "Yes. We buy, sell and export commercial vehicles – including to Europe, Asia and Africa. Nothing changes for you: you sell to us in Germany, and we take care of export documents, customs clearance and transport.",
-  "Reisebus & Omnibus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Sell a coach – bus buying near Hanover | ECS Exclusive Commerce Services GmbH",
+  "Bus verkaufen: Reisebus & Omnibus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Sell a bus or coach – bus buying near Hanover | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "Bus buying",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "Our bus buying is based near Hanover. We buy coaches throughout Germany, in Austria, Switzerland and the Czech Republic. Whether you are selling a single bus or reducing your fleet: we take over single vehicles just as we take several coaches at once.",
   "Kaufen Sie Busse auch für den Export an?": "Do you also buy buses for export?",
   "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "Sell a city bus – bus buying for transport operators | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "City bus buying",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "We work with public transport operators, private bus companies operating on behalf of public authorities and companies with their own staff transport. From our base near Hanover we buy throughout Germany, in Austria, Switzerland and the Czech Republic.",
-  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Van buying: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
+  "Transporter verkaufen für Firmen: Ankauf einzeln oder als Flotte | ECS Exclusive Commerce Services GmbH": "Sell company vans: single vehicles or entire fleets | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "Van buying",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Our van buying is based near Hanover. We buy throughout Germany, in Austria, Switzerland and the Czech Republic. With several vans we are happy to value all vehicles together.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "Do you also buy a Mercedes Sprinter?",
@@ -1224,7 +1224,7 @@
   "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "Mercedes Atego: Generations, Models and Toll | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12-tonne truck: TGL and TGM at a glance | ECS Exclusive Commerce Services GmbH",
+  "MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "Sell a MAN 12-Tonne Truck: TGL and TGM at a Glance | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Our van buying is based near Hanover. We buy throughout Germany, from Hamburg and Berlin to North Rhine-Westphalia and Bavaria, as well as in Austria, Switzerland and the Czech Republic. We also buy vans for export. With several vans we are happy to value all vehicles together.",
@@ -1238,7 +1238,7 @@
   "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "Mercedes Antos: Models, Cabs, Differences | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "Volvo Tractor Units: FH, FH16, FM and Generations | ECS Exclusive Commerce Services GmbH",
+  "Volvo Sattelzugmaschine verkaufen: FH, FH16 und FM erklärt | ECS Exclusive Commerce Services GmbH": "Sell a Volvo Tractor Unit: FH, FH16 and FM Explained | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
   "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "Truck Queues at Kapıkule and Kapitan Andreevo: Causes and Current Situation | ECS Exclusive Commerce Services GmbH",
@@ -1248,7 +1248,7 @@
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "Brown Mercedes-Benz Sprinter 519 CDI minibus of the W906 series with high roof and dark tinted side windows, side view in front of a hall",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "City Bus, Intercity Bus or Coach: The Differences | ECS Exclusive Commerce Services GmbH",
+  "Linienbus, Überlandbus, Reisebus: Unterschiede und Verkauf | ECS Exclusive Commerce Services GmbH": "City Bus, Intercity Bus, Coach: Differences and Selling | ECS Exclusive Commerce Services GmbH",
   "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "Selling a Fleet as a Package: Sell Your Company Vehicles | ECS Exclusive Commerce Services GmbH",
   "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "White three-axle Volvo coach with open front door and a second door in the middle in the yard of ECS Exclusive Commerce Services GmbH",
 
@@ -1508,7 +1508,7 @@
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "Silver Mercedes-Benz Actros 2646 three-axle tipper with raised aluminium tipping body, from the front in a large depot yard",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Truck Retarder: How It Works, Types and Difference from the Engine Brake | ECS Exclusive Commerce Services GmbH",
+  "Retarder LKW: Funktion, Arten und was er beim Verkauf bringt | ECS Exclusive Commerce Services GmbH": "Truck Retarder: How It Works, Types and What It Means When Selling | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "White Volvo FH 4x2 tractor unit with a high cab, a long-haul truck for which Volvo offers a hydraulic gearbox-mounted retarder",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
@@ -1518,7 +1518,7 @@
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "Green MAN TGM 18.330 skip loader with raised swing arms and hanging chains in a snowy yard, front side view",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "Truck Weight Classes from 3.5 t to 40 t, Driving Licences and Heavy Haulage | ECS Exclusive Commerce Services GmbH",
+  "LKW Tonnenklassen: 7,5-, 12-, 18-, 40-Tonner und was beim Verkauf zählt | ECS Exclusive Commerce Services GmbH": "Truck Weight Classes: 7.5, 12, 18 and 40 Tonnes and What Counts When Selling | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "Red Mercedes-Benz Arocs 1843 tractor unit with a three-axle aluminium tipper semi-trailer, a 40-tonne articulated truck, front side view in a commercial yard",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1651,5 +1651,18 @@
   "Foto 1 von 4": "Photo 1 of 4",
   "Foto 2 von 4": "Photo 2 of 4",
   "Foto 3 von 4": "Photo 3 of 4",
-  "Foto 4 von 4": "Photo 4 of 4"
+  "Foto 4 von 4": "Photo 4 of 4",
+
+  /* ---- Verkäufer-Ansprache + Bus Ankauf (19.12.2026) ---- */
+  "Reisebus verkaufen & Bus Ankauf": "Sell your coach & bus buying",
+  "Bus Ankauf nach Fahrzeugart": "Bus buying by vehicle type",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach Bus an.": "The more precise your details, the more specific our offer. This is what matters for each type of bus.",
+  "Reisebusse und Fernbusse": "Coaches and long-distance buses",
+  "Hochdecker, Doppeldecker und Reisebusse mit zwei oder drei Achsen. Für das Angebot zählen Erstzulassung, Kilometerstand, Sitzplätze, Euro-Norm und Ausstattung.": "High-deckers, double-deckers and coaches with two or three axles. First registration, mileage, seats, Euro standard and equipment count towards the offer.",
+  "Linienbusse und Überlandbusse": "City buses and intercity buses",
+  "Stadtbusse, Gelenkbusse und Überlandbusse aus dem Linienverkehr. Wichtig sind Länge, Anzahl der Türen, Sitz- und Stehplätze, Getriebe und Euro-Norm.": "City buses, articulated buses and intercity buses from scheduled services. Length, number of doors, seats and standing places, gearbox and Euro standard are important.",
+  "Midibusse und Kleinbusse": "Midibuses and minibuses",
+  "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Buses for shuttles, school transport and small groups. Please tell us the number of seats, the gross vehicle weight and the manufacturer of the conversion.",
+  "Mehrere Busse und ganze Busunternehmen": "Several buses and entire bus companies",
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "A list with model, first registration, mileage and location is enough. We value all buses together, even if you are closing your bus company."
 };

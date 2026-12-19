@@ -1,6 +1,6 @@
 ---
 titel: Linienbus, Überlandbus, Reisebus: Die Unterschiede erklärt
-seitentitel: Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH
+seitentitel: Linienbus, Überlandbus, Reisebus: Unterschiede und Verkauf | ECS Exclusive Commerce Services GmbH
 beschreibung: Stadtbus, Überlandbus, Reisebus: wie sich die drei Bustypen bei Boden, Türen, Stehplätzen, Tempo und Ausstattung unterscheiden und was das für den Verkauf heißt.
 datum: 2026-11-05
 zeit: 15:00
@@ -15,6 +15,8 @@ stichworte: Linienbus, Überlandbus, Reisebus, Unterschied Linienbus Reisebus, S
 Morgens bringt ein Stadtbus die Leute zur Arbeit, mittags fährt ein Überlandbus die Schüler in die Dörfer, und am Wochenende startet ein Reisebus zur Städtetour. Von außen sehen sie sich oft ähnlich: weiß, zwölf Meter lang, eine große Frontscheibe. Gebaut sind sie aber für völlig verschiedene Aufgaben.
 
 Wir kaufen alle drei Bustypen an und sehen jede Woche, wie unterschiedlich sie sind. In diesem Beitrag erklären wir, woran Sie einen Linienbus, einen Überlandbus und einen Reisebus erkennen und warum das beim Verkauf eine Rolle spielt.
+
+**Sie möchten einen Bus verkaufen?** Wir kaufen Busse von Busunternehmen und Verkehrsbetrieben an, einzeln oder als ganze Flotte: [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen).
 
 ## Drei Klassen nach UN-Regelung 107
 

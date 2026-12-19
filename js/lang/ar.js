@@ -767,14 +767,14 @@
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "جهّزوا شهادة التسجيل بجزأيها الأول والثاني وجميع المفاتيح وتقارير الفحص. وقبل التسليم ألغوا تسجيل جهاز رسوم الطرق، واقرؤوا بيانات جهاز التاكوغراف، وأوقفوا بطاقات الوقود وأنظمة التتبع. ستجدون قائمة التحقق المفصّلة في أعلى هذه الصفحة.",
   "Kaufen Sie LKW auch für den Export an?": "هل تشترون الشاحنات للتصدير أيضًا؟",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "نعم. نشتري ونبيع ونصدّر المركبات التجارية – بما في ذلك إلى أوروبا وآسيا وأفريقيا. لا يتغير شيء بالنسبة لكم: تبيعون لنا في ألمانيا، ونتولى نحن أوراق التصدير والتخليص الجمركي والنقل.",
-  "Reisebus & Omnibus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "بيع حافلة سياحية – شراء الحافلات قرب هانوفر | ECS Exclusive Commerce Services GmbH",
+  "Bus verkaufen: Reisebus & Omnibus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "بيع حافلة – شراء الحافلات قرب هانوفر | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "شراء الحافلات",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "يقع مركز شراء الحافلات لدينا بالقرب من هانوفر. نشتري الحافلات السياحية في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك. سواء كنتم تبيعون حافلة واحدة أو تقلّصون أسطولكم: نشتري المركبات المفردة كما نشتري عدة حافلات دفعة واحدة.",
   "Kaufen Sie Busse auch für den Export an?": "هل تشترون الحافلات للتصدير أيضًا؟",
   "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "بيع حافلة نقل عام – شراء لشركات النقل | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "شراء حافلات النقل العام",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "نتعامل مع شركات النقل العام وشركات الحافلات الخاصة العاملة بتكليف من الجهات العامة والشركات التي لديها نقل خاص لموظفيها. ومن مقرنا بالقرب من هانوفر نشتري في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك.",
-  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "شراء الفانات: Sprinter وCrafter وTransit | ECS Exclusive Commerce Services GmbH",
+  "Transporter verkaufen für Firmen: Ankauf einzeln oder als Flotte | ECS Exclusive Commerce Services GmbH": "بيع فانات الشركات: مركبة واحدة أو أسطول كامل | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "شراء الفانات",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "يقع مركز شراء الفانات لدينا بالقرب من هانوفر. نشتري في جميع أنحاء ألمانيا وفي النمسا وسويسرا والتشيك. ومع عدة فانات يسعدنا تقييم جميع المركبات معًا.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "هل تشترون أيضًا مرسيدس سبرينتر؟",
@@ -1208,7 +1208,7 @@
   "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "مرسيدس أتيغو: الأجيال والطرازات ورسوم الطرق | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "شاحنة مان 12 طن: TGL و TGM في لمحة | ECS Exclusive Commerce Services GmbH",
+  "MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "بيع شاحنة MAN بوزن 12 طنًا: نظرة عامة على TGL وTGM | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "يقع مركز شراء الفانات لدينا بالقرب من هانوفر. نشتري في جميع أنحاء ألمانيا، من هامبورغ وبرلين حتى شمال الراين-وستفاليا وبافاريا، وكذلك في النمسا وسويسرا والتشيك. ونشتري أيضًا فانات للتصدير. ومع عدة فانات يسعدنا تقييم جميع المركبات معًا.",
@@ -1222,7 +1222,7 @@
   "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "مرسيدس أنتوس: الطرازات والكبائن والفروق | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "رؤوس القاطرات فولفو: FH وFH16 وFM والأجيال | ECS Exclusive Commerce Services GmbH",
+  "Volvo Sattelzugmaschine verkaufen: FH, FH16 und FM erklärt | ECS Exclusive Commerce Services GmbH": "بيع رأس شاحنة فولفو: شرح FH وFH16 وFM | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
   "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "طوابير الشاحنات عند كابيكولي وكابيتان أندرييفو: الأسباب والوضع الحالي | ECS Exclusive Commerce Services GmbH",
@@ -1232,7 +1232,7 @@
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "حافلة صغيرة مرسيدس-بنز سبرينتر 519 CDI بنية اللون من سلسلة W906 بسقف مرتفع ونوافذ جانبية داكنة التظليل، منظر جانبي أمام صالة",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "حافلة المدينة أم الحافلة بين المدن أم حافلة الرحلات: الفروق | ECS Exclusive Commerce Services GmbH",
+  "Linienbus, Überlandbus, Reisebus: Unterschiede und Verkauf | ECS Exclusive Commerce Services GmbH": "حافلة المدينة والحافلة بين المدن والحافلة السياحية: الفروق والبيع | ECS Exclusive Commerce Services GmbH",
   "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "بيع الأسطول كصفقة واحدة: بيع مركبات الشركة | ECS Exclusive Commerce Services GmbH",
   "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "حافلة رحلات فولفو بيضاء بثلاثة محاور وباب أمامي مفتوح وباب ثانٍ في المنتصف في ساحة ECS Exclusive Commerce Services GmbH",
 
@@ -1492,7 +1492,7 @@
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "شاحنة قلابة مرسيدس-بنز أكتروس 2646 فضية بثلاثة محاور وصندوق ألمنيوم مرفوع، من الأمام في ساحة واسعة",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "المثبط (Retarder) في الشاحنات: طريقة العمل والأنواع والفرق عن فرامل المحرك | ECS Exclusive Commerce Services GmbH",
+  "Retarder LKW: Funktion, Arten und was er beim Verkauf bringt | ECS Exclusive Commerce Services GmbH": "المثبط (Retarder) في الشاحنات: طريقة العمل والأنواع وأهميته عند البيع | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "رأس قاطرة Volvo FH بيضاء 4x2 بكابينة عالية، شاحنة للنقل لمسافات طويلة تقدم لها Volvo مثبطًا هيدروليكيًا على ناقل الحركة",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
@@ -1502,7 +1502,7 @@
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "شاحنة حاويات بالسلاسل MAN TGM 18.330 خضراء بأذرع مرفوعة وسلاسل متدلية في ساحة مغطاة بالثلج، منظر أمامي جانبي",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "فئات أوزان الشاحنات من 3.5 طن إلى 40 طنًا ورخص القيادة والنقل الثقيل | ECS Exclusive Commerce Services GmbH",
+  "LKW Tonnenklassen: 7,5-, 12-, 18-, 40-Tonner und was beim Verkauf zählt | ECS Exclusive Commerce Services GmbH": "فئات أوزان الشاحنات: 7.5 و12 و18 و40 طنًا وما يهم عند البيع | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "رأس قاطرة Mercedes-Benz Arocs 1843 حمراء مع نصف مقطورة قلّابة من الألمنيوم بثلاثة محاور، شاحنة من فئة 40 طنًا، منظر أمامي جانبي في ساحة تجارية",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1635,5 +1635,18 @@
   "Foto 1 von 4": "الصورة 1 من 4",
   "Foto 2 von 4": "الصورة 2 من 4",
   "Foto 3 von 4": "الصورة 3 من 4",
-  "Foto 4 von 4": "الصورة 4 من 4"
+  "Foto 4 von 4": "الصورة 4 من 4",
+
+  /* ---- Verkäufer-Ansprache + Bus Ankauf (19.12.2026) ---- */
+  "Reisebus verkaufen & Bus Ankauf": "بيع الحافلات السياحية وشراء الحافلات",
+  "Bus Ankauf nach Fahrzeugart": "شراء الحافلات حسب النوع",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach Bus an.": "كلما كانت بياناتكم أدق، كان عرضنا أوضح. هذا ما يهم في كل نوع من الحافلات.",
+  "Reisebusse und Fernbusse": "الحافلات السياحية وحافلات المسافات الطويلة",
+  "Hochdecker, Doppeldecker und Reisebusse mit zwei oder drei Achsen. Für das Angebot zählen Erstzulassung, Kilometerstand, Sitzplätze, Euro-Norm und Ausstattung.": "حافلات مرتفعة الأرضية وحافلات بطابقين وحافلات سياحية بمحورين أو ثلاثة محاور. يعتمد العرض على تاريخ أول تسجيل وعدد الكيلومترات وعدد المقاعد ومعيار يورو والتجهيزات.",
+  "Linienbusse und Überlandbusse": "حافلات المدن والحافلات بين المدن",
+  "Stadtbusse, Gelenkbusse und Überlandbusse aus dem Linienverkehr. Wichtig sind Länge, Anzahl der Türen, Sitz- und Stehplätze, Getriebe und Euro-Norm.": "حافلات المدن والحافلات المفصلية والحافلات بين المدن من الخطوط المنتظمة. المهم هو الطول وعدد الأبواب وأماكن الجلوس والوقوف وناقل الحركة ومعيار يورو.",
+  "Midibusse und Kleinbusse": "الحافلات المتوسطة والصغيرة",
+  "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "حافلات للنقل المكوكي ونقل التلاميذ والمجموعات الصغيرة. يرجى ذكر عدد المقاعد والوزن الإجمالي المسموح به والشركة المصنعة للتجهيز.",
+  "Mehrere Busse und ganze Busunternehmen": "عدة حافلات وشركات حافلات كاملة",
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "تكفي قائمة بالطراز وتاريخ أول تسجيل وعدد الكيلومترات والموقع. نقيّم جميع الحافلات معًا، حتى إذا كنتم ستغلقون شركة الحافلات."
 };

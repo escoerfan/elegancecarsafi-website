@@ -15,6 +15,8 @@ LKW, Transporter, Omnibus, Reisebus: Im Fahrzeugschein steht für jedes dieser F
 
 Wenn uns jemand ein Nutzfahrzeug anbietet, ist dieser Code eine der ersten Angaben, auf die wir schauen. In diesem Beitrag erklären wir, was hinter den Fahrzeugklassen steckt und woran Sie erkennen, in welche Klasse Ihr LKW, Bus oder Transporter gehört.
 
+**Sie möchten einen LKW oder Bus verkaufen?** Wir kaufen von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen).
+
 ## Was ist ein Nutzfahrzeug?
 
 Einen einheitlichen gesetzlichen Begriff „Nutzfahrzeug“ gibt es in Deutschland nicht. Gemeint sind Fahrzeuge, die für eine Arbeit gebaut sind: Güter transportieren oder viele Menschen befördern. Dazu zählen:

@@ -1,7 +1,7 @@
 ---
 titel: MAN 12-Tonner: TGL oder TGM? Typen und Generationen
-seitentitel: MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH
-beschreibung: MAN TGL 12.250 oder TGM 12.290? Was die Typenbezeichnung verrät, wie sich TGL und TGM unterscheiden und warum so viele 12-Tonner auf 11,99 t zugelassen sind.
+seitentitel: MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH
+beschreibung: MAN TGL 12.250 oder TGM 12.290 verkaufen? Was die Typenbezeichnung verrät, wie sich TGL und TGM unterscheiden und welche Angaben beim Verkauf zählen.
 datum: 2026-11-02
 zeit: 14:00
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: MAN 12 Tonner, MAN 12-Tonner, MAN TGL, MAN TGM, MAN TGL 12.250, MAN 
 Der 12-Tonner ist die Klasse zwischen dem 7,5-Tonner und dem schweren LKW. Er trägt deutlich mehr als ein 7,5-Tonner, bleibt aber wendig genug für Innenstädte, Gewerbegebiete und enge Höfe. Getränkehandel, Baustoffhandel, Paketdienste, Möbelspeditionen und Kommunen setzen ihn ein. Bei MAN heißt dieses Fahrzeug meist TGL, manchmal auch TGM.
 
 Uns werden regelmäßig MAN 12-Tonner zum Ankauf angeboten, oft mit der Frage, was die Zahlen und Buchstaben auf der Tür bedeuten. Hier erklären wir es, dazu die Unterschiede zwischen TGL und TGM und die Generationen seit 2005.
+
+**Sie möchten einen MAN 12-Tonner verkaufen?** Wir kaufen TGL und TGM von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
 
 ## TGL oder TGM: Wo liegt der Unterschied?
 

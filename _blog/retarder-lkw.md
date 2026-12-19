@@ -1,7 +1,7 @@
 ---
 titel: Retarder beim LKW: Was er ist, wie er funktioniert und was er beim Verkauf bedeutet
-seitentitel: Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH
-beschreibung: Was ist ein Retarder beim LKW? Funktion, Primär- und Sekundärretarder, Intarder, Unterschied zur Motorbremse und was er beim Verkauf bedeutet.
+seitentitel: Retarder LKW: Funktion, Arten und was er beim Verkauf bringt | ECS Exclusive Commerce Services GmbH
+beschreibung: LKW mit Retarder verkaufen? Was der Retarder bei der Bewertung bedeutet, wie er funktioniert, welche Arten es gibt und was ihn von der Motorbremse unterscheidet.
 datum: 2026-11-22
 zeit: 18:00
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: Retarder, Retarder LKW, was ist ein Retarder, Retarder Funktion, Ret
 Wer mit einem voll beladenen 40-Tonner eine lange Bergabfahrt vor sich hat, darf sich nicht allein auf die Betriebsbremse verlassen. Die Bremsscheiben würden heiß, die Bremswirkung ließe nach. Deshalb haben schwere LKW und Busse eine zweite Bremse, die Dauerbremse. Die stärkste Form davon ist der Retarder.
 
 Retarder steht in vielen Inseraten ganz oben in der Ausstattung, und Käufer fragen oft gezielt danach. In diesem Beitrag erklären wir, was ein Retarder ist, wie er funktioniert, welche Arten es gibt, was ihn von der Motorbremse unterscheidet und was er beim Kauf und Verkauf eines [gebrauchten LKW](lkw-handel) bedeutet.
+
+**Sie möchten einen LKW mit Retarder verkaufen?** Wir kaufen Sattelzugmaschinen und LKW von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
 
 ## Was ist ein Retarder?
 

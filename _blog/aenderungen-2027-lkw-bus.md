@@ -16,6 +16,8 @@ Zum 1. Januar 2027 ändert sich für Transport- und Busunternehmen weniger, als 
 
 Hier ist der Überblick, Stand 2. Dezember 2026. Für Einzelfälle gelten immer die amtlichen Texte, dieser Beitrag ersetzt keine Rechts- oder Steuerberatung.
 
+**Sie möchten zum Jahreswechsel Fahrzeuge abgeben?** Wir kaufen LKW und Busse von Speditionen und Busunternehmen an, einzeln oder als ganzen Fuhrpark: [LKW verkaufen](lkw-verkaufen), [Reisebus verkaufen](reisebus-verkaufen) und [Fuhrpark verkaufen](fuhrpark-verkaufen).
+
 ## CO2-Preis auf Diesel: 2027 wie 2026
 
 Der nationale CO2-Preis für Benzin, Diesel, Heizöl und Erdgas bleibt 2027 in einem Korridor von 55 bis 65 Euro je Tonne CO2, genau wie 2026. Der Bundestag hat die Änderung des Brennstoffemissionshandelsgesetzes am 15. Oktober 2026 beschlossen ([Deutscher Bundestag](https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-brennstoffemissionshandelsgesetz-1211312)). Das Gesetz braucht die Zustimmung des Bundesrats nicht. Nach Berichten hat die Länderkammer am 20. November 2026 darauf verzichtet, den Vermittlungsausschuss anzurufen ([ad-hoc-news](https://www.ad-hoc-news.de/wirtschaft/energiepreise-bundesrat-billigt-co-korridor-von-55-bis-65-euro-fuer-2027/70542788)).

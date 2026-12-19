@@ -767,14 +767,14 @@
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "Підготуйте свідоцтво про реєстрацію (частини I та II), усі ключі та протоколи техоглядів. Перед передачею зніміть з обліку бортовий пристрій для оплати доріг, вивантажте дані тахографа та заблокуйте паливні картки й телематику. Детальний чек-лист ви знайдете вище на цій сторінці.",
   "Kaufen Sie LKW auch für den Export an?": "Ви викуповуєте вантажівки й на експорт?",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "Так. Ми купуємо, продаємо та експортуємо комерційну техніку – зокрема до Європи, Азії та Африки. Для вас нічого не змінюється: ви продаєте нам у Німеччині, а експортними документами, митним оформленням і транспортом займаємося ми.",
-  "Reisebus & Omnibus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Продати туристичний автобус – викуп поблизу Ганновера | ECS Exclusive Commerce Services GmbH",
+  "Bus verkaufen: Reisebus & Omnibus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Продати автобус – викуп автобусів поблизу Ганновера | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "Викуп автобусів",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "Наш викуп автобусів розташований поблизу Ганновера. Ми викуповуємо туристичні автобуси по всій Німеччині, в Австрії, Швейцарії та Чехії. Продаєте ви один автобус чи скорочуєте парк: ми викуповуємо як окремі машини, так і кілька автобусів одразу.",
   "Kaufen Sie Busse auch für den Export an?": "Ви викуповуєте автобуси й на експорт?",
   "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "Продати міський автобус – викуп для перевізників | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "Викуп міських автобусів",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "Ми працюємо з транспортними підприємствами, приватними автобусними компаніями, що працюють на замовлення держави, та компаніями з власними корпоративними перевезеннями. З нашого офісу поблизу Ганновера ми викуповуємо техніку по всій Німеччині, в Австрії, Швейцарії та Чехії.",
-  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Викуп фургонів: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
+  "Transporter verkaufen für Firmen: Ankauf einzeln oder als Flotte | ECS Exclusive Commerce Services GmbH": "Викуп фургонів у компаній: поодинці або цілим парком | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "Викуп фургонів",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Наш викуп фургонів розташований поблизу Ганновера. Ми викуповуємо техніку по всій Німеччині, в Австрії, Швейцарії та Чехії. За кількох фургонів ми охоче оцінимо всі машини разом.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "Ви викуповуєте й Mercedes Sprinter?",
@@ -1208,7 +1208,7 @@
   "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "Mercedes Atego: покоління, моделі та дорожній збір | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "MAN 12 тонн: огляд TGL і TGM | ECS Exclusive Commerce Services GmbH",
+  "MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "Продати 12-тонний MAN: огляд TGL і TGM | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Наш викуп фургонів розташований поблизу Ганновера. Ми викуповуємо техніку по всій Німеччині, від Гамбурга й Берліна до Північного Рейну-Вестфалії та Баварії, а також в Австрії, Швейцарії та Чехії. Ми викуповуємо й фургони на експорт. За кількох фургонів ми охоче оцінимо всі машини разом.",
@@ -1222,7 +1222,7 @@
   "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "Mercedes Antos: моделі, кабіни, відмінності | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "Сідельні тягачі Volvo: FH, FH16, FM і покоління | ECS Exclusive Commerce Services GmbH",
+  "Volvo Sattelzugmaschine verkaufen: FH, FH16 und FM erklärt | ECS Exclusive Commerce Services GmbH": "Продати сідловий тягач Volvo: пояснення FH, FH16 і FM | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
   "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "Затори з вантажівок на Капикуле та Капитан-Андреєво: причини й поточна ситуація | ECS Exclusive Commerce Services GmbH",
@@ -1232,7 +1232,7 @@
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "Коричневий мікроавтобус Mercedes-Benz Sprinter 519 CDI серії W906 з високим дахом і темним тонуванням бічних вікон, вигляд збоку перед ангаром",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "Міський, приміський чи туристичний автобус: відмінності | ECS Exclusive Commerce Services GmbH",
+  "Linienbus, Überlandbus, Reisebus: Unterschiede und Verkauf | ECS Exclusive Commerce Services GmbH": "Міський, міжміський, туристичний автобус: відмінності та продаж | ECS Exclusive Commerce Services GmbH",
   "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "Продаж автопарку єдиним пакетом | ECS Exclusive Commerce Services GmbH",
   "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "Білий тривісний туристичний автобус Volvo з відчиненими передніми дверима та другими дверима посередині на майданчику ECS Exclusive Commerce Services GmbH",
 
@@ -1492,7 +1492,7 @@
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "Сріблястий тривісний самоскид Mercedes-Benz Actros 2646 з піднятим алюмінієвим кузовом, спереду на просторому майданчику",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Ретардер вантажівки: принцип роботи, види та відмінність від моторного гальма | ECS Exclusive Commerce Services GmbH",
+  "Retarder LKW: Funktion, Arten und was er beim Verkauf bringt | ECS Exclusive Commerce Services GmbH": "Ретардер вантажівки: принцип роботи, види та значення під час продажу | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "Білий сідельний тягач Volvo FH 4x2 з високою кабіною – магістральна вантажівка, для якої Volvo пропонує гідравлічний ретардер на коробці передач",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
@@ -1502,7 +1502,7 @@
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "Зелений портальний бункеровоз MAN TGM 18.330 з піднятими важелями та звисаючими ланцюгами на засніженому майданчику, вигляд спереду збоку",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "Вагові класи вантажівок від 3,5 т до 40 т, категорії посвідчення водія та великовагові перевезення | ECS Exclusive Commerce Services GmbH",
+  "LKW Tonnenklassen: 7,5-, 12-, 18-, 40-Tonner und was beim Verkauf zählt | ECS Exclusive Commerce Services GmbH": "Вагові класи вантажівок: 7,5, 12, 18 і 40 тонн та що важливо під час продажу | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "Червоний сідельний тягач Mercedes-Benz Arocs 1843 з тривісним алюмінієвим напівпричепом-самоскидом, автопоїзд класу 40 тонн, вигляд спереду збоку на майданчику",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1635,5 +1635,18 @@
   "Foto 1 von 4": "Фото 1 з 4",
   "Foto 2 von 4": "Фото 2 з 4",
   "Foto 3 von 4": "Фото 3 з 4",
-  "Foto 4 von 4": "Фото 4 з 4"
+  "Foto 4 von 4": "Фото 4 з 4",
+
+  /* ---- Verkäufer-Ansprache + Bus Ankauf (19.12.2026) ---- */
+  "Reisebus verkaufen & Bus Ankauf": "Продаж туристичного автобуса та викуп автобусів",
+  "Bus Ankauf nach Fahrzeugart": "Викуп автобусів за типом",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach Bus an.": "Що точніші ваші дані, то конкретніша наша пропозиція. Ось що важливо для кожного типу автобуса.",
+  "Reisebusse und Fernbusse": "Туристичні автобуси та автобуси далекого сполучення",
+  "Hochdecker, Doppeldecker und Reisebusse mit zwei oder drei Achsen. Für das Angebot zählen Erstzulassung, Kilometerstand, Sitzplätze, Euro-Norm und Ausstattung.": "Високопідлогові, двоповерхові та туристичні автобуси з двома або трьома осями. Для пропозиції важливі перша реєстрація, пробіг, кількість місць, норма Євро та оснащення.",
+  "Linienbusse und Überlandbusse": "Міські та міжміські автобуси",
+  "Stadtbusse, Gelenkbusse und Überlandbusse aus dem Linienverkehr. Wichtig sind Länge, Anzahl der Türen, Sitz- und Stehplätze, Getriebe und Euro-Norm.": "Міські, зчленовані та міжміські автобуси з регулярних маршрутів. Важливі довжина, кількість дверей, сидячі та стоячі місця, коробка передач і норма Євро.",
+  "Midibusse und Kleinbusse": "Мідібуси та мікроавтобуси",
+  "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Автобуси для трансферів, шкільних перевезень і невеликих груп. Вкажіть кількість місць, повну допустиму масу та виробника переобладнання.",
+  "Mehrere Busse und ganze Busunternehmen": "Кілька автобусів і цілі автобусні компанії",
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Достатньо списку з моделлю, першою реєстрацією, пробігом і місцезнаходженням. Ми оцінюємо всі автобуси разом, навіть якщо ви закриваєте автобусну компанію."
 };

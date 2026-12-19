@@ -767,14 +767,14 @@
   "Halten Sie Zulassungsbescheinigung Teil I und II, alle Schlüssel und die Prüfberichte bereit. Melden Sie vor der Übergabe das Maut-Gerät ab, lesen Sie den Fahrtenschreiber aus und sperren Sie Tankkarten und Telematik. Die ausführliche Checkliste finden Sie weiter oben auf dieser Seite.": "Tenga a mano el permiso de circulación partes I y II, todas las llaves y los informes de inspección. Antes de la entrega, dé de baja el dispositivo de peaje, descargue los datos del tacógrafo y bloquee las tarjetas de combustible y la telemática. Encontrará la lista de comprobación detallada más arriba en esta página.",
   "Kaufen Sie LKW auch für den Export an?": "¿Compran también camiones para la exportación?",
   "Ja. Wir kaufen, verkaufen und exportieren gewerbliche Fahrzeuge – auch nach Europa, Asien und Afrika. Für Sie ändert sich dadurch nichts: Sie verkaufen an uns in Deutschland, um Ausfuhrpapiere, Verzollung und Transport kümmern wir uns.": "Sí. Compramos, vendemos y exportamos vehículos comerciales, también a Europa, Asia y África. Para usted no cambia nada: nos vende en Alemania y nosotros nos encargamos de los documentos de exportación, el despacho de aduanas y el transporte.",
-  "Reisebus & Omnibus verkaufen: Bus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Vender un autocar – compra de autobuses cerca de Hannover | ECS Exclusive Commerce Services GmbH",
+  "Bus verkaufen: Reisebus & Omnibus Ankauf bei Hannover | ECS Exclusive Commerce Services GmbH": "Vender un autobús o autocar – compra cerca de Hannover | ECS Exclusive Commerce Services GmbH",
   "Bus Ankauf": "Compra de autobuses",
   "Unser Bus Ankauf sitzt bei Hannover. Wir kaufen Reisebusse in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Ob Sie einen einzelnen Bus abgeben oder Ihre Flotte verkleinern: Wir übernehmen Einzelfahrzeuge genauso wie mehrere Reisebusse auf einmal.": "Nuestra compra de autobuses tiene su sede cerca de Hannover. Compramos autocares en toda Alemania, en Austria, Suiza y la República Checa. Tanto si vende un solo autocar como si reduce su flota: nos hacemos cargo de vehículos individuales igual que de varios autocares a la vez.",
   "Kaufen Sie Busse auch für den Export an?": "¿Compran también autobuses para la exportación?",
   "Linienbus verkaufen: Bus Ankauf für Verkehrsbetriebe | ECS Exclusive Commerce Services GmbH": "Vender un autobús urbano – compra para operadores | ECS Exclusive Commerce Services GmbH",
   "Linienbus Ankauf": "Compra de autobuses urbanos",
   "Ansprechpartner sind für uns Verkehrsbetriebe, private Busunternehmen im Auftrag der öffentlichen Hand und Unternehmen mit eigenem Werksverkehr. Von unserem Sitz bei Hannover aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.": "Trabajamos con empresas de transporte público, operadores privados que prestan servicio por encargo de la administración y empresas con transporte propio de personal. Desde nuestra sede cerca de Hannover, compramos en toda Alemania, en Austria, Suiza y la República Checa.",
-  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Compra de furgonetas: Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
+  "Transporter verkaufen für Firmen: Ankauf einzeln oder als Flotte | ECS Exclusive Commerce Services GmbH": "Vender furgonetas de empresa: una o toda la flota | ECS Exclusive Commerce Services GmbH",
   "Transporter Ankauf": "Compra de furgonetas",
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland, in Österreich, der Schweiz und Tschechien an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Nuestra compra de furgonetas tiene su sede cerca de Hannover. Compramos en toda Alemania, en Austria, Suiza y la República Checa. Con varias furgonetas, valoramos con gusto todos los vehículos juntos.",
   "Kaufen Sie auch einen Mercedes Sprinter an?": "¿Compran también una Mercedes Sprinter?",
@@ -1208,7 +1208,7 @@
   "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "Mercedes Atego: generaciones, modelos y peaje | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
-  "MAN 12-Tonner: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "Camión MAN de 12 toneladas: TGL y TGM de un vistazo | ECS Exclusive Commerce Services GmbH",
+  "MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "Vender un MAN de 12 toneladas: TGL y TGM de un vistazo | ECS Exclusive Commerce Services GmbH",
 
   /* ---- SEO Verkäufer-Begriffe 02.11. ---- */
   "Unser Transporter Ankauf sitzt bei Hannover. Wir kaufen in ganz Deutschland an, von Hamburg und Berlin bis NRW und Bayern, außerdem in Österreich, der Schweiz und Tschechien. Auch Transporter für den Export kaufen wir an. Bei mehreren Transportern bewerten wir gern alle Fahrzeuge zusammen.": "Nuestra compra de furgonetas tiene su sede cerca de Hannover. Compramos en toda Alemania, desde Hamburgo y Berlín hasta Renania del Norte-Westfalia y Baviera, además de en Austria, Suiza y la República Checa. También compramos furgonetas para la exportación. Con varias furgonetas, valoramos con gusto todos los vehículos juntos.",
@@ -1222,7 +1222,7 @@
   "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "Mercedes Antos: modelos, cabinas y diferencias | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
-  "Volvo Sattelzugmaschine: FH, FH16, FM und Generationen | ECS Exclusive Commerce Services GmbH": "Cabezas tractoras Volvo: FH, FH16, FM y generaciones | ECS Exclusive Commerce Services GmbH",
+  "Volvo Sattelzugmaschine verkaufen: FH, FH16 und FM erklärt | ECS Exclusive Commerce Services GmbH": "Vender una tractora Volvo: FH, FH16 y FM explicados | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: LKW-Stau Grenze Türkei–Bulgarien ---- */
   "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "Colas de camiones en Kapıkule y Kapitan Andreevo: causas y situación actual | ECS Exclusive Commerce Services GmbH",
@@ -1232,7 +1232,7 @@
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "Minibús Mercedes-Benz Sprinter 519 CDI marrón de la serie W906 con techo elevado y ventanillas laterales tintadas oscuras, vista lateral delante de una nave",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
-  "Linienbus, Überlandbus oder Reisebus: Unterschiede | ECS Exclusive Commerce Services GmbH": "Autobús urbano, interurbano o autocar: las diferencias | ECS Exclusive Commerce Services GmbH",
+  "Linienbus, Überlandbus, Reisebus: Unterschiede und Verkauf | ECS Exclusive Commerce Services GmbH": "Autobús urbano, interurbano y autocar: diferencias y venta | ECS Exclusive Commerce Services GmbH",
   "Flottenverkauf im Paket: Fuhrpark verkaufen | ECS Exclusive Commerce Services GmbH": "Venta de flota en paquete: vender la flota de empresa | ECS Exclusive Commerce Services GmbH",
   "Weißer Volvo Reisebus mit drei Achsen, geöffneter Vordertür und zweiter Tür in der Mitte auf dem Hof der ECS Exclusive Commerce Services GmbH": "Autocar Volvo blanco de tres ejes con la puerta delantera abierta y una segunda puerta en el centro en el patio de ECS Exclusive Commerce Services GmbH",
 
@@ -1492,7 +1492,7 @@
   "Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke aus Aluminium, frontal auf einem weiten Betriebshof": "Volquete de tres ejes Mercedes-Benz Actros 2646 plateado con caja basculante de aluminio levantada, de frente en un amplio patio",
 
   /* ---- Blog Retarder (22.11.2026) ---- */
-  "Retarder LKW: Funktion, Arten und Unterschied zur Motorbremse | ECS Exclusive Commerce Services GmbH": "Retarder en camiones: funcionamiento, tipos y diferencia con el freno motor | ECS Exclusive Commerce Services GmbH",
+  "Retarder LKW: Funktion, Arten und was er beim Verkauf bringt | ECS Exclusive Commerce Services GmbH": "Retarder en camiones: funcionamiento, tipos y qué aporta al vender | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "Cabeza tractora Volvo FH 4x2 blanca con cabina alta, un camión de larga distancia para el que Volvo ofrece un retarder hidráulico en la caja de cambios",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
@@ -1502,7 +1502,7 @@
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "Camión portacontenedores de cadenas MAN TGM 18.330 verde con brazos elevados y cadenas colgando en un patio nevado, vista frontal lateral",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */
-  "LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH": "Clases de peso de camiones de 3,5 t a 40 t, permisos de conducir y transporte pesado | ECS Exclusive Commerce Services GmbH",
+  "LKW Tonnenklassen: 7,5-, 12-, 18-, 40-Tonner und was beim Verkauf zählt | ECS Exclusive Commerce Services GmbH": "Clases de peso de camiones: 7,5, 12, 18 y 40 toneladas y qué cuenta al vender | ECS Exclusive Commerce Services GmbH",
   "Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippauflieger aus Aluminium, ein Sattelzug der 40-Tonnen-Klasse, seitlich von vorne auf einem Gewerbehof": "Cabeza tractora Mercedes-Benz Arocs 1843 roja con semirremolque volquete de aluminio de tres ejes, un conjunto de la clase de 40 toneladas, vista frontal lateral en un patio",
 
   /* ---- Direkter Formularversand (18.11.) ---- */
@@ -1635,5 +1635,18 @@
   "Foto 1 von 4": "Foto 1 de 4",
   "Foto 2 von 4": "Foto 2 de 4",
   "Foto 3 von 4": "Foto 3 de 4",
-  "Foto 4 von 4": "Foto 4 de 4"
+  "Foto 4 von 4": "Foto 4 de 4",
+
+  /* ---- Verkäufer-Ansprache + Bus Ankauf (19.12.2026) ---- */
+  "Reisebus verkaufen & Bus Ankauf": "Vender autocar y compra de autobuses",
+  "Bus Ankauf nach Fahrzeugart": "Compra de autobuses por tipo de vehículo",
+  "Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach Bus an.": "Cuanto más precisos sean sus datos, más concreta será nuestra oferta. Esto es lo que cuenta en cada tipo de autobús.",
+  "Reisebusse und Fernbusse": "Autocares y autobuses de larga distancia",
+  "Hochdecker, Doppeldecker und Reisebusse mit zwei oder drei Achsen. Für das Angebot zählen Erstzulassung, Kilometerstand, Sitzplätze, Euro-Norm und Ausstattung.": "Autocares de piso alto, de dos pisos y de dos o tres ejes. Para la oferta cuentan la primera matriculación, el kilometraje, las plazas, la norma Euro y el equipamiento.",
+  "Linienbusse und Überlandbusse": "Autobuses urbanos e interurbanos",
+  "Stadtbusse, Gelenkbusse und Überlandbusse aus dem Linienverkehr. Wichtig sind Länge, Anzahl der Türen, Sitz- und Stehplätze, Getriebe und Euro-Norm.": "Autobuses urbanos, articulados e interurbanos de servicio regular. Son importantes la longitud, el número de puertas, las plazas sentadas y de pie, la caja de cambios y la norma Euro.",
+  "Midibusse und Kleinbusse": "Midibuses y microbuses",
+  "Busse für Shuttle, Schülerverkehr und kleine Gruppen. Nennen Sie uns Sitzplätze, zulässiges Gesamtgewicht und den Hersteller des Ausbaus.": "Autobuses para traslados, transporte escolar y grupos pequeños. Indíquenos las plazas, la masa máxima autorizada y el fabricante de la carrocería.",
+  "Mehrere Busse und ganze Busunternehmen": "Varios autobuses y empresas de autobuses completas",
+  "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Basta una lista con modelo, primera matriculación, kilometraje y ubicación. Valoramos todos los autobuses en conjunto, también si cierra su empresa de autobuses."
 };

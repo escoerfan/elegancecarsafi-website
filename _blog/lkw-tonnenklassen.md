@@ -1,7 +1,7 @@
 ---
-titel: LKW-Tonnenklassen von 3,5 bis 40 Tonnen: Gewichte, Führerscheine und Schwertransporte
-seitentitel: LKW Tonnenklassen 3,5 t bis 40 t, Führerschein und Schwertransport | ECS Exclusive Commerce Services GmbH
-beschreibung: 7,5-, 12-, 18- oder 40-Tonner? Alle LKW-Tonnenklassen mit Gewicht, Achsen, Führerschein und Tempo im Überblick, dazu Regeln für Schwertransporte.
+titel: LKW-Tonnenklassen von 3,5 bis 40 Tonnen: Gewichte, Achsen und was beim Verkauf zählt
+seitentitel: LKW Tonnenklassen: 7,5-, 12-, 18-, 40-Tonner und was beim Verkauf zählt | ECS Exclusive Commerce Services GmbH
+beschreibung: 7,5-, 12-, 18- oder 40-Tonner verkaufen? Alle LKW-Tonnenklassen mit Gewicht und Achsen und welche Angaben beim Verkauf zählen.
 datum: 2026-11-22
 zeit: 20:00
 kategorie: Wissen
@@ -10,13 +10,15 @@ bild_alt: Rote Mercedes-Benz Arocs 1843 Sattelzugmaschine mit dreiachsigem Kippa
 bild_text: Ein Mercedes-Benz Arocs 1843 mit Kippauflieger. Als Sattelzug mit fünf Achsen darf er in Deutschland bis zu 40 Tonnen wiegen, mehr geht nur mit Erlaubnis.
 bildnachweis: Fotos und Grafiken: ECS Exclusive Commerce Services GmbH
 anriss: Vom Transporter bis zum Schwertransport: welche Tonnenklassen es bei LKW gibt, wie viele Achsen dazugehören, welcher Führerschein nötig ist und warum so viele LKW genau 7,49 oder 11,99 Tonnen wiegen.
-stichworte: LKW Tonnenklassen, LKW Gewichtsklassen, LKW Klassen Gewicht, 7,5 Tonner, 7,5 Tonner Führerschein, 12 Tonner, 12 Tonner Führerschein, 18 Tonner, 26 Tonner, 32 Tonner, 40 Tonner, 44 Tonner, LKW zulässiges Gesamtgewicht, Führerschein C1, Führerschein C, Führerschein CE, Führerschein C1E, LKW Führerscheinklassen, alte Klasse 3, Schwertransport, Schwertransport Genehmigung, Großraum- und Schwertransport, LKW Achsen Gewicht, LKW verkaufen, LKW Ankauf
+stichworte: LKW Tonnenklassen, LKW Gewichtsklassen, LKW Klassen Gewicht, 7,5 Tonner, 12 Tonner, 18 Tonner, 26 Tonner, 32 Tonner, 40 Tonner, 44 Tonner, LKW zulässiges Gesamtgewicht, Schwertransport, Schwertransport Genehmigung, Großraum- und Schwertransport, LKW Achsen Gewicht, LKW verkaufen, LKW Ankauf, 7,5 Tonner verkaufen, 12 Tonner verkaufen, 18 Tonner verkaufen, Sattelzugmaschine verkaufen
 ---
 „7,5-Tonner“, „18-Tonner“, „40-Tonner“: Im Alltag nennt man LKW meist nach ihrem Gewicht. Gemeint ist das zulässige Gesamtgewicht, und davon hängt viel ab: welcher Führerschein nötig ist, wie schnell der LKW fahren darf, ob er Maut zahlt und ob er am Sonntag fahren darf.
 
 In diesem Beitrag gehen wir alle üblichen Tonnenklassen durch, vom Transporter mit 3,5 Tonnen bis zum 40-Tonnen-Sattelzug, und erklären, was für Schwertransporte darüber gilt. Die Grafiken fassen das Wichtigste zusammen.
 
 ![Schlichte Grafik mit acht LKW-Tonnenklassen: 3,5 t Transporter, 7,5 t leichter LKW, 12 t mittlerer LKW, 18 t schwerer LKW, 26 t Dreiachser, 32 t Vierachser, 40 t Sattel- und Hängerzug und über 40 t Schwertransport, jeweils mit Silhouette und der nötigen Führerscheinklasse B, C1, C oder CE](blog-lkw-tonnenklassen.webp "Die Tonnenklassen auf einen Blick, jeweils mit dem Führerschein, den man dafür braucht.")
+
+**Sie möchten einen LKW verkaufen?** Wir kaufen LKW vom 7,5-Tonner bis zum 40-Tonner von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
 
 ## Was bedeutet die Tonnenangabe?
 
