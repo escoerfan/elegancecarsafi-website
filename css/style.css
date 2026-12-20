@@ -397,9 +397,8 @@ details summary::-webkit-details-marker { display: none; }
 .brands__lead { max-width: 640px; margin: 0 auto 36px; }
 .brands__cta { display: flex; justify-content: center; margin-bottom: 110px; }
 
-/* Endlos laufendes Marken-Band – weißer Streifen. Nur reine Schriftzüge der Hersteller als Bild
-   (Scania, IVECO, Mercedes-Benz, DAF, Ford, Volvo, Setra), keine Embleme/Bildmarken (Stern, Greif, VW-Zeichen):
-   Markenrecht, BGH I ZR 33/10. MAN und Volkswagen haben keinen reinen Schriftzug → Name als Text */
+/* Endlos laufendes Marken-Band – weißer Streifen. Herstellerlogos wie bisher (Erfans Entscheidung 20.12.2026),
+   nur Volkswagen als Name in Textform (BGH I ZR 33/10, VW-Emblem) */
 .marquee {
   position: relative;
   overflow: hidden;
