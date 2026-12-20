@@ -111,7 +111,7 @@ Für viele gebrauchte Mischer gibt es dafür Käufer im Ausland, wo Gewichtsgren
 
 Wir kaufen Betonmischer und Betonpumpen ebenso an wie Kipper, [Baustellen-LKW](lkw-verkaufen) und andere Baufahrzeuge, vom einzelnen Fahrzeug bis zur ganzen Flotte. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland.
 
-- **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
+- **Langjährige Erfahrung** im Fahrzeughandel und ein Netzwerk aus festen Partnern
 - **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung** an Ihrem Standort

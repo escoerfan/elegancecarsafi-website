@@ -14,7 +14,7 @@ stichworte: Flottenverkauf, Fuhrpark verkaufen, Paketverkauf Fahrzeuge, Flotte v
 ---
 Die neuen Fahrzeuge sind bestellt und kommen in drei Monaten. Bis dahin müssen zwanzig alte raus: LKW, ein paar Transporter, zwei Busse aus dem Werksverkehr. Wer so etwas schon einmal Fahrzeug für Fahrzeug verkauft hat, weiß, wie viel Arbeit dahintersteckt.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit und kaufen regelmäßig ganze Flotten an. In diesem Beitrag zeigen wir, warum sich ein Verkauf im Paket für Unternehmen meist lohnt, wann der Einzelverkauf mehr bringt und woran Sie einen guten Käufer erkennen.
+Wir bringen langjährige Erfahrung im Fahrzeughandel mit und kaufen regelmäßig ganze Flotten an. In diesem Beitrag zeigen wir, warum sich ein Verkauf im Paket für Unternehmen meist lohnt, wann der Einzelverkauf mehr bringt und woran Sie einen guten Käufer erkennen.
 
 ## Was ein Paketverkauf ist
 
@@ -69,7 +69,7 @@ Nicht jeder Händler kann eine ganze Flotte übernehmen. Achten Sie auf diese Pu
 
 ## Warum Unternehmen ihre Flotte an uns verkaufen
 
-- **Über 30 Jahre Erfahrung** im Handel mit Nutzfahrzeugen und ein Netzwerk von über 250 Partnern
+- **Langjährige Erfahrung** im Handel mit Nutzfahrzeugen und ein Netzwerk aus festen Partnern
 - **Gemischte Flotten:** Busse, LKW, Sattelzugmaschinen, Transporter sowie [Bau- und Kommunalfahrzeuge](bau-und-kommunalfahrzeuge-verkaufen) in einem Paket
 - **Wir kaufen selbst an:** ein Vertrag mit der ECS Exclusive Commerce Services GmbH für alle Fahrzeuge
 - **Gesamtangebot und Werte je Fahrzeug,** passend für Ihre interne Freigabe

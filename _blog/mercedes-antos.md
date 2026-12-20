@@ -14,7 +14,7 @@ stichworte: Mercedes Antos, Mercedes-Benz Antos, Antos LKW, Antos Verteiler, Ant
 ---
 Getränke für den Großmarkt, Baustoffe für den Fachhandel, Heizöl für die Wohngebiete, Wechselbrücken zwischen zwei Lagern: Diese Fahrten sind zu schwer für einen Atego und zu kurz für einen Fernverkehrs-LKW. Genau dafür hat Mercedes-Benz 2012 den Antos auf den Markt gebracht, nach eigenen Angaben den ersten schweren LKW, der von Anfang an für den Verteilerverkehr entwickelt wurde.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit, und der Antos gehört zu den LKW, die uns Speditionen und Händler regelmäßig anbieten. In diesem Beitrag erklären wir, was ihn ausmacht, wie Sie ihn von Atego und Actros unterscheiden und worauf es beim Verkauf ankommt.
+Wir bringen langjährige Erfahrung im Fahrzeughandel mit, und der Antos gehört zu den LKW, die uns Speditionen und Händler regelmäßig anbieten. In diesem Beitrag erklären wir, was ihn ausmacht, wie Sie ihn von Atego und Actros unterscheiden und worauf es beim Verkauf ankommt.
 
 ## Was ist der Antos?
 

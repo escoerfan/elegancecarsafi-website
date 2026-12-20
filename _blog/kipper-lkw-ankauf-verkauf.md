@@ -127,7 +127,7 @@ Gefragt sind gebrauchte Kipper trotzdem, im Inland wie im Ausland. Robuste Fahrg
 
 Wir kaufen Kipper aller Gewichtsklassen und Bauarten an, vom Dreiseitenkipper bis zum Abrollkipper, dazu Kippauflieger, Betonmischer, Betonpumpen und andere Baufahrzeuge. Unser Sitz liegt bei Hannover, angekauft wird in ganz Deutschland.
 
-- **Über 30 Jahre Erfahrung** im Fahrzeughandel und ein Netzwerk von über 250 Partnern
+- **Langjährige Erfahrung** im Fahrzeughandel und ein Netzwerk aus festen Partnern
 - **Wir kaufen selbst an:** Ihr Vertragspartner ist die ECS Exclusive Commerce Services GmbH
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung** an Ihrem Standort

@@ -95,6 +95,6 @@ Hannover ist für die Nutzfahrzeugbranche auch über die Verkehrslage hinaus ein
 
 ## Ihr Ansprechpartner bei Hannover
 
-Die ECS Exclusive Commerce Services GmbH aus der Region Hannover bringt über 30 Jahre Erfahrung im [Nutzfahrzeughandel](nutzfahrzeughandel) mit. Wir kaufen LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge an, vom einzelnen Fahrzeug bis zur ganzen Flotte, und [exportieren](export) Nutzfahrzeuge nach Europa, Asien und Afrika.
+Die ECS Exclusive Commerce Services GmbH aus der Region Hannover bringt langjährige Erfahrung im [Nutzfahrzeughandel](nutzfahrzeughandel) mit. Wir kaufen LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge an, vom einzelnen Fahrzeug bis zur ganzen Flotte, und [exportieren](export) Nutzfahrzeuge nach Europa, Asien und Afrika.
 
 Sie möchten ein Fahrzeug verkaufen oder kaufen? [Nehmen Sie Kontakt auf](kontakt), am einfachsten mit ein paar Fotos und den wichtigsten Daten. Das Angebot erhalten Sie in den meisten Fällen noch am selben Tag.

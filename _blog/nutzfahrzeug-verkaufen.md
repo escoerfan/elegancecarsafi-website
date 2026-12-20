@@ -134,7 +134,7 @@ Preise in Fahrzeugbörsen sind Wunschpreise. Bezahlt wird am Ende meist weniger,
 
 Wir kaufen LKW, Busse, Transporter, Bau- und Kommunalfahrzeuge an, vom einzelnen Fahrzeug bis zum ganzen Fuhrpark. Von unserem [Sitz bei Hannover](blog-standort-hannover) aus kaufen wir in ganz Deutschland, in Österreich, der Schweiz und Tschechien an.
 
-- **Über 30 Jahre Erfahrung** im Fahrzeughandel
+- **Langjährige Erfahrung** im Fahrzeughandel
 - **Ein Vertrag direkt mit uns:** Wir kaufen selbst an
 - **Angebot in den meisten Fällen noch am selben Tag,** wenn Daten und Fotos vorliegen
 - **Abholung durch unsere eigenen Fahrer**

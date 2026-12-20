@@ -14,7 +14,7 @@ stichworte: Mercedes Atego, Mercedes-Benz Atego, Atego Generationen, Atego Bauja
 ---
 Der Atego ist der LKW, den man jeden Tag sieht und selten bewusst wahrnimmt. Er bringt Getränke in die Gastronomie, Pakete in die Wohngebiete und Material auf die Baustelle. Er fährt als Möbelwagen, als Kühlkoffer, als Kipper im Bauhof oder als Feuerwehrfahrzeug. Mercedes-Benz baut ihn seit 1998, und kaum ein anderer leichter LKW ist in Deutschland so verbreitet.
 
-Wir bringen über 30 Jahre Erfahrung im Fahrzeughandel mit, und der Atego gehört zu den Fahrzeugen, die uns am häufigsten angeboten werden. In diesem Beitrag erklären wir, was die Zahlen auf der Tür bedeuten, wie Sie die Generation erkennen und was beim Verkauf zählt.
+Wir bringen langjährige Erfahrung im Fahrzeughandel mit, und der Atego gehört zu den Fahrzeugen, die uns am häufigsten angeboten werden. In diesem Beitrag erklären wir, was die Zahlen auf der Tür bedeuten, wie Sie die Generation erkennen und was beim Verkauf zählt.
 
 ## Was ist der Atego?
 
