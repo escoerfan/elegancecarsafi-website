@@ -210,7 +210,6 @@
   "Wie schnell bekomme ich ein Angebot?": "متى أحصل على عرض؟",
   "In den meisten Fällen noch am selben Tag. Wir entscheiden schnell und ohne langen Abstimmungsprozess.": "في معظم الحالات في اليوم نفسه. نتخذ القرار بسرعة ودون إجراءات موافقة طويلة.",
   "Gibt es Garantie auf die Fahrzeuge?": "هل يوجد ضمان على المركبات؟",
-  "Wir handeln gebrauchte Nutzfahrzeuge im gewerblichen B2B-Bereich. Eine gesetzliche Gewährleistung entfällt. Zustand und Mängel werden offen kommuniziert.": "نتاجر بالمركبات التجارية المستعملة في قطاع الأعمال (B2B). لا ينطبق الضمان القانوني. نُبلغ عن الحالة والعيوب بكل شفافية.",
   "Holt ihr Fahrzeuge auch ab?": "هل تستلمون المركبات بأنفسكم؟",
   "Welche Fahrzeugmarken handelt ihr?": "ما هي العلامات التجارية التي تتعاملون بها؟",
   "Alle gängigen Hersteller. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco und weitere.": "جميع الشركات المصنعة الشائعة: MAN وMercedes-Benz وSetra وNeoplan وVolvo وScania وIveco وغيرها.",
@@ -229,7 +228,6 @@
   "Handelsregister: HRB228497": "السجل التجاري: HRB228497",
   "Registergericht: Amtsgericht Hannover": "محكمة التسجيل: Amtsgericht Hannover (محكمة هانوفر الابتدائية)",
   "Umsatzsteuer-ID: DE452884436": "رقم ضريبة القيمة المضافة: DE452884436",
-  "E-Mail: kontakt[at]elegancecarsafi.com": "البريد الإلكتروني: kontakt[at]elegancecarsafi.com",
   "Verantwortlich für die folgenden Inhalte gemäß § 55 Abs. 2 RStV: Erfan Safi": "المسؤول عن المحتوى وفقًا للمادة 55 الفقرة 2 من RStV: Erfan Safi",
   "Hinweis auf EU-Streitschlichtung": "معلومات حول تسوية النزاعات في الاتحاد الأوروبي",
   "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:": "توفر المفوضية الأوروبية منصة لتسوية النزاعات عبر الإنترنت (ODR):",
@@ -405,7 +403,6 @@
   "Wo sehe ich Ihre aktuellen Fahrzeuge?": "أين أرى مركباتكم الحالية؟",
   "Unseren aktuellen Bestand finden Sie auf der Seite Fahrzeuge. Jedes Fahrzeug hat eine eigene Detailseite mit Bildern und Daten.": "تجدون مخزوننا الحالي على صفحة المركبات. ولكل مركبة صفحة تفاصيل خاصة بها مع الصور والبيانات.",
   "Sind die Preise netto oder brutto?": "هل الأسعار صافية أم شاملة الضريبة؟",
-  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "في المخزون ترون لكل مركبة معروضة بسعر السعر الصافي والسعر الإجمالي شاملًا ضريبة القيمة المضافة بنسبة 19 %.",
   "Weiterlesen": "اقرأ المزيد",
   "Ankauf nach Fahrzeugart": "الشراء حسب نوع المركبة",
   "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "بيع الأسطول: مركبات الشركة في صفقة واحدة | ECS Exclusive Commerce Services GmbH",
@@ -748,8 +745,6 @@
 
   /* ---- Phase 8: Impressum aktualisiert ---- */
   "Angaben gemäß § 5 DDG": "بيانات وفقًا للمادة 5 من قانون الوسائط الإلكترونية الألماني (DDG)",
-  "Geschäftsführer: M.Safi": "المدير العام: M.Safi",
-  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: ECS Exclusive Commerce Services GmbH, vertreten durch den Geschäftsführer M.Safi, Bünteweg 13, 30989 Gehrden": "المسؤول عن المحتوى التحريري (ولا سيما المدونة) وفقًا للمادة 18 الفقرة 2 من MStV: ECS Exclusive Commerce Services GmbH، ويمثلها المدير العام M.Safi، Bünteweg 13، 30989 Gehrden",
   "Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.": "بصفتنا مقدّم خدمة، نحن مسؤولون عن محتوانا الخاص على هذه الصفحات وفقًا للقوانين العامة بموجب المادة 7 الفقرة 1 من DDG. غير أننا وفقًا للمواد 8 إلى 10 من DDG غير ملزمين بمراقبة المعلومات المنقولة أو المخزنة الخاصة بأطراف ثالثة، أو بالبحث عن ظروف تشير إلى نشاط غير قانوني. ولا يمس ذلك الالتزامات بإزالة المعلومات أو حظر استخدامها وفقًا للقوانين العامة. إلا أن المسؤولية في هذا الشأن لا تقوم إلا من لحظة العلم بانتهاك قانوني محدد. وعند علمنا بمثل هذه الانتهاكات سنزيل هذا المحتوى فورًا.",
   "Verbraucherstreitbeilegung": "تسوية نزاعات المستهلكين",
   "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.": "لسنا مستعدين ولا ملزمين بالمشاركة في إجراءات تسوية النزاعات أمام هيئة تحكيم المستهلكين.",
@@ -812,8 +807,6 @@
 
   /* ---- Startseite: Bewertungen (mobile.de) ---- */
   "Bewertungen": "التقييمات",
-  "Das sagen unsere Käufer.": "ماذا يقول المشترون عنا.",
-  "Echte Bewertungen von Käufern auf mobile.de, unverändert übernommen.": "تقييمات حقيقية من مشترين على mobile.de، منقولة دون تعديل.",
   "Alle Bewertungen auf mobile.de": "جميع التقييمات على mobile.de",
   "mobile.de Nutzer": "مستخدم mobile.de",
   "mobile.de Bewertung": "تقييم على mobile.de",
@@ -1651,5 +1644,24 @@
   "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "تكفي قائمة بالطراز وتاريخ أول تسجيل وعدد الكيلومترات والموقع. نقيّم جميع الحافلات معًا، حتى إذا كنتم ستغلقون شركة الحافلات.",
 
   /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
-  "Wir kaufen an": "نشتري"
+  "Wir kaufen an": "نشتري",
+
+  /* ---- Recht (20.12.2026) ---- */
+  "Zur Echtheit: Die Bewertungen wurden auf mobile.de abgegeben. Wir prüfen nicht selbst, ob sie von Personen stammen, die bei uns gekauft haben. Nach Angaben von mobile.de werden Nutzer zur Bewertung eingeladen und Verfahren gegen Manipulation eingesetzt.": "حول صحة التقييمات: نُشرت التقييمات على mobile.de. نحن لا نتحقق بأنفسنا مما إذا كانت صادرة عن أشخاص اشتروا منا. وفقًا لـ mobile.de تتم دعوة المستخدمين إلى التقييم وتُستخدم أساليب لمكافحة التلاعب.",
+  "Unsere Bewertungen auf mobile.de.": "تقييماتنا على mobile.de.",
+  "Ein Auszug aus unseren Händlerbewertungen, im Wortlaut übernommen.": "مختارات من تقييماتنا كتاجر، منقولة حرفيًا.",
+  "Marken- und Herstellernamen gehören den jeweiligen Inhabern. Wir nennen sie nur, um Fahrzeuge zu beschreiben. Wir sind ein unabhängiger Händler und kein Vertragspartner der Hersteller.": "أسماء العلامات التجارية والشركات المصنعة ملك لأصحابها. نذكرها فقط لوصف المركبات. نحن تاجر مستقل ولسنا شريكًا تعاقديًا للشركات المصنعة.",
+  "Markenhinweis": "ملاحظة بشأن العلامات التجارية",
+  "Geschäftsführer: Martin Safi": "المدير العام: Martin Safi",
+  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden": "المسؤول عن المحتوى التحريري (ولا سيما المدونة) وفقًا للمادة 18 الفقرة 2 من MStV: Erfan Safi، Bünteweg 13، 30989 Gehrden",
+  "E-Mail:": "البريد الإلكتروني:",
+
+  /* ---- Recht Export (20.12.2026) ---- */
+  "Verkauf nur an Gewerbetreibende und Exportkunden.": "البيع للتجار والشركات وعملاء التصدير فقط.",
+  "Eine Garantie geben wir nicht. Die Haftung für Mängel regelt der Kaufvertrag, bei Privatkunden im Export im Rahmen der gesetzlichen Mindestrechte. Zustand und Mängel werden offen kommuniziert.": "لا نقدم ضمانًا. يحدد عقد الشراء المسؤولية عن العيوب، وللأفراد المشترين للتصدير في حدود الحقوق الدنيا التي يكفلها القانون. نُبلغ عن الحالة والعيوب بكل شفافية.",
+  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Gesamtpreis inklusive 19 % Mehrwertsteuer und darunter den Nettopreis.": "في المخزون ترون لكل مركبة معروضة بسعر السعر الإجمالي شاملًا ضريبة القيمة المضافة بنسبة 19 %، وتحته السعر الصافي.",
+  "Netto: {a}": "صافي (بدون ضريبة): {a}",
+
+  /* ---- Recht FAQ (20.12.2026) ---- */
+  "An wen verkaufen Sie Fahrzeuge?": "لمن تبيعون المركبات؟"
 };

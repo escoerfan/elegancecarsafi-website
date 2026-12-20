@@ -210,7 +210,6 @@
   "Wie schnell bekomme ich ein Angebot?": "Як швидко я отримаю пропозицію?",
   "In den meisten Fällen noch am selben Tag. Wir entscheiden schnell und ohne langen Abstimmungsprozess.": "У більшості випадків того ж дня. Ми ухвалюємо рішення швидко, без довгих погоджень.",
   "Gibt es Garantie auf die Fahrzeuge?": "Чи є гарантія на техніку?",
-  "Wir handeln gebrauchte Nutzfahrzeuge im gewerblichen B2B-Bereich. Eine gesetzliche Gewährleistung entfällt. Zustand und Mängel werden offen kommuniziert.": "Ми торгуємо вживаним комерційним транспортом у сегменті B2B. Встановлена законом гарантія не надається. Про стан і дефекти ми повідомляємо відкрито.",
   "Holt ihr Fahrzeuge auch ab?": "Ви самі забираєте техніку?",
   "Welche Fahrzeugmarken handelt ihr?": "Якими марками ви торгуєте?",
   "Alle gängigen Hersteller. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco und weitere.": "Усіма поширеними виробниками. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco та іншими.",
@@ -229,7 +228,6 @@
   "Handelsregister: HRB228497": "Торговий реєстр: HRB228497",
   "Registergericht: Amtsgericht Hannover": "Реєстраційний суд: Amtsgericht Hannover (дільничний суд Ганновера)",
   "Umsatzsteuer-ID: DE452884436": "Ідентифікаційний номер платника ПДВ: DE452884436",
-  "E-Mail: kontakt[at]elegancecarsafi.com": "E-mail: kontakt[at]elegancecarsafi.com",
   "Verantwortlich für die folgenden Inhalte gemäß § 55 Abs. 2 RStV: Erfan Safi": "Відповідальний за зміст згідно з § 55 абз. 2 RStV: Erfan Safi",
   "Hinweis auf EU-Streitschlichtung": "Інформація про врегулювання спорів у ЄС",
   "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:": "Європейська комісія надає платформу для онлайн-врегулювання спорів (ODR):",
@@ -405,7 +403,6 @@
   "Wo sehe ich Ihre aktuellen Fahrzeuge?": "Де переглянути вашу поточну техніку?",
   "Unseren aktuellen Bestand finden Sie auf der Seite Fahrzeuge. Jedes Fahrzeug hat eine eigene Detailseite mit Bildern und Daten.": "Наша актуальна наявність – на сторінці «Техніка». Кожна машина має власну сторінку з фотографіями та даними.",
   "Sind die Preise netto oder brutto?": "Ціни вказано без ПДВ чи з ПДВ?",
-  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "У розділі наявності для кожної машини з вказаною ціною ви бачите ціну нетто та ціну брутто з урахуванням 19 % ПДВ.",
   "Weiterlesen": "Читати далі",
   "Ankauf nach Fahrzeugart": "Викуп за видами техніки",
   "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "Продати автопарк: службова техніка пакетом | ECS Exclusive Commerce Services GmbH",
@@ -748,8 +745,6 @@
 
   /* ---- Phase 8: Impressum aktualisiert ---- */
   "Angaben gemäß § 5 DDG": "Відомості згідно з § 5 DDG (Закон Німеччини про цифрові послуги)",
-  "Geschäftsführer: M.Safi": "Генеральний директор: M.Safi",
-  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: ECS Exclusive Commerce Services GmbH, vertreten durch den Geschäftsführer M.Safi, Bünteweg 13, 30989 Gehrden": "Відповідальний за редакційний зміст (зокрема блог) згідно з § 18 абз. 2 MStV: ECS Exclusive Commerce Services GmbH в особі генерального директора M.Safi, Bünteweg 13, 30989 Gehrden",
   "Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.": "Як постачальник послуг ми несемо відповідальність за власний контент на цих сторінках відповідно до загального законодавства згідно з § 7 абз. 1 DDG. Однак згідно з §§ 8–10 DDG ми як постачальник послуг не зобов’язані контролювати передану або збережену інформацію третіх осіб чи з’ясовувати обставини, що вказують на протиправну діяльність. Обов’язки щодо видалення або блокування інформації згідно із загальним законодавством залишаються чинними. Однак відповідальність у цьому відношенні можлива лише з моменту, коли нам стало відомо про конкретне порушення закону. Щойно нам стане відомо про такі порушення, ми негайно видалимо відповідний контент.",
   "Verbraucherstreitbeilegung": "Врегулювання споживчих спорів",
   "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.": "Ми не готові й не зобов’язані брати участь у процедурах врегулювання спорів у споживчій арбітражній комісії.",
@@ -812,8 +807,6 @@
 
   /* ---- Startseite: Bewertungen (mobile.de) ---- */
   "Bewertungen": "Відгуки",
-  "Das sagen unsere Käufer.": "Що кажуть наші покупці.",
-  "Echte Bewertungen von Käufern auf mobile.de, unverändert übernommen.": "Справжні відгуки покупців з mobile.de, без змін.",
   "Alle Bewertungen auf mobile.de": "Усі відгуки на mobile.de",
   "mobile.de Nutzer": "Користувач mobile.de",
   "mobile.de Bewertung": "Відгук на mobile.de",
@@ -1651,5 +1644,24 @@
   "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Достатньо списку з моделлю, першою реєстрацією, пробігом і місцезнаходженням. Ми оцінюємо всі автобуси разом, навіть якщо ви закриваєте автобусну компанію.",
 
   /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
-  "Wir kaufen an": "Ми купуємо"
+  "Wir kaufen an": "Ми купуємо",
+
+  /* ---- Recht (20.12.2026) ---- */
+  "Zur Echtheit: Die Bewertungen wurden auf mobile.de abgegeben. Wir prüfen nicht selbst, ob sie von Personen stammen, die bei uns gekauft haben. Nach Angaben von mobile.de werden Nutzer zur Bewertung eingeladen und Verfahren gegen Manipulation eingesetzt.": "Щодо справжності: відгуки залишено на mobile.de. Ми самі не перевіряємо, чи їх написали люди, які купували в нас. За даними mobile.de, користувачів запрошують залишити відгук і застосовують методи проти маніпуляцій.",
+  "Unsere Bewertungen auf mobile.de.": "Наші відгуки на mobile.de.",
+  "Ein Auszug aus unseren Händlerbewertungen, im Wortlaut übernommen.": "Вибрані відгуки про нас як продавця, наведені дослівно.",
+  "Marken- und Herstellernamen gehören den jeweiligen Inhabern. Wir nennen sie nur, um Fahrzeuge zu beschreiben. Wir sind ein unabhängiger Händler und kein Vertragspartner der Hersteller.": "Назви марок і виробників належать їхнім власникам. Ми згадуємо їх лише для опису транспортних засобів. Ми незалежний продавець і не є договірним партнером виробників.",
+  "Markenhinweis": "Примітка щодо торгових марок",
+  "Geschäftsführer: Martin Safi": "Генеральний директор: Martin Safi",
+  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden": "Відповідальний за редакційний зміст (зокрема блог) згідно з § 18 абз. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden",
+  "E-Mail:": "Ел. пошта:",
+
+  /* ---- Recht Export (20.12.2026) ---- */
+  "Verkauf nur an Gewerbetreibende und Exportkunden.": "Продаж лише підприємцям і клієнтам на експорт.",
+  "Eine Garantie geben wir nicht. Die Haftung für Mängel regelt der Kaufvertrag, bei Privatkunden im Export im Rahmen der gesetzlichen Mindestrechte. Zustand und Mängel werden offen kommuniziert.": "Гарантії ми не надаємо. Відповідальність за недоліки регулює договір купівлі-продажу, для приватних покупців на експорт — у межах мінімальних прав, передбачених законом. Про стан і дефекти ми повідомляємо відкрито.",
+  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Gesamtpreis inklusive 19 % Mehrwertsteuer und darunter den Nettopreis.": "У розділі наявності для кожної машини з вказаною ціною ви бачите загальну ціну з урахуванням 19 % ПДВ, а під нею ціну без ПДВ.",
+  "Netto: {a}": "Без ПДВ: {a}",
+
+  /* ---- Recht FAQ (20.12.2026) ---- */
+  "An wen verkaufen Sie Fahrzeuge?": "Кому ви продаєте техніку?"
 };

@@ -36,9 +36,9 @@ canvases.forEach((canvas) => {
 });
 
 async function initEcsExportGlobe(canvas) {
-  const THREE = await import(
-    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"
-  );
+  /* three.js r160 (MIT) liegt lokal, damit keine IP-Adresse an ein CDN geht.
+     Der Pfad gilt relativ zu dieser Datei (js/). */
+  const THREE = await import("./vendor/three-0.160.0.module.min.js");
 
   const renderer = new THREE.WebGLRenderer({
     canvas,

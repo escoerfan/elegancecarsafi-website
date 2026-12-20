@@ -397,7 +397,9 @@ details summary::-webkit-details-marker { display: none; }
 .brands__lead { max-width: 640px; margin: 0 auto 36px; }
 .brands__cta { display: flex; justify-content: center; margin-bottom: 110px; }
 
-/* Endlos laufendes Logo-Band – weißer Streifen, Logos in Originalfarben */
+/* Endlos laufendes Marken-Band – weißer Streifen. Nur reine Schriftzüge der Hersteller als Bild
+   (Scania, IVECO, Mercedes-Benz, DAF, Ford, Volvo, Setra), keine Embleme/Bildmarken (Stern, Greif, VW-Zeichen):
+   Markenrecht, BGH I ZR 33/10. MAN und Volkswagen haben keinen reinen Schriftzug → Name als Text */
 .marquee {
   position: relative;
   overflow: hidden;
@@ -419,13 +421,20 @@ details summary::-webkit-details-marker { display: none; }
   padding-right: 96px;
 }
 .marquee__group picture { display: flex; }
-/* Logos ohne Leerrand; --h (px) je Logo im HTML: runde Embleme höher,
-   breite Schriftzüge flacher, damit alle gleich schwer wirken */
+/* Logos ohne Leerrand; --h (px) je Logo im HTML */
 .marquee__group img {
   display: block;
   height: calc(var(--h, 44) * 1px * var(--logo-scale));
   width: auto;
   max-width: none;
+}
+.marquee__name {
+  font-size: calc(34px * var(--logo-scale));
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  color: var(--ink);
 }
 @keyframes marquee {
   from { transform: translateX(0); }
@@ -941,6 +950,7 @@ html[dir="rtl"] .mk-plate { direction: ltr; }
 }
 .reviews__head .h2 { margin: 0; }
 .reviews__side { display: grid; gap: 22px; justify-items: start; max-width: 460px; }
+.reviews__note { margin: 0; font-size: 15px; line-height: 1.55; opacity: 0.92; }
 
 .reviews__marquee {
   overflow-x: auto;

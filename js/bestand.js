@@ -211,12 +211,14 @@
     var net = netApi ? netApi : (PREIS_IST_NETTO ? n : n / (1 + MWST));
     var gross = PREIS_IST_NETTO ? n * (1 + MWST) : n;
 
+    /* Gesamtpreis (brutto) groß, Netto klein darunter: § 3 Abs. 3 PAngV,
+       weil wir im Export auch an Privatpersonen verkaufen */
     return {
-      text: euro(net),
-      label: 'Netto',
-      gross: 'Brutto: ' + euro(gross),
+      text: euro(gross),
+      label: 'Brutto',
+      gross: 'Netto: ' + euro(net),
       onRequest: false,
-      value: net
+      value: gross
     };
   }
 
@@ -745,7 +747,7 @@
   }
 
   /* Sortierung: „standard“ = Reihenfolge aus bestand.json.
-     Preis nach der groß angezeigten Zahl (netto bzw. brutto), „Preis auf Anfrage“ immer am Ende.
+     Preis nach dem groß angezeigten Gesamtpreis (brutto), „Preis auf Anfrage“ immer am Ende.
      Inserierungsdatum aus v.listed; fehlt es, gilt die Reihenfolge aus bestand.json. */
   function sortList(list) {
     if (_sort === 'standard') return list;

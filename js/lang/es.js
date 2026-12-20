@@ -210,7 +210,6 @@
   "Wie schnell bekomme ich ein Angebot?": "¿Con qué rapidez recibo una oferta?",
   "In den meisten Fällen noch am selben Tag. Wir entscheiden schnell und ohne langen Abstimmungsprozess.": "En la mayoría de los casos, el mismo día. Decidimos rápido y sin largos procesos de aprobación.",
   "Gibt es Garantie auf die Fahrzeuge?": "¿Tienen garantía los vehículos?",
-  "Wir handeln gebrauchte Nutzfahrzeuge im gewerblichen B2B-Bereich. Eine gesetzliche Gewährleistung entfällt. Zustand und Mängel werden offen kommuniziert.": "Comercializamos vehículos industriales usados en el ámbito B2B. No se aplica la garantía legal. El estado y los defectos se comunican con total transparencia.",
   "Holt ihr Fahrzeuge auch ab?": "¿Recogen también los vehículos?",
   "Welche Fahrzeugmarken handelt ihr?": "¿Con qué marcas trabajan?",
   "Alle gängigen Hersteller. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco und weitere.": "Con todos los fabricantes habituales. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco y otros.",
@@ -229,7 +228,6 @@
   "Handelsregister: HRB228497": "Registro mercantil: HRB228497",
   "Registergericht: Amtsgericht Hannover": "Tribunal de registro: Amtsgericht Hannover (Juzgado de Hannover)",
   "Umsatzsteuer-ID: DE452884436": "NIF-IVA: DE452884436",
-  "E-Mail: kontakt[at]elegancecarsafi.com": "Correo electrónico: kontakt[at]elegancecarsafi.com",
   "Verantwortlich für die folgenden Inhalte gemäß § 55 Abs. 2 RStV: Erfan Safi": "Responsable de los contenidos conforme al § 55, apdo. 2 RStV: Erfan Safi",
   "Hinweis auf EU-Streitschlichtung": "Información sobre resolución de litigios en la UE",
   "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:": "La Comisión Europea ofrece una plataforma de resolución de litigios en línea (ODR):",
@@ -405,7 +403,6 @@
   "Wo sehe ich Ihre aktuellen Fahrzeuge?": "¿Dónde veo sus vehículos actuales?",
   "Unseren aktuellen Bestand finden Sie auf der Seite Fahrzeuge. Jedes Fahrzeug hat eine eigene Detailseite mit Bildern und Daten.": "Nuestro stock actual está en la página Vehículos. Cada vehículo tiene su propia página de detalle con fotos y datos.",
   "Sind die Preise netto oder brutto?": "¿Los precios son netos o brutos?",
-  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "En nuestro stock verá para cada vehículo con precio indicado el precio neto y el precio bruto con el 19 % de IVA incluido.",
   "Weiterlesen": "Seguir leyendo",
   "Ankauf nach Fahrzeugart": "Compra por tipo de vehículo",
   "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "Vender su flota: vehículos de empresa en lote | ECS Exclusive Commerce Services GmbH",
@@ -748,8 +745,6 @@
 
   /* ---- Phase 8: Impressum aktualisiert ---- */
   "Angaben gemäß § 5 DDG": "Información conforme al § 5 DDG (Ley alemana de servicios digitales)",
-  "Geschäftsführer: M.Safi": "Gerente: M.Safi",
-  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: ECS Exclusive Commerce Services GmbH, vertreten durch den Geschäftsführer M.Safi, Bünteweg 13, 30989 Gehrden": "Responsable de los contenidos editoriales (en particular el blog) conforme al § 18, apdo. 2 MStV: ECS Exclusive Commerce Services GmbH, representada por el gerente M.Safi, Bünteweg 13, 30989 Gehrden",
   "Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.": "Como proveedores de servicios, somos responsables de los contenidos propios de estas páginas conforme a la legislación general, según el § 7, apdo. 1 DDG. No obstante, según los §§ 8 a 10 DDG, no estamos obligados a supervisar la información de terceros transmitida o almacenada ni a investigar circunstancias que indiquen una actividad ilícita. Las obligaciones de eliminar o bloquear el uso de información conforme a la legislación general no se ven afectadas. Sin embargo, dicha responsabilidad solo es posible a partir del momento en que se tenga conocimiento de una infracción concreta. En cuanto tengamos conocimiento de tales infracciones, eliminaremos estos contenidos de inmediato.",
   "Verbraucherstreitbeilegung": "Resolución de litigios de consumo",
   "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.": "No estamos dispuestos ni obligados a participar en procedimientos de resolución de litigios ante una junta arbitral de consumo.",
@@ -812,8 +807,6 @@
 
   /* ---- Startseite: Bewertungen (mobile.de) ---- */
   "Bewertungen": "Opiniones",
-  "Das sagen unsere Käufer.": "Lo que dicen nuestros compradores.",
-  "Echte Bewertungen von Käufern auf mobile.de, unverändert übernommen.": "Opiniones reales de compradores en mobile.de, sin modificar.",
   "Alle Bewertungen auf mobile.de": "Todas las opiniones en mobile.de",
   "mobile.de Nutzer": "Usuario de mobile.de",
   "mobile.de Bewertung": "Opinión de mobile.de",
@@ -1651,5 +1644,24 @@
   "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "Basta una lista con modelo, primera matriculación, kilometraje y ubicación. Valoramos todos los autobuses en conjunto, también si cierra su empresa de autobuses.",
 
   /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
-  "Wir kaufen an": "Compramos"
+  "Wir kaufen an": "Compramos",
+
+  /* ---- Recht (20.12.2026) ---- */
+  "Zur Echtheit: Die Bewertungen wurden auf mobile.de abgegeben. Wir prüfen nicht selbst, ob sie von Personen stammen, die bei uns gekauft haben. Nach Angaben von mobile.de werden Nutzer zur Bewertung eingeladen und Verfahren gegen Manipulation eingesetzt.": "Sobre la autenticidad: las opiniones se publicaron en mobile.de. Nosotros no comprobamos si proceden de personas que nos han comprado. Según mobile.de, se invita a los usuarios a opinar y se aplican métodos contra la manipulación.",
+  "Unsere Bewertungen auf mobile.de.": "Nuestras opiniones en mobile.de.",
+  "Ein Auszug aus unseren Händlerbewertungen, im Wortlaut übernommen.": "Una selección de nuestras opiniones como concesionario, reproducidas literalmente.",
+  "Marken- und Herstellernamen gehören den jeweiligen Inhabern. Wir nennen sie nur, um Fahrzeuge zu beschreiben. Wir sind ein unabhängiger Händler und kein Vertragspartner der Hersteller.": "Los nombres de marcas y fabricantes pertenecen a sus respectivos titulares. Solo los mencionamos para describir los vehículos. Somos un comerciante independiente y no somos socio contractual de los fabricantes.",
+  "Markenhinweis": "Aviso sobre marcas",
+  "Geschäftsführer: Martin Safi": "Gerente: Martin Safi",
+  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden": "Responsable de los contenidos editoriales (en particular el blog) conforme al § 18, apdo. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden",
+  "E-Mail:": "Correo electrónico:",
+
+  /* ---- Recht Export (20.12.2026) ---- */
+  "Verkauf nur an Gewerbetreibende und Exportkunden.": "Venta solo a empresas y profesionales y a clientes de exportación.",
+  "Eine Garantie geben wir nicht. Die Haftung für Mängel regelt der Kaufvertrag, bei Privatkunden im Export im Rahmen der gesetzlichen Mindestrechte. Zustand und Mängel werden offen kommuniziert.": "No ofrecemos garantía. La responsabilidad por defectos se rige por el contrato de compraventa; para particulares en exportación, dentro de los derechos mínimos legales. El estado y los defectos se comunican con total transparencia.",
+  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Gesamtpreis inklusive 19 % Mehrwertsteuer und darunter den Nettopreis.": "En nuestro stock verá para cada vehículo con precio indicado el precio total con el 19 % de IVA incluido y, debajo, el precio neto.",
+  "Netto: {a}": "Neto: {a}",
+
+  /* ---- Recht FAQ (20.12.2026) ---- */
+  "An wen verkaufen Sie Fahrzeuge?": "¿A quién venden vehículos?"
 };

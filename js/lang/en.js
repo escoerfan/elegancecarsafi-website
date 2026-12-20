@@ -224,7 +224,6 @@
   "Wie schnell bekomme ich ein Angebot?": "How quickly will I get an offer?",
   "In den meisten Fällen noch am selben Tag. Wir entscheiden schnell und ohne langen Abstimmungsprozess.": "In most cases on the same day. We decide quickly, without a lengthy approval process.",
   "Gibt es Garantie auf die Fahrzeuge?": "Is there a warranty on the vehicles?",
-  "Wir handeln gebrauchte Nutzfahrzeuge im gewerblichen B2B-Bereich. Eine gesetzliche Gewährleistung entfällt. Zustand und Mängel werden offen kommuniziert.": "We trade used commercial vehicles in the B2B sector. There is no statutory warranty. Condition and defects are communicated openly.",
   "Holt ihr Fahrzeuge auch ab?": "Do you also collect vehicles?",
   "Welche Fahrzeugmarken handelt ihr?": "Which vehicle brands do you trade?",
   "Alle gängigen Hersteller. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco und weitere.": "All common manufacturers. MAN, Mercedes-Benz, Setra, Neoplan, Volvo, Scania, Iveco and more.",
@@ -245,7 +244,6 @@
   "Handelsregister: HRB228497": "Commercial register: HRB228497",
   "Registergericht: Amtsgericht Hannover": "Registry court: Amtsgericht Hannover (Hanover Local Court)",
   "Umsatzsteuer-ID: DE452884436": "VAT ID: DE452884436",
-  "E-Mail: kontakt[at]elegancecarsafi.com": "Email: kontakt[at]elegancecarsafi.com",
   "Verantwortlich für die folgenden Inhalte gemäß § 55 Abs. 2 RStV: Erfan Safi": "Responsible for the following content pursuant to § 55 (2) RStV: Erfan Safi",
   "Hinweis auf EU-Streitschlichtung": "Notice on EU dispute resolution",
   "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:": "The European Commission provides a platform for online dispute resolution (ODR):",
@@ -421,7 +419,6 @@
   "Wo sehe ich Ihre aktuellen Fahrzeuge?": "Where can I see your current vehicles?",
   "Unseren aktuellen Bestand finden Sie auf der Seite Fahrzeuge. Jedes Fahrzeug hat eine eigene Detailseite mit Bildern und Daten.": "You will find our current stock on the Vehicles page. Each vehicle has its own detail page with photos and data.",
   "Sind die Preise netto oder brutto?": "Are the prices net or gross?",
-  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Nettopreis und den Bruttopreis inklusive 19 % Mehrwertsteuer.": "In our stock you will see the net price and the gross price including 19 % VAT for every vehicle with a price.",
   "Weiterlesen": "Read more",
   "Ankauf nach Fahrzeugart": "Selling by vehicle type",
   "Fuhrpark verkaufen: Firmenfahrzeuge im Paket | ECS Exclusive Commerce Services GmbH": "Sell your fleet: company vehicles as a package | ECS Exclusive Commerce Services GmbH",
@@ -764,8 +761,6 @@
 
   /* ---- Phase 8: Impressum aktualisiert ---- */
   "Angaben gemäß § 5 DDG": "Information pursuant to § 5 DDG (German Digital Services Act)",
-  "Geschäftsführer: M.Safi": "Managing director: M.Safi",
-  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: ECS Exclusive Commerce Services GmbH, vertreten durch den Geschäftsführer M.Safi, Bünteweg 13, 30989 Gehrden": "Responsible for editorial content (in particular the blog) pursuant to § 18 (2) MStV: ECS Exclusive Commerce Services GmbH, represented by the managing director M.Safi, Bünteweg 13, 30989 Gehrden",
   "Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.": "As a service provider, we are responsible for our own content on these pages in accordance with general law pursuant to § 7 (1) DDG. According to §§ 8 to 10 DDG, however, we are not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity. Obligations to remove or block the use of information under general law remain unaffected. However, liability in this regard is only possible from the time we become aware of a specific legal violation. As soon as we become aware of such violations, we will remove this content immediately.",
   "Verbraucherstreitbeilegung": "Consumer dispute resolution",
   "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.": "We are neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board.",
@@ -828,8 +823,6 @@
 
   /* ---- Startseite: Bewertungen (mobile.de) ---- */
   "Bewertungen": "Reviews",
-  "Das sagen unsere Käufer.": "What our buyers say.",
-  "Echte Bewertungen von Käufern auf mobile.de, unverändert übernommen.": "Genuine reviews from buyers on mobile.de, published unchanged.",
   "Alle Bewertungen auf mobile.de": "All reviews on mobile.de",
   "mobile.de Nutzer": "mobile.de user",
   "mobile.de Bewertung": "mobile.de review",
@@ -1667,5 +1660,24 @@
   "Eine Liste mit Modell, Erstzulassung, Kilometerstand und Standort genügt. Wir bewerten alle Omnibusse gemeinsam, auch wenn Sie Ihr Busunternehmen aufgeben.": "A list with model, first registration, mileage and location is enough. We value all buses together, even if you are closing your bus company.",
 
   /* ---- Ankauf-Links im Kasten (20.12.2026) ---- */
-  "Wir kaufen an": "We buy"
+  "Wir kaufen an": "We buy",
+
+  /* ---- Recht (20.12.2026) ---- */
+  "Zur Echtheit: Die Bewertungen wurden auf mobile.de abgegeben. Wir prüfen nicht selbst, ob sie von Personen stammen, die bei uns gekauft haben. Nach Angaben von mobile.de werden Nutzer zur Bewertung eingeladen und Verfahren gegen Manipulation eingesetzt.": "On authenticity: the reviews were submitted on mobile.de. We do not check ourselves whether they come from people who bought from us. According to mobile.de, users are invited to leave a review and methods against manipulation are used.",
+  "Unsere Bewertungen auf mobile.de.": "Our reviews on mobile.de.",
+  "Ein Auszug aus unseren Händlerbewertungen, im Wortlaut übernommen.": "A selection of our dealer reviews, reproduced verbatim.",
+  "Marken- und Herstellernamen gehören den jeweiligen Inhabern. Wir nennen sie nur, um Fahrzeuge zu beschreiben. Wir sind ein unabhängiger Händler und kein Vertragspartner der Hersteller.": "Brand and manufacturer names belong to their respective owners. We use them only to describe vehicles. We are an independent dealer and not a contractual partner of the manufacturers.",
+  "Markenhinweis": "Trademark notice",
+  "Geschäftsführer: Martin Safi": "Managing director: Martin Safi",
+  "Verantwortlich für die redaktionellen Inhalte (insbesondere den Blog) gemäß § 18 Abs. 2 MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden": "Responsible for editorial content (in particular the blog) pursuant to § 18 (2) MStV: Erfan Safi, Bünteweg 13, 30989 Gehrden",
+  "E-Mail:": "Email:",
+
+  /* ---- Recht Export (20.12.2026) ---- */
+  "Verkauf nur an Gewerbetreibende und Exportkunden.": "Sales to commercial customers and export customers only.",
+  "Eine Garantie geben wir nicht. Die Haftung für Mängel regelt der Kaufvertrag, bei Privatkunden im Export im Rahmen der gesetzlichen Mindestrechte. Zustand und Mängel werden offen kommuniziert.": "We do not provide a warranty. Liability for defects is governed by the purchase contract, for private export customers within the statutory minimum rights. Condition and defects are communicated openly.",
+  "Im Bestand sehen Sie bei jedem Fahrzeug mit Preisangabe den Gesamtpreis inklusive 19 % Mehrwertsteuer und darunter den Nettopreis.": "In our stock you will see the total price including 19 % VAT for every vehicle with a price, with the net price below it.",
+  "Netto: {a}": "Net: {a}",
+
+  /* ---- Recht FAQ (20.12.2026) ---- */
+  "An wen verkaufen Sie Fahrzeuge?": "Who do you sell vehicles to?"
 };
