@@ -1670,5 +1670,21 @@
 
   /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
   "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "بيع حافلة نهاية 2026: عرض كبير وأسعار متراجعة | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "حافلة سياحية سكانيا حمراء من الأمام بزاوية مائلة في ساحة مرصوفة، حافلة مستعملة معروضة للبيع في ديسمبر 2026"
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "حافلة سياحية سكانيا حمراء من الأمام بزاوية مائلة في ساحة مرصوفة، حافلة مستعملة معروضة للبيع في ديسمبر 2026",
+
+  /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
+  "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "نشتري الشاحنات: بِع شاحنتك المستعملة | ECS Exclusive Commerce Services GmbH",
+  "Wir suchen / kaufen": "نبحث / نشتري",
+  "Alle Gesuche": "جميع طلبات الشراء",
+  "Sie möchten einen gebrauchten LKW verkaufen? Diese Fahrzeuge kaufen wir laufend von Unternehmen an. Schicken Sie uns Daten und Fotos.": "هل ترغب في بيع شاحنة مستعملة؟ نشتري هذه المركبات من الشركات بشكل مستمر. أرسل إلينا البيانات والصور.",
+  "Schwarze Mercedes-Benz Actros MP3 Sattelzugmaschine schräg von vorne, gesucht im Ankauf von Actros MP1, MP2 und MP3": "رأس قاطرة مرسيدس بنز أكتروس MP3 أسود من الأمام بزاوية، مطلوب لشراء أكتروس MP1 وMP2 وMP3",
+  "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau schräg von vorne, gesucht im Antos Ankauf von Unternehmen": "شاحنة مرسيدس بنز أنتوس 1836 زرقاء بصندوق ذي ستائر من الأمام بزاوية، مطلوبة لشراء شاحنات أنتوس من الشركات",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel schräg von vorne, gesucht im Volvo SZM Ankauf": "رأس قاطرة فولفو FH 4x2 أبيض بمقصورة عالية وقضيب مصابيح من الأمام بزاوية، مطلوب لشراء رؤوس قاطرات فولفو",
+  "Roter Mercedes-Benz Actros Betonmischer mit rot-weißer Mischtrommel schräg von vorne, gesucht im Ankauf von Fahrmischern": "خلاطة خرسانة مرسيدس بنز أكتروس حمراء بأسطوانة حمراء وبيضاء من الأمام بزاوية، مطلوبة لشراء شاحنات خلط الخرسانة",
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und aufgestelltem Hakenarm schräg von vorne, gesucht im MAN LKW Ankauf": "شاحنة MAN TGS 33.440 زرقاء بخطاف رفع الحاويات وثلاثة محاور وذراع مرفوعة من الأمام بزاوية، مطلوبة لشراء شاحنات MAN",
+  "Alten Mercedes LKW verkaufen: Actros MP1 bis MP3 Ankauf | ECS Exclusive Commerce Services GmbH": "بيع شاحنة مرسيدس قديمة: نشتري أكتروس MP1 إلى MP3 | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "بيع شاحنة مرسيدس أنتوس: نشتري من الشركات | ECS Exclusive Commerce Services GmbH",
+  "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "بيع رأس قاطرة فولفو: نشتري FH وFM | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "بيع خلاطة خرسانة: نشتري شاحنات الخلط المستعملة | ECS Exclusive Commerce Services GmbH",
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "بيع شاحنة MAN: نشتري شاحنات MAN بخطاف | ECS Exclusive Commerce Services GmbH"
 };

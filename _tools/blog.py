@@ -13,9 +13,10 @@ Je Beitrag:
   (Original liegt in assets/img/, benötigt Pillow wie _tools/bilder.py)
 - og:type article + article:published_time -> schema.py macht daraus BlogPosting
 
-Zwei Übersichten (Menü Blog > Aktuelles | Beiträge), Karten jeweils zwischen
+Drei Übersichten (Menü Blog > Aktuelles | Wir suchen / kaufen | Beiträge), Karten jeweils zwischen
 <!-- blog:start --> und <!-- blog:end -->, neueste zuerst:
 - aktuelles.html: Beiträge mit „kategorie: Aktuelles“ (Nachrichten, z. B. Stau an der Grenze)
+- wir-kaufen.html: Ankaufgesuche mit „kategorie: Wir suchen / kaufen“ (seit 21.12.2026)
 - blog.html: alle anderen Beiträge (Wissen, Ankauf …); ohne Beiträge steht dort
   der Hinweis „Die ersten Beiträge sind in Arbeit“.
 Die URL eines Beitrags bleibt immer blog-<name>, egal in welcher Übersicht er steht.
@@ -36,6 +37,10 @@ MARK = '<!-- erzeugt von _tools/blog.py – nicht von Hand bearbeiten, Quelle: _
 START, END = '<!-- blog:start -->', '<!-- blog:end -->'
 WIDTHS = [720, 960, 1600]   # 720 für Handys/schmale Spalten (22.11.2026)
 AKTUELL = 'Aktuelles'          # Kategorie, die auf aktuelles.html statt auf blog.html erscheint
+GESUCH = 'Wir suchen / kaufen'   # Kategorie, die auf wir-kaufen.html erscheint
+# Kategorie -> (Seite, Name im Menü, Linktext unter dem Beitrag); alles andere steht auf blog.html
+EIGENE = {AKTUELL.lower(): ('aktuelles', AKTUELL, 'Alle Neuigkeiten'),
+          GESUCH.lower(): ('wir-kaufen', GESUCH, 'Alle Gesuche')}
 MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August',
           'September', 'Oktober', 'November', 'Dezember']
 
@@ -92,13 +97,9 @@ def read_post(path):
     return meta
 
 
-def is_news(p):
-    return p.get('kategorie', '').strip().lower() == AKTUELL.lower()
-
-
 def listing(p):
-    """(Seite, Name im Menü) der Übersicht, in der der Beitrag steht"""
-    return ('aktuelles', AKTUELL) if is_news(p) else ('blog', 'Blog')
+    """(Seite, Name im Menü, Linktext) der Übersicht, in der der Beitrag steht"""
+    return EIGENE.get(p.get('kategorie', '').strip().lower(), ('blog', 'Blog', 'Alle Beiträge'))
 
 
 def de_date(d):
@@ -260,7 +261,7 @@ def build_post(shell, p, others):
     src = re.sub(r'<!-- schema:start -->[\s\S]*?<!-- schema:end -->', '<!-- schema:start -->\n<!-- schema:end -->', src)
     src = src.replace('<!DOCTYPE html>', '<!DOCTYPE html>\n' + MARK % p['name'], 1)
 
-    home, home_name = listing(p)
+    home, home_name, home_link = listing(p)
     # Menü: Unterpunkt der eigenen Übersicht markieren (Vorlage blog.html markiert „Beiträge“)
     src = src.replace(' aria-current="page"', '')
     src = src.replace('<a href="%s">' % home, '<a href="%s" aria-current="page">' % home, 1)
@@ -298,12 +299,12 @@ def build_post(shell, p, others):
   </div>
 </article>
 ''' % (home, home_name,
-       (' · <span data-no-i18n>%s</span>' % esc(p['kategorie'])) if p.get('kategorie') and not is_news(p) else '',
+       (' · <span data-no-i18n>%s</span>' % esc(p['kategorie'])) if p.get('kategorie') and home == 'blog' else '',
        esc(p['titel']), p['datum'], de_date(p['datum_obj']), updated, reading_time(p['body']),
        ' post__cover--hoch' if portrait(p['bild']) else '',
        picture(p['bild'], p['bild_alt'], '(max-width: 1148px) 100vw, 1100px', lazy=False, priority=True)
        + ('<figcaption>%s</figcaption>' % inline(p['bild_text']) if p.get('bild_text') else ''),
-       body, de_date(p['aktualisiert_obj']), esc(credit), home, 'Alle Neuigkeiten' if is_news(p) else 'Alle Beiträge')
+       body, de_date(p['aktualisiert_obj']), esc(credit), home, home_link)
     if others:
         main += '''
 <!-- ======================================================= Weitere Beiträge -->
@@ -369,9 +370,11 @@ def main():
     # gleiches Datum: optionale Uhrzeit (zeit: 14:30) entscheidet, dann der Dateiname
     posts.sort(key=lambda p: (p['datum_obj'], p.get('zeit', '00:00'), p['name']), reverse=True)
 
-    # Galerie-Vorschau: Nachrichten auf aktuelles.html, alles andere auf blog.html
-    new_shell = fill(os.path.join(ROOT, 'blog.html'), [p for p in posts if not is_news(p)], EMPTY)
-    fill(os.path.join(ROOT, 'aktuelles.html'), [p for p in posts if is_news(p)], EMPTY_NEWS)
+    # Galerie-Vorschau: Nachrichten auf aktuelles.html, Gesuche auf wir-kaufen.html, alles andere auf blog.html
+    of = lambda page: [p for p in posts if listing(p)[0] == page]
+    new_shell = fill(os.path.join(ROOT, 'blog.html'), of('blog'), EMPTY)
+    fill(os.path.join(ROOT, 'aktuelles.html'), of('aktuelles'), EMPTY_NEWS)
+    fill(os.path.join(ROOT, 'wir-kaufen.html'), of('wir-kaufen'), EMPTY)
 
     # Beitragsseiten
     written = set()
@@ -384,7 +387,7 @@ def main():
         others = [o for o in posts if o is not p]
         # „Weitere Beiträge“: erst aus derselben Übersicht, dann die thematisch nächsten
         # (gemeinsame Suchbegriffe, seltene zählen mehr), bei Gleichstand die neuesten
-        others.sort(key=lambda o: (is_news(o) != is_news(p),
+        others.sort(key=lambda o: (listing(o)[0] != listing(p)[0],
                                    -relatedness(p, o, terms, df, len(posts))))
         out, _ = build_post(new_shell, p, others)
         target = os.path.join(ROOT, 'blog-%s.html' % p['name'])

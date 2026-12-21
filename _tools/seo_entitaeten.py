@@ -74,6 +74,11 @@ THEMEN = {
     'blog-nutzfahrzeuge-fahrzeugklassen': ['EU-Fahrzeugklasse', 'Nutzfahrzeug', 'Omnibus'],
     'blog-nutzfahrzeuge-im-alltag': ['Nutzfahrzeug', 'Lastkraftwagen', 'Omnibus'],
     'blog-retarder-lkw': ['Retarder', 'Dauerbremse', 'Motorbremse'],
+    'blog-wir-kaufen-actros-mp1-mp3': ['Mercedes-Benz Actros', 'Lastkraftwagen'],
+    'blog-wir-kaufen-antos': ['Mercedes-Benz Antos', 'Lastkraftwagen'],
+    'blog-wir-kaufen-betonmischer': ['Fahrmischer', 'Lastkraftwagen'],
+    'blog-wir-kaufen-man-abrollkipper': ['MAN Truck & Bus', 'Abrollcontainer-Transportsystem', 'Lastkraftwagen'],
+    'blog-wir-kaufen-volvo-sattelzugmaschinen': ['Volvo FH', 'Volvo FM', 'Zugmaschine'],
     'blog-volvo-sattelzugmaschinen': ['Volvo FH', 'Volvo FM', 'Zugmaschine'],
 }
 

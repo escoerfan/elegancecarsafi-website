@@ -16,7 +16,7 @@ Auf der Autobahn erkennt man sie oft schon von Weitem: das hohe Fahrerhaus, daru
 
 Wir bringen langjährige Erfahrung im Fahrzeughandel mit, und Volvo Sattelzugmaschinen gehören zu den Fahrzeugen, die uns Speditionen regelmäßig anbieten. In diesem Beitrag erklären wir, welche Baureihen es gibt, wie Sie die Generationen unterscheiden, was die Zahlen an der Tür bedeuten und worauf es beim Verkauf ankommt.
 
-**Sie möchten eine Volvo Sattelzugmaschine verkaufen?** Wir kaufen FH und FM von Speditionen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten eine Volvo Sattelzugmaschine verkaufen?** Wir kaufen FH und FM von Speditionen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen). Zum aktuellen Gesuch: [Volvo Sattelzugmaschinen Ankauf](blog-wir-kaufen-volvo-sattelzugmaschinen).
 
 ## FH, FH16 und FM: Welche Volvo ist welche?
 

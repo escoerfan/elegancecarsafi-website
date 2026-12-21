@@ -1686,5 +1686,21 @@
 
   /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
   "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Selling a Bus in Late 2026: High Supply, Prices Falling | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Red Scania coach seen from the front at an angle on a paved depot yard, used bus for sale in December 2026"
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Red Scania coach seen from the front at an angle on a paved depot yard, used bus for sale in December 2026",
+
+  /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
+  "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "We Buy Trucks: Sell Your Used Truck to a Dealer | ECS Exclusive Commerce Services GmbH",
+  "Wir suchen / kaufen": "Wanted / we buy",
+  "Alle Gesuche": "All purchase requests",
+  "Sie möchten einen gebrauchten LKW verkaufen? Diese Fahrzeuge kaufen wir laufend von Unternehmen an. Schicken Sie uns Daten und Fotos.": "Would you like to sell a used truck? We regularly buy these vehicles from companies. Send us the details and photos.",
+  "Schwarze Mercedes-Benz Actros MP3 Sattelzugmaschine schräg von vorne, gesucht im Ankauf von Actros MP1, MP2 und MP3": "Black Mercedes-Benz Actros MP3 tractor unit seen from the front at an angle, wanted: Actros MP1, MP2 and MP3",
+  "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau schräg von vorne, gesucht im Antos Ankauf von Unternehmen": "Blue Mercedes-Benz Antos 1836 with curtainsider body seen from the front at an angle, wanted: Antos trucks from companies",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel schräg von vorne, gesucht im Volvo SZM Ankauf": "White Volvo FH 4x2 tractor unit with high cab and light bar seen from the front at an angle, wanted: Volvo tractor units",
+  "Roter Mercedes-Benz Actros Betonmischer mit rot-weißer Mischtrommel schräg von vorne, gesucht im Ankauf von Fahrmischern": "Red Mercedes-Benz Actros concrete mixer with red and white drum seen from the front at an angle, wanted: truck mixers",
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und aufgestelltem Hakenarm schräg von vorne, gesucht im MAN LKW Ankauf": "Blue MAN TGS 33.440 hooklift truck with three axles and raised hook arm seen from the front at an angle, wanted: MAN trucks",
+  "Alten Mercedes LKW verkaufen: Actros MP1 bis MP3 Ankauf | ECS Exclusive Commerce Services GmbH": "Sell an Old Mercedes Truck: We Buy Actros MP1 to MP3 | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "Sell a Mercedes Antos Truck: We Buy from Companies | ECS Exclusive Commerce Services GmbH",
+  "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "Sell a Volvo Tractor Unit: We Buy FH and FM Trucks | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "Sell a Concrete Mixer: We Buy Used Truck Mixers | ECS Exclusive Commerce Services GmbH",
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Sell a MAN Truck: We Buy MAN Hooklift Trucks | ECS Exclusive Commerce Services GmbH"
 };

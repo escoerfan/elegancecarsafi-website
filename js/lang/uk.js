@@ -1670,5 +1670,21 @@
 
   /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
   "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Продаж автобуса наприкінці 2026: багато пропозицій, ціни падають | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Червоний туристичний автобус Scania спереду під кутом на брукованому майданчику, вживаний автобус на продаж у грудні 2026"
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Червоний туристичний автобус Scania спереду під кутом на брукованому майданчику, вживаний автобус на продаж у грудні 2026",
+
+  /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
+  "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "Купуємо вантажівки: продайте вживану вантажівку | ECS Exclusive Commerce Services GmbH",
+  "Wir suchen / kaufen": "Шукаємо / купуємо",
+  "Alle Gesuche": "Усі запити на купівлю",
+  "Sie möchten einen gebrauchten LKW verkaufen? Diese Fahrzeuge kaufen wir laufend von Unternehmen an. Schicken Sie uns Daten und Fotos.": "Хочете продати вживану вантажівку? Ці автомобілі ми постійно купуємо в компаній. Надішліть нам дані та фото.",
+  "Schwarze Mercedes-Benz Actros MP3 Sattelzugmaschine schräg von vorne, gesucht im Ankauf von Actros MP1, MP2 und MP3": "Чорний сідельний тягач Mercedes-Benz Actros MP3 спереду під кутом, шукаємо для купівлі Actros MP1, MP2 і MP3",
+  "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau schräg von vorne, gesucht im Antos Ankauf von Unternehmen": "Синій Mercedes-Benz Antos 1836 із тентованим кузовом спереду під кутом, шукаємо для купівлі Antos у компаній",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel schräg von vorne, gesucht im Volvo SZM Ankauf": "Білий сідельний тягач Volvo FH 4x2 з високою кабіною та дугою з ліхтарями спереду під кутом, шукаємо для купівлі тягачі Volvo",
+  "Roter Mercedes-Benz Actros Betonmischer mit rot-weißer Mischtrommel schräg von vorne, gesucht im Ankauf von Fahrmischern": "Червоний бетонозмішувач Mercedes-Benz Actros із червоно-білим барабаном спереду під кутом, шукаємо для купівлі автобетонозмішувачі",
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und aufgestelltem Hakenarm schräg von vorne, gesucht im MAN LKW Ankauf": "Синій MAN TGS 33.440 з гаковим навантажувачем, трьома осями та піднятою стрілою спереду під кутом, шукаємо для купівлі вантажівки MAN",
+  "Alten Mercedes LKW verkaufen: Actros MP1 bis MP3 Ankauf | ECS Exclusive Commerce Services GmbH": "Продати стару вантажівку Mercedes: купуємо Actros MP1–MP3 | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "Продати вантажівку Mercedes Antos: купуємо в компаній | ECS Exclusive Commerce Services GmbH",
+  "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "Продати тягач Volvo: купуємо FH і FM | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "Продати бетонозмішувач: купуємо вживані автобетонозмішувачі | ECS Exclusive Commerce Services GmbH",
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Продати вантажівку MAN: купуємо MAN із гаковим навантажувачем | ECS Exclusive Commerce Services GmbH"
 };

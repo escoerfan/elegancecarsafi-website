@@ -173,7 +173,7 @@ CRUMB = {
     'fuhrpark-verkaufen': 'Fuhrpark verkaufen',
     'export-eu': 'Export in die EU', 'export-drittland': 'Export in Drittländer',
     'gebrauchte-nutzfahrzeuge': 'Was wir regelmäßig anbieten', 'nutzfahrzeug-ankauf': 'Was wir ankaufen',
-    'blog': 'Blog', 'aktuelles': 'Aktuelles',
+    'blog': 'Blog', 'aktuelles': 'Aktuelles', 'wir-kaufen': 'Wir suchen / kaufen',
     'nutzfahrzeughandel': 'Nutzfahrzeughandel', 'lkw-handel': 'LKW Handel',
     'omnibushandel': 'Omnibushandel', 'baumaschinenhandel': 'Baumaschinenhandel',
 }
@@ -275,7 +275,14 @@ def offer_catalog():
 
 # Genauere Seitentypen statt WebPage (Kontakt, Über uns, Übersichtsseiten)
 PAGE_TYPE = {'kontakt': 'ContactPage', 'ueber-uns': 'AboutPage',
-             'blog': 'CollectionPage', 'aktuelles': 'CollectionPage', 'fahrzeuge': 'CollectionPage'}
+             'blog': 'CollectionPage', 'aktuelles': 'CollectionPage', 'wir-kaufen': 'CollectionPage', 'fahrzeuge': 'CollectionPage'}
+
+
+# Kategorie eines Beitrags -> Übersicht, in der er steht (wie EIGENE in blog.py), sonst /blog
+UEBERSICHT = {'Aktuelles': 'aktuelles', 'Wir suchen / kaufen': 'wir-kaufen'}
+BLOG_NAME = {'blog': 'Blog der ECS Exclusive Commerce Services GmbH',
+             'aktuelles': 'Aktuelles der ECS Exclusive Commerce Services GmbH',
+             'wir-kaufen': 'Ankaufgesuche der ECS Exclusive Commerce Services GmbH'}
 
 
 def post_summary(slug):
@@ -435,8 +442,8 @@ def build(path):
                       'inLanguage': 'de-DE', 'publisher': {'@id': ORG_ID}})
     else:
         trail = [('Startseite', BASE)]
-        news = meta(head, 'property', 'article:section') == 'Aktuelles'   # Beiträge der Kategorie Aktuelles stehen auf aktuelles.html
-        parent = PARENT.get(slug) or ((('aktuelles' if news else 'blog')) if slug.startswith('blog-') else None)
+        home = UEBERSICHT.get(meta(head, 'property', 'article:section'), 'blog')
+        parent = PARENT.get(slug) or (home if slug.startswith('blog-') else None)
         if parent:                               # Ankaufseiten unter "Unsere Arbeit", Export-Unterseiten unter "Export", Beiträge unter "Blog"
             trail.append((CRUMB[parent], BASE + parent))
         trail.append((CRUMB.get(slug, h1), url))
@@ -462,7 +469,7 @@ def build(path):
                       'image': post_images(body, url) or img, 'datePublished': published,
                       'dateModified': meta(head, 'property', 'article:modified_time') or published,
                       'inLanguage': 'de-DE', 'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID},
-                      'isPartOf': {'@id': BASE + ('aktuelles' if meta(head, 'property', 'article:section') == 'Aktuelles' else 'blog') + '#blog'}})
+                      'isPartOf': {'@id': BASE + UEBERSICHT.get(meta(head, 'property', 'article:section'), 'blog') + '#blog'}})
         if themen(slug):                                     # Themen als Entitäten (_tools/seo_entitaeten.py)
             graph[-1]['about'] = themen(slug)
         if meta(head, 'property', 'article:section'):
@@ -470,10 +477,9 @@ def build(path):
         art = re.search(r'<article[^>]*>([\s\S]*?)</article>', body)
         if art:
             graph[-1]['wordCount'] = len(text(art.group(1)).split())
-    if slug in ('blog', 'aktuelles'):
+    if slug in BLOG_NAME:
         posts = re.findall(r'<a class="blog-card__link" href="(blog-[a-z0-9-]+)"', body)
-        name = 'Blog der ECS Exclusive Commerce Services GmbH' if slug == 'blog' else 'Aktuelles der ECS Exclusive Commerce Services GmbH'
-        graph.append({'@type': 'Blog', '@id': url + '#blog', 'url': url, 'name': name,
+        graph.append({'@type': 'Blog', '@id': url + '#blog', 'url': url, 'name': BLOG_NAME[slug],
                       'description': desc, 'inLanguage': 'de-DE', 'publisher': {'@id': ORG_ID},
                       'blogPost': [post_summary(p) for p in dict.fromkeys(posts)]})
 

@@ -16,7 +16,7 @@ Ein Betonmischer-LKW ist auf jeder Baustelle zu sehen, auf der betoniert wird. E
 
 Wer einen gebrauchten Betonmischer kaufen oder verkaufen will, stellt sich meist dieselben Fragen: Wie viel Beton passt hinein, was wiegt das Fahrzeug und worauf kommt es bei der Bewertung an? Die Antworten haben wir hier zusammengefasst.
 
-**Sie möchten einen Betonmischer verkaufen?** Wir kaufen Fahrmischer und Baufahrzeuge von Unternehmen an, einzeln oder als ganze Flotte: [Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
+**Sie möchten einen Betonmischer verkaufen?** Wir kaufen Fahrmischer und Baufahrzeuge von Unternehmen an, einzeln oder als ganze Flotte: [Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen). Zum aktuellen Gesuch: [Betonmischer Ankauf](blog-wir-kaufen-betonmischer).
 
 ## Wie funktioniert ein Fahrmischer?
 

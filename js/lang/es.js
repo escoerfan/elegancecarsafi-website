@@ -1670,5 +1670,21 @@
 
   /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
   "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Vender un autobús a finales de 2026: mucha oferta, precios a la baja | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Autocar Scania rojo visto de frente en diagonal en un patio adoquinado, autobús usado a la venta en diciembre de 2026"
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Autocar Scania rojo visto de frente en diagonal en un patio adoquinado, autobús usado a la venta en diciembre de 2026",
+
+  /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
+  "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "Compramos camiones: venda su camión usado | ECS Exclusive Commerce Services GmbH",
+  "Wir suchen / kaufen": "Buscamos / compramos",
+  "Alle Gesuche": "Todas las búsquedas",
+  "Sie möchten einen gebrauchten LKW verkaufen? Diese Fahrzeuge kaufen wir laufend von Unternehmen an. Schicken Sie uns Daten und Fotos.": "¿Quiere vender un camión usado? Compramos estos vehículos de forma continua a empresas. Envíenos los datos y las fotos.",
+  "Schwarze Mercedes-Benz Actros MP3 Sattelzugmaschine schräg von vorne, gesucht im Ankauf von Actros MP1, MP2 und MP3": "Cabeza tractora Mercedes-Benz Actros MP3 negra vista de frente en ángulo, buscada en la compra de Actros MP1, MP2 y MP3",
+  "Blauer Mercedes-Benz Antos 1836 mit Planenaufbau schräg von vorne, gesucht im Antos Ankauf von Unternehmen": "Mercedes-Benz Antos 1836 azul con caja de lona visto de frente en ángulo, buscado en la compra de Antos a empresas",
+  "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel schräg von vorne, gesucht im Volvo SZM Ankauf": "Cabeza tractora Volvo FH 4x2 blanca con cabina alta y barra de luces vista de frente en ángulo, buscada en la compra de tractoras Volvo",
+  "Roter Mercedes-Benz Actros Betonmischer mit rot-weißer Mischtrommel schräg von vorne, gesucht im Ankauf von Fahrmischern": "Camión hormigonera Mercedes-Benz Actros rojo con tambor rojo y blanco visto de frente en ángulo, buscado en la compra de hormigoneras",
+  "Blauer MAN TGS 33.440 Abrollkipper mit drei Achsen und aufgestelltem Hakenarm schräg von vorne, gesucht im MAN LKW Ankauf": "Camión con gancho portacontenedores MAN TGS 33.440 azul con tres ejes y brazo levantado visto de frente en ángulo, buscado en la compra de camiones MAN",
+  "Alten Mercedes LKW verkaufen: Actros MP1 bis MP3 Ankauf | ECS Exclusive Commerce Services GmbH": "Vender un camión Mercedes antiguo: compramos Actros MP1 a MP3 | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "Vender un camión Mercedes Antos: compramos a empresas | ECS Exclusive Commerce Services GmbH",
+  "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "Vender una tractora Volvo: compramos FH y FM | ECS Exclusive Commerce Services GmbH",
+  "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "Vender un camión hormigonera: compramos hormigoneras usadas | ECS Exclusive Commerce Services GmbH",
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Vender un camión MAN: compramos MAN con gancho | ECS Exclusive Commerce Services GmbH"
 };

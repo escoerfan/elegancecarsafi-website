@@ -16,7 +16,7 @@ Ob Bauschutt, Grünschnitt, Altholz oder Schrott: Große Container auf Baustelle
 
 In diesem Beitrag erklären wir mit einer Schnittgrafik, wie ein Abrollkipper aufgebaut ist und wie er arbeitet, welche Behälter dazu passen, was Typenbezeichnungen wie RS 26.70 bedeuten und worauf es beim Kauf und Verkauf eines gebrauchten Abrollkippers ankommt.
 
-**Sie möchten einen Abrollkipper verkaufen?** Wir kaufen Abrollkipper von Unternehmen an, einzeln oder als ganze Flotte: [Kipper und Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
+**Sie möchten einen Abrollkipper verkaufen?** Wir kaufen Abrollkipper von Unternehmen an, einzeln oder als ganze Flotte: [Kipper und Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen). Aktuell gesucht: [MAN Abrollkipper](blog-wir-kaufen-man-abrollkipper).
 
 ## Was ist ein Abrollkipper?
 

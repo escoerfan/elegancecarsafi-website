@@ -16,7 +16,7 @@ Wer mit Händlern, Werkstätten oder Fahrern über einen Actros spricht, hört s
 
 Wir bringen langjährige Erfahrung im [Fahrzeughandel](nutzfahrzeughandel) mit und kaufen Actros aus allen Generationen an. In diesem Beitrag erklären wir, woran Sie die Baureihen erkennen und was beim Verkauf wirklich zählt.
 
-**Sie möchten einen Actros verkaufen?** Wir kaufen Sattelzugmaschinen und LKW von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten einen Actros verkaufen?** Wir kaufen Sattelzugmaschinen und LKW von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen). Aktuell gesucht: [Actros MP1, MP2 und MP3](blog-wir-kaufen-actros-mp1-mp3).
 
 ## Die fünf Generationen auf einen Blick
 

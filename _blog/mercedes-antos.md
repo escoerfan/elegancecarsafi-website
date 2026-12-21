@@ -16,7 +16,7 @@ Getränke für den Großmarkt, Baustoffe für den Fachhandel, Heizöl für die W
 
 Wir bringen langjährige Erfahrung im Fahrzeughandel mit, und der Antos gehört zu den LKW, die uns Speditionen und Händler regelmäßig anbieten. In diesem Beitrag erklären wir, was ihn ausmacht, wie Sie ihn von Atego und Actros unterscheiden und worauf es beim Verkauf ankommt.
 
-**Sie möchten einen Antos verkaufen?** Wir kaufen Verteiler-LKW und Sattelzugmaschinen von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten einen Antos verkaufen?** Wir kaufen Verteiler-LKW und Sattelzugmaschinen von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen). Zum aktuellen Gesuch: [Antos Ankauf](blog-wir-kaufen-antos).
 
 ## Was ist der Antos?
 
