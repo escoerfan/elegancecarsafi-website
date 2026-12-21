@@ -41,6 +41,8 @@ Die Angebotspreise geben nach. Das heißt aber nicht automatisch, dass jeder Bus
 - **Ein Inserat ist kein Verkauf.** Im Inserat steht, was der Anbieter gern hätte. Welcher Preis am Ende im Kaufvertrag steht, erfährt man von außen nicht.
 - **Die Mischung zählt.** Kommen viele ältere Busse auf den Markt, sinkt der Durchschnitt der Angebotspreise, auch wenn kein einziger Verkäufer seinen Preis gesenkt hat.
 
+**Neuere Busse sind weiter gefragt, ältere nicht.** Wer nicht auf einen [neuen Bus warten](blog-lieferzeiten-neue-lkw-busse) will, sucht nach unserer Einschätzung ein möglichst junges Fahrzeug mit aktueller Abgasnorm. Ältere Busse treffen dagegen auf viel Konkurrenz und wenige Käufer.
+
 Entscheidend sind deshalb immer das einzelne Fahrzeug und die Frage, wie viele ähnliche Busse gerade angeboten werden.
 
 ![Gelber Mercedes-Benz Integro Überlandbus schräg von vorne auf einer Straße, ein gebrauchter Bus auf dem Markt mit vielen Angeboten](linienbus-integro-gelb.jpg "Ein Mercedes-Benz Integro. Überland- und Linienbusse konkurrieren beim Verkauf mit vielen ähnlichen Fahrzeugen.")

@@ -1,18 +1,19 @@
 ---
-titel: Lieferzeiten für neue LKW und Busse: Warum Gebrauchte so gefragt sind
-seitentitel: Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH
-beschreibung: Wie lange dauert ein neuer LKW oder Reisebus? Lieferzeiten Ende 2026, volle Auftragsbücher und warum gebrauchte Nutzfahrzeuge gerade so gefragt sind.
+titel: Lieferzeiten für neue LKW und Busse: Warum junge Gebrauchte gefragt sind
+seitentitel: Lieferzeit neuer LKW und Busse Ende 2026: Junge Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH
+beschreibung: Wie lange dauert ein neuer LKW oder Reisebus? Lieferzeiten Ende 2026 und warum junge gebrauchte Nutzfahrzeuge gefragt sind, ältere aber nicht.
 datum: 2026-12-02
+aktualisiert: 2026-12-21
 zeit: 12:00
 kategorie: Aktuelles
 bild: export-eu-actros-rot.webp
 bild_alt: Junge gebrauchte rote Mercedes-Benz Actros Sattelzugmaschine von vorne, sofort verfügbar statt Lieferzeit für einen neuen LKW
 bild_text: Eine junge gebrauchte Actros-Sattelzugmaschine. Wer nicht monatelang auf einen neuen LKW warten will, greift zu Fahrzeugen wie diesem: Sie stehen sofort bereit.
 bildnachweis: Fotos: ECS Exclusive Commerce Services GmbH
-anriss: Volle Auftragsbücher bei LKW, lange Wartezeiten bei Reisebussen, Lieferprobleme bei Elektrobussen: Wie lange man Ende 2026 auf neue Nutzfahrzeuge wartet und warum gebrauchte so gefragt sind.
+anriss: Volle Auftragsbücher bei LKW, lange Wartezeiten bei Reisebussen, Lieferprobleme bei Elektrobussen: Wie lange man Ende 2026 auf neue Nutzfahrzeuge wartet und warum junge Gebrauchte gefragt sind, ältere Fahrzeuge aber nicht.
 stichworte: Lieferzeit LKW, Lieferzeit neuer LKW 2026, Lieferzeit Sattelzugmaschine, Lieferzeit Reisebus, Reisebus Lieferzeit 2027, Lieferzeit Linienbus, Lieferzeit Elektrobus, neue LKW Wartezeit, Neuzulassungen LKW 2026, Gebrauchte LKW Nachfrage, Gebraucht-LKW Markt 2026, gebrauchte Busse gefragt, gebrauchten LKW kaufen sofort verfügbar, LKW verkaufen jetzt, Reisebus verkaufen, Euro 7 LKW
 ---
-Wer Ende 2026 einen neuen LKW oder Bus bestellt, braucht Geduld. Die Nachfrage nach neuen Nutzfahrzeugen ist hoch, die Auftragsbücher sind gut gefüllt, und bei manchen Bustypen dauert es bis weit ins Jahr 2027. Viele Unternehmen greifen deshalb zu gebrauchten Fahrzeugen, die sofort verfügbar sind.
+Wer Ende 2026 einen neuen LKW oder Bus bestellt, braucht Geduld. Die Nachfrage nach neuen Nutzfahrzeugen ist hoch, die Auftragsbücher sind gut gefüllt, und bei manchen Bustypen dauert es bis weit ins Jahr 2027. Viele Unternehmen greifen deshalb zu jungen gebrauchten Fahrzeugen, die sofort verfügbar sind.
 
 Hier ist der Überblick, Stand 2. Dezember 2026. Konkrete Lieferzeiten hängen immer von Hersteller, Modell, Aufbau und Ausstattung ab. Einen verbindlichen Liefertermin nennt nur der Händler.
 
@@ -43,16 +44,18 @@ Wie lang die Planung bei Linienbussen ist, zeigen öffentliche Ausschreibungen. 
 
 ![Weißer Iveco Magelys Reisebus mit hoher Frontscheibe, großen Außenspiegeln und dunkel getönten Seitenscheiben](reisebus-magelys.webp "Ein Iveco Magelys Reisebus. Wer einen neuen Reisebus bestellt, wartet oft ein Jahr oder länger. Ein gebrauchter ist sofort für die nächste Saison verfügbar.")
 
-## Gebrauchte LKW und Busse: gefragt wie lange nicht
+## Junge gebrauchte LKW und Busse sind gefragt, ältere nicht
 
-Wenn neue Fahrzeuge lange auf sich warten lassen, steigt die Nachfrage nach gebrauchten. Auf der Plattform TrucksNL kamen im Januar und Februar 2026 aus Deutschland 115 Prozent mehr Anfragen nach gebrauchten LKW als ein Jahr zuvor. Bei Volvo waren es 263 Prozent mehr, bei MAN 197 Prozent. Die Volvo FH 500 Sattelzugmaschine war das meistgefragte Gebrauchtmodell in Europa ([Verkehrsrundschau](https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/gebraucht-lkw-markt-in-deutschland-stark-im-wandel-3797710)). Gezählt wurden Anfragen auf der Plattform, keine Verkäufe, aber die Richtung ist klar.
+Wenn neue Fahrzeuge lange auf sich warten lassen, steigt die Nachfrage nach jungen Gebrauchten. Auf der Plattform TrucksNL kamen im Januar und Februar 2026 aus Deutschland 115 Prozent mehr Anfragen nach gebrauchten LKW als ein Jahr zuvor. Bei Volvo waren es 263 Prozent mehr, bei MAN 197 Prozent. Die Volvo FH 500 Sattelzugmaschine war das meistgefragte Gebrauchtmodell in Europa ([Verkehrsrundschau](https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/gebraucht-lkw-markt-in-deutschland-stark-im-wandel-3797710)). Gezählt wurden Anfragen auf der Plattform, keine Verkäufe, aber die Richtung ist klar.
 
-Die Gründe liegen auf der Hand:
+**Wichtig: Das gilt für neuere Fahrzeuge, nicht für alte.** Wer statt eines neuen LKW oder Busses einen gebrauchten kauft, sucht nach unserer Einschätzung ein möglichst junges Fahrzeug mit aktueller Abgasnorm. Bei älteren Fahrzeugen ist die Nachfrage deutlich schwächer. Bei Bussen kommt dazu, dass das Angebot zurzeit groß ist und die Angebotspreise nachgeben, mehr dazu im Beitrag [Gebrauchte Busse: Großes Angebot, sinkende Angebotspreise](blog-gebrauchte-busse-preise-dezember-2026).
+
+Für junge Gebrauchte spricht:
 
 - **Sofort verfügbar.** Ein gebrauchter LKW oder Bus kann in Tagen statt Monaten im Einsatz sein, etwa wenn ein Auftrag kurzfristig kommt oder ein Fahrzeug ausfällt.
 - **Planbar.** Kein Risiko, dass sich ein Liefertermin verschiebt.
 - **Bewährte Technik.** Euro-6-Diesel sind ausgereift, Werkstätten und Ersatzteile gibt es überall.
-- **Export.** Auch im Ausland sind gebrauchte Nutzfahrzeuge aus Deutschland gefragt.
+- **Export.** Auch im Ausland sind junge gebrauchte Nutzfahrzeuge aus Deutschland gefragt.
 
 ## Ausblick: Euro 7 kommt
 
@@ -62,4 +65,4 @@ Ab dem 29. Mai 2028 müssen neue Typen von LKW und Bussen die Abgasnorm Euro 7 e
 
 **Sie suchen ein Fahrzeug?** Sehen Sie in unseren [Bestand](fahrzeuge). Dort finden Sie [gebrauchte LKW](lkw-handel), Sattelzugmaschinen, [Busse](omnibushandel) und Transporter, die sofort verfügbar sind. Was wir regelmäßig anbieten, steht unter [Gebrauchte Nutzfahrzeuge](gebrauchte-nutzfahrzeuge).
 
-**Sie möchten verkaufen?** Bei dieser Nachfrage ist jetzt ein guter Zeitpunkt. Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft [LKW](lkw-verkaufen), [Reisebusse](reisebus-verkaufen), [Linienbusse](linienbus-verkaufen) und ganze [Fuhrparks](fuhrpark-verkaufen) deutschlandweit an. Nennen Sie uns Typ, Erstzulassung, Kilometerstand und Standort und schicken Sie ein paar Fotos. Sie bekommen ein konkretes Angebot, und unsere Fahrer holen das Fahrzeug ab. [Schreiben Sie uns](kontakt).
+**Sie möchten verkaufen?** Für neuere LKW und Busse ist jetzt ein guter Zeitpunkt. Bei älteren Fahrzeugen sollten Sie den Preis realistisch ansetzen, denn sie sind weniger gefragt. Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft [LKW](lkw-verkaufen), [Reisebusse](reisebus-verkaufen), [Linienbusse](linienbus-verkaufen) und ganze [Fuhrparks](fuhrpark-verkaufen) deutschlandweit an. Nennen Sie uns Typ, Erstzulassung, Kilometerstand und Standort und schicken Sie ein paar Fotos. Sie bekommen ein konkretes Angebot, und unsere Fahrer holen das Fahrzeug ab. [Schreiben Sie uns](kontakt).

@@ -1537,7 +1537,7 @@
   /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
   "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS Exclusive Commerce Services GmbH": "Peaje para camiones 2027: Alemania, Austria y Países Bajos en comparación | ECS Exclusive Commerce Services GmbH",
   "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS Exclusive Commerce Services GmbH": "Cambios en 2027 para camiones y autobuses: precio del CO2, peaje, ADR | ECS Exclusive Commerce Services GmbH",
-  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Plazos de entrega de camiones y autobuses nuevos a finales de 2026: demanda de usados | ECS Exclusive Commerce Services GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Junge Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Plazos de entrega de camiones y autobuses nuevos a finales de 2026: demanda de usados recientes | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "Cabeza tractora Volvo FH 4x2 blanca con cabina alta y barra de luces en el techo, vista frontal oblicua",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "Cabeza tractora Iveco Stralis 480 blanca con cabina alta y la inscripción 480 E6 en la puerta, en un patio",
 

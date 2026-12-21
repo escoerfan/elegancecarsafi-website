@@ -1553,7 +1553,7 @@
   /* ---- Aktuelles 2027: Maut, Änderungen, Lieferzeiten (02.12.) ---- */
   "LKW-Maut 2027: Deutschland, Österreich, Niederlande im Vergleich | ECS Exclusive Commerce Services GmbH": "Truck Toll 2027: Germany, Austria and the Netherlands Compared | ECS Exclusive Commerce Services GmbH",
   "Änderungen 2027 für LKW und Bus: CO2-Preis, Maut, ADR | ECS Exclusive Commerce Services GmbH": "Changes in 2027 for Trucks and Buses: CO2 Price, Toll, ADR | ECS Exclusive Commerce Services GmbH",
-  "Lieferzeit neuer LKW und Busse Ende 2026: Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Used Vehicles in Demand | ECS Exclusive Commerce Services GmbH",
+  "Lieferzeit neuer LKW und Busse Ende 2026: Junge Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH": "Delivery Times for New Trucks and Buses, Late 2026: Newer Used Vehicles in Demand | ECS Exclusive Commerce Services GmbH",
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus und Lampenbügel auf dem Dach, schräg von vorne": "White Volvo FH 4x2 tractor unit with a high cab and a roof light bar, front three-quarter view",
   "Weiße Iveco Stralis 480 Sattelzugmaschine mit hohem Fahrerhaus, an der Tür die Kennzeichnung 480 E6, auf einem Hof": "White Iveco Stralis 480 tractor unit with a high cab and the marking 480 E6 on the door, in a yard",
 
