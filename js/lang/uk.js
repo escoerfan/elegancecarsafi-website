@@ -1666,5 +1666,9 @@
   "Feste Partner in Europa": "Постійні партнери в Європі",
   "Langjährige Erfahrung im Nutzfahrzeughandel und feste Partner.": "Багаторічний досвід у торгівлі комерційним транспортом і постійні партнери.",
   "Viele Jahre im Nutzfahrzeughandel": "Багато років у торгівлі комерційним транспортом",
-  "Feste Partner, die uns vertrauen": "Постійні партнери, які нам довіряють"
+  "Feste Partner, die uns vertrauen": "Постійні партнери, які нам довіряють",
+
+  /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
+  "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Продаж автобуса наприкінці 2026: багато пропозицій, ціни падають | ECS Exclusive Commerce Services GmbH",
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Червоний туристичний автобус Scania спереду під кутом на брукованому майданчику, вживаний автобус на продаж у грудні 2026"
 };

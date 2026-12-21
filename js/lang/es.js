@@ -1666,5 +1666,9 @@
   "Feste Partner in Europa": "Socios de confianza en Europa",
   "Langjährige Erfahrung im Nutzfahrzeughandel und feste Partner.": "Larga experiencia en el comercio de vehículos industriales y socios de confianza.",
   "Viele Jahre im Nutzfahrzeughandel": "Muchos años en el comercio de vehículos industriales",
-  "Feste Partner, die uns vertrauen": "Socios de confianza que confían en nosotros"
+  "Feste Partner, die uns vertrauen": "Socios de confianza que confían en nosotros",
+
+  /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
+  "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Vender un autobús a finales de 2026: mucha oferta, precios a la baja | ECS Exclusive Commerce Services GmbH",
+  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Autocar Scania rojo visto de frente en diagonal en un patio adoquinado, autobús usado a la venta en diciembre de 2026"
 };
