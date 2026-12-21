@@ -16,6 +16,8 @@ Ohne Kipper steht jede Baustelle still. Sie bringen Sand, Kies und Schotter, fah
 
 Wer einen gebrauchten Kipper-LKW kaufen oder verkaufen will, sollte die Bauarten genau unterscheiden können, denn davon hängt ab, wer das Fahrzeug später einsetzen kann. In diesem Beitrag erklären wir die Kipper-Arten, die wichtigsten Angaben im Fahrzeugschein und was beim Kauf und Verkauf zählt.
 
+**Sie möchten einen Kipper verkaufen?** Wir kaufen Kipper-LKW von Bauunternehmen und Kommunen an, einzeln oder als ganze Flotte: [Kipper und Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
+
 ## Was ist ein Kipper?
 
 Ein Kipper ist ein LKW, dessen Ladefläche sich hydraulisch anheben lässt, sodass die Ladung von selbst herausrutscht. Der Aufbau heißt je nach Form Kippbrücke oder Kippmulde. Angehoben wird er von einem oder mehreren Hydraulikzylindern, die über einen Nebenabtrieb vom LKW-Motor versorgt werden.

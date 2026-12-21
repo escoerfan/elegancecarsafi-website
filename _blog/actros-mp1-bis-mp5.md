@@ -1,7 +1,7 @@
 ---
 titel: Actros MP1 bis MP5: Die Generationen im Überblick
-seitentitel: Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH
-beschreibung: Actros MP1, MP2, MP3, MP4 oder MP5? Woran Sie die Generation erkennen, was sie unterscheidet und worauf es beim Verkauf eines gebrauchten Actros ankommt.
+seitentitel: Actros verkaufen: MP1 bis MP5, Baujahre und Wert | ECS Exclusive Commerce Services GmbH
+beschreibung: Actros verkaufen? MP1, MP2, MP3, MP4 oder MP5: woran Sie die Generation erkennen, was sie unterscheidet und was den Wert beim Verkauf bestimmt.
 datum: 2026-11-01
 zeit: 20:00
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: Actros MP1, Actros MP2, Actros MP3, Actros MP4, Actros MP5, Actros G
 Wer mit Händlern, Werkstätten oder Fahrern über einen Actros spricht, hört schnell Kürzel wie MP2 oder MP4. MP steht für Modellpflege und bezeichnet die Generation. Seit 1996 hat Mercedes-Benz den Actros fünfmal grundlegend überarbeitet. Die Generation ist meist die erste Frage, wenn es um einen gebrauchten Actros geht, denn sie sagt viel über Technik, Abgasnorm und Einsatzmöglichkeiten.
 
 Wir bringen langjährige Erfahrung im [Fahrzeughandel](nutzfahrzeughandel) mit und kaufen Actros aus allen Generationen an. In diesem Beitrag erklären wir, woran Sie die Baureihen erkennen und was beim Verkauf wirklich zählt.
+
+**Sie möchten einen Actros verkaufen?** Wir kaufen Sattelzugmaschinen und LKW von Speditionen und Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
 
 ## Die fünf Generationen auf einen Blick
 

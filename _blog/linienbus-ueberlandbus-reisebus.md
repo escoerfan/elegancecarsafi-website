@@ -16,7 +16,7 @@ Morgens bringt ein Stadtbus die Leute zur Arbeit, mittags fährt ein Überlandbu
 
 Wir kaufen alle drei Bustypen an und sehen jede Woche, wie unterschiedlich sie sind. In diesem Beitrag erklären wir, woran Sie einen Linienbus, einen Überlandbus und einen Reisebus erkennen und warum das beim Verkauf eine Rolle spielt.
 
-**Sie möchten einen Bus verkaufen?** Wir kaufen Busse von Busunternehmen und Verkehrsbetrieben an, einzeln oder als ganze Flotte: [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen).
+**Sie möchten einen Bus verkaufen?** Wir kaufen Busse von Busunternehmen und Verkehrsbetrieben an, einzeln oder als ganze Flotte: [Bus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen).
 
 ## Drei Klassen nach UN-Regelung 107
 

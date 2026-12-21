@@ -446,7 +446,7 @@ Im Vergleich zum Verkauf über eine Online-Börse sparen Sie Zeit: keine Anfrage
 - Bau- und Kommunalfahrzeuge verkaufen
 - Fuhrpark verkaufen
 - Export und Verzollung
-- Fahrzeuge im Bestand
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -624,7 +624,7 @@ Nennen Sie uns die wichtigsten Daten. Das Angebot erhalten Sie in den meisten F�
 - Linienbus verkaufen
 - So läuft ein Ankauf ab
 - LKW-Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -794,7 +794,7 @@ Ein paar Angaben genügen. In den meisten Fällen erhalten Sie noch am selben Ta
 - Fuhrpark verkaufen
 - So läuft ein Ankauf ab
 - Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -918,7 +918,7 @@ Für einzelne Busse oder eine ganze Serie – ein paar Angaben genügen für den
 - Fuhrpark verkaufen
 - So läuft ein Ankauf ab
 - Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -1050,7 +1050,7 @@ Ein paar Angaben genügen – auch für mehrere Transporter auf einmal.
 - Linienbus verkaufen
 - So läuft ein Ankauf ab
 - Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -1174,7 +1174,7 @@ Beschreiben Sie Fahrgestell und Aufbau kurz. Rückfragen klären wir telefonisch
 - Linienbus verkaufen
 - So läuft ein Ankauf ab
 - Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 
@@ -1320,7 +1320,7 @@ Nennen Sie uns die Eckdaten. Die vollständige Fahrzeugliste können Sie anschli
 - Bau- und Kommunalfahrzeuge verkaufen
 - So läuft ein Ankauf ab
 - Export und Verzollung
-- Häufige Fragen
+- Nutzfahrzeuge Ankauf
 
 #### Fahrzeug gesucht oder anzubieten?
 

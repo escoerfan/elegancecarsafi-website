@@ -1191,10 +1191,10 @@
 
   /* ---- Unsere Arbeit: Bewertung mit Antos-Foto (01.11.2026) ---- */
   /* ---- Blog: Actros MP1 bis MP5 (01.11.2026) ---- */
-  "Actros MP1 bis MP5: Baujahre und Unterschiede | ECS Exclusive Commerce Services GmbH": "Actros من MP1 إلى MP5: سنوات الصنع والفروق | ECS Exclusive Commerce Services GmbH",
+  "Actros verkaufen: MP1 bis MP5, Baujahre und Wert | ECS Exclusive Commerce Services GmbH": "بيع أكتروس: من MP1 إلى MP5، سنوات الصنع والقيمة | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Atego ---- */
-  "Mercedes Atego: Generationen, Typen und Maut | ECS Exclusive Commerce Services GmbH": "مرسيدس أتيغو: الأجيال والطرازات ورسوم الطرق | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Atego verkaufen: Typen, Baujahre und Wert | ECS Exclusive Commerce Services GmbH": "بيع مرسيدس أتيغو: الطرازات وسنوات الصنع والقيمة | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: MAN 12-Tonner ---- */
   "MAN 12-Tonner verkaufen: TGL und TGM im Überblick | ECS Exclusive Commerce Services GmbH": "بيع شاحنة MAN بوزن 12 طنًا: نظرة عامة على TGL وTGM | ECS Exclusive Commerce Services GmbH",
@@ -1207,8 +1207,8 @@
   "Unser Einkauf ist in allen 16 Bundesländern unterwegs. Ob Ihr Fahrzeug in Hamburg, Berlin, NRW, Stuttgart, München oder auf dem Land steht: Wir bewerten es, machen Ihnen ein klares Angebot und holen es bei Ihnen ab.": "فريق الشراء لدينا يعمل في جميع الولايات الاتحادية الست عشرة. سواء كانت مركبتكم في هامبورغ أو برلين أو شمال الراين-وستفاليا أو شتوتغارت أو ميونخ أو في الريف: نقيّمها ونقدم لكم عرضاً واضحاً ونستلمها من عندكم.",
 
   /* ---- Blog: Arocs oder Actros, Mercedes Antos ---- */
-  "Arocs oder Actros: Was ist der Unterschied? | ECS Exclusive Commerce Services GmbH": "أروكس أم أكتروس: ما الفرق؟ | ECS Exclusive Commerce Services GmbH",
-  "Mercedes Antos: Typen, Fahrerhäuser, Unterschiede | ECS Exclusive Commerce Services GmbH": "مرسيدس أنتوس: الطرازات والكبائن والفروق | ECS Exclusive Commerce Services GmbH",
+  "Arocs oder Actros verkaufen: Unterschiede und Wert | ECS Exclusive Commerce Services GmbH": "بيع أروكس أو أكتروس: الفروق والقيمة | ECS Exclusive Commerce Services GmbH",
+  "Mercedes Antos verkaufen: Typen, Fahrerhäuser, Wert | ECS Exclusive Commerce Services GmbH": "بيع مرسيدس أنتوس: الطرازات والكبائن والقيمة | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Volvo Sattelzugmaschinen ---- */
   "Volvo Sattelzugmaschine verkaufen: FH, FH16 und FM erklärt | ECS Exclusive Commerce Services GmbH": "بيع رأس شاحنة فولفو: شرح FH وFH16 وFM | ECS Exclusive Commerce Services GmbH",
@@ -1217,7 +1217,7 @@
   "LKW-Stau Kapıkule und Kapitan Andreevo: Gründe und aktuelle Lage | ECS Exclusive Commerce Services GmbH": "طوابير الشاحنات عند كابيكولي وكابيتان أندرييفو: الأسباب والوضع الحالي | ECS Exclusive Commerce Services GmbH",
 
   /* ---- Blog: Mercedes Sprinter 519 Bus (05.11.2026) ---- */
-  "Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH": "حافلة مرسيدس سبرينتر 519: الطرازات ورخصة القيادة وسرعة 100 | ECS Exclusive Commerce Services GmbH",
+  "Sprinter Bus verkaufen: Mercedes Sprinter 519 als Kleinbus | ECS Exclusive Commerce Services GmbH": "بيع حافلة سبرينتر: مرسيدس سبرينتر 519 كحافلة صغيرة | ECS Exclusive Commerce Services GmbH",
   "Brauner Mercedes-Benz Sprinter 519 CDI Kleinbus der Baureihe W906 mit Hochdach und dunkel getönten Seitenscheiben, Seitenansicht vor einer Halle": "حافلة صغيرة مرسيدس-بنز سبرينتر 519 CDI بنية اللون من سلسلة W906 بسقف مرتفع ونوافذ جانبية داكنة التظليل، منظر جانبي أمام صالة",
 
   /* ---- Blog: Linienbus/Überlandbus/Reisebus + Flottenverkauf (05.11.2026) ---- */
@@ -1484,9 +1484,9 @@
   "Weiße Volvo FH Sattelzugmaschine 4x2 mit hohem Fahrerhaus, ein Fernverkehrs-LKW, für den Volvo einen hydraulischen Retarder am Getriebe anbietet": "رأس قاطرة Volvo FH بيضاء 4x2 بكابينة عالية، شاحنة للنقل لمسافات طويلة تقدم لها Volvo مثبطًا هيدروليكيًا على ناقل الحركة",
 
   /* ---- Blog Abrollkipper + Absetzkipper (22.11.2026) ---- */
-  "Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH": "شاحنة الحاويات بالخطاف: طريقة العمل والتركيب والحاويات والشراء | ECS Exclusive Commerce Services GmbH",
+  "Abrollkipper verkaufen: Funktion, Aufbau und Ankauf | ECS Exclusive Commerce Services GmbH": "بيع شاحنة الحاويات بالخطاف: طريقة العمل والتركيب والشراء | ECS Exclusive Commerce Services GmbH",
   "Silberner Mercedes-Benz Arocs Dreiachser mit weit angehobener Kippmulde auf einem Betriebshof, seitlich von vorne": "شاحنة Mercedes-Benz Arocs فضية بثلاثة محاور مع صندوق قلّاب مرفوع عاليًا في ساحة شركة، منظر أمامي جانبي",
-  "Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH": "شاحنة الحاويات بالسلاسل: طريقة العمل والتركيب والحاويات والشراء | ECS Exclusive Commerce Services GmbH",
+  "Absetzkipper verkaufen: Funktion, Aufbau und Ankauf | ECS Exclusive Commerce Services GmbH": "بيع شاحنة الحاويات بالسلاسل: طريقة العمل والتركيب والشراء | ECS Exclusive Commerce Services GmbH",
   "Grüner MAN TGM 18.330 Absetzkipper mit aufgestellten Schwenkarmen und herabhängenden Ketten auf einem verschneiten Platz, schräg von vorne": "شاحنة حاويات بالسلاسل MAN TGM 18.330 خضراء بأذرع مرفوعة وسلاسل متدلية في ساحة مغطاة بالثلج، منظر أمامي جانبي",
 
   /* ---- Blog LKW-Tonnenklassen (22.11.2026) ---- */

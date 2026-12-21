@@ -1,7 +1,7 @@
 ---
 titel: Mercedes-Benz Sprinter 519 als Bus: Was den Kleinbus ausmacht
-seitentitel: Mercedes Sprinter 519 Bus: Typen, Führerschein, Tempo 100 | ECS Exclusive Commerce Services GmbH
-beschreibung: Sprinter 519 CDI als Kleinbus: was die Zahl bedeutet, warum 5 Tonnen so wichtig sind, welcher Führerschein nötig ist und was Tempo 100 und Maut für Busse heißt.
+seitentitel: Sprinter Bus verkaufen: Mercedes Sprinter 519 als Kleinbus | ECS Exclusive Commerce Services GmbH
+beschreibung: Sprinter Bus verkaufen? Was 519 CDI bedeutet, warum die 5-Tonnen-Klasse bei Kleinbussen zählt und was den Wert eines gebrauchten Sprinter 519 bestimmt.
 datum: 2026-11-05
 zeit: 14:00
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: Mercedes Sprinter 519, Sprinter 519 CDI, Sprinter 519 Bus, Sprinter 
 Er bringt Fluggäste vom Terminal ins Hotel, Kinder zur Förderschule und die Fußballmannschaft zum Auswärtsspiel. Auf dem Land fährt er als Rufbus, in der Stadt als Shuttle für Messen und Firmen. Der Mercedes-Benz Sprinter als Kleinbus ist aus dem Personenverkehr nicht wegzudenken, und die Ausführung mit der Zahl 519 am Heck gehört zu den bekanntesten.
 
 Wir bringen langjährige Erfahrung im [Fahrzeughandel](omnibushandel) mit und haben den Sprinter 519 als Bus schon mehrfach angekauft. Die Fotos in diesem Beitrag zeigen einen davon. Hier erklären wir, was hinter der Zahl steckt, warum gerade die 5-Tonnen-Klasse für Busse so wichtig ist und worauf es beim Verkauf ankommt.
+
+**Sie möchten einen Sprinter Bus verkaufen?** Wir kaufen Kleinbusse von Busunternehmen an, einzeln oder als ganze Flotte: [Bus verkaufen](reisebus-verkaufen).
 
 ## Was bedeutet 519 CDI?
 
@@ -91,7 +93,7 @@ Trotzdem lohnt sich der Verkauf fast immer. Ein Bus, der nicht mehr fährt, kost
 
 ## Wir kaufen Sprinter-Busse an
 
-Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft Sprinter 519 und andere Kleinbusse an, egal ob Transfer, Travel, City oder freier Ausbau, einzeln oder als ganzen [Fuhrpark](fuhrpark-verkaufen). Auch Sprinter als Kastenwagen oder Pritsche nehmen wir: Mehr dazu unter [Transporter verkaufen](transporter-verkaufen). Für größere Busse gibt es eigene Seiten zum [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen). Welche Fahrzeuge wir sonst noch ankaufen, sehen Sie unter [Was wir ankaufen](nutzfahrzeug-ankauf).
+Die ECS Exclusive Commerce Services GmbH aus der Region Hannover kauft Sprinter 519 und andere Kleinbusse an, egal ob Transfer, Travel, City oder freier Ausbau, einzeln oder als ganzen [Fuhrpark](fuhrpark-verkaufen). Auch Sprinter als Kastenwagen oder Pritsche nehmen wir: Mehr dazu unter [Transporter verkaufen](transporter-verkaufen). Für größere Busse gibt es eigene Seiten zum [Reisebus verkaufen](reisebus-verkaufen) und [Linienbus verkaufen](linienbus-verkaufen). Welche Fahrzeuge wir sonst noch ankaufen, sehen Sie unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf).
 
 So läuft es ab:
 

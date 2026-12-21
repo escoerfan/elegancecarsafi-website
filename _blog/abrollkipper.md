@@ -1,7 +1,7 @@
 ---
 titel: Abrollkipper: Aufbau, Funktion und was beim Kauf und Verkauf zählt
-seitentitel: Abrollkipper: Funktion, Aufbau, Abrollcontainer und Ankauf | ECS Exclusive Commerce Services GmbH
-beschreibung: Wie funktioniert ein Abrollkipper? Hakenarm, Kipplager und Abrollbehälter nach DIN 30722 erklärt, dazu Typen und was beim Kauf und Verkauf zählt.
+seitentitel: Abrollkipper verkaufen: Funktion, Aufbau und Ankauf | ECS Exclusive Commerce Services GmbH
+beschreibung: Abrollkipper verkaufen? Hakenarm, Aufbau und Abrollbehälter nach DIN 30722 erklärt, dazu was beim Kauf und Verkauf zählt und den Wert bestimmt.
 datum: 2026-11-22
 zeit: 19:30
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: Abrollkipper, Abrollkipper Funktion, Abrollkipper Aufbau, Abrollkipp
 Ob Bauschutt, Grünschnitt, Altholz oder Schrott: Große Container auf Baustellen und Wertstoffhöfen holt fast immer ein Abrollkipper ab. Er zieht den Container mit einem Haken auf den LKW, fährt ihn weg und kippt ihn aus oder setzt ihn an anderer Stelle wieder ab, ganz ohne Kran.
 
 In diesem Beitrag erklären wir mit einer Schnittgrafik, wie ein Abrollkipper aufgebaut ist und wie er arbeitet, welche Behälter dazu passen, was Typenbezeichnungen wie RS 26.70 bedeuten und worauf es beim Kauf und Verkauf eines gebrauchten Abrollkippers ankommt.
+
+**Sie möchten einen Abrollkipper verkaufen?** Wir kaufen Abrollkipper von Unternehmen an, einzeln oder als ganze Flotte: [Kipper und Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
 
 ## Was ist ein Abrollkipper?
 

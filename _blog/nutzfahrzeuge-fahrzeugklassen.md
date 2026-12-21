@@ -1,7 +1,7 @@
 ---
 titel: Fahrzeugklassen N1, N2, N3 und M2, M3: Nutzfahrzeuge erklärt
 seitentitel: Fahrzeugklasse N1, N2, N3, M2, M3: Nutzfahrzeuge erklärt | ECS Exclusive Commerce Services GmbH
-beschreibung: Was ist ein Nutzfahrzeug? LKW, Transporter, Omnibus und Reisebus nach den Fahrzeugklassen N1 bis N3, M2, M3 und O erklärt, mit Führerschein und Maut.
+beschreibung: Was ist ein Nutzfahrzeug? LKW, Transporter, Omnibus und Reisebus nach den Fahrzeugklassen N1 bis N3, M2, M3 und O erklärt und warum die Klasse beim Verkauf zählt.
 datum: 2026-11-06
 kategorie: Wissen
 bild: lkw-man-tgx.webp
@@ -15,7 +15,7 @@ LKW, Transporter, Omnibus, Reisebus: Im Fahrzeugschein steht für jedes dieser F
 
 Wenn uns jemand ein Nutzfahrzeug anbietet, ist dieser Code eine der ersten Angaben, auf die wir schauen. In diesem Beitrag erklären wir, was hinter den Fahrzeugklassen steckt und woran Sie erkennen, in welche Klasse Ihr LKW, Bus oder Transporter gehört.
 
-**Sie möchten einen LKW oder Bus verkaufen?** Wir kaufen von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen).
+**Sie möchten einen LKW oder Bus verkaufen?** Wir kaufen von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen) und [Bus verkaufen](reisebus-verkaufen).
 
 ## Was ist ein Nutzfahrzeug?
 

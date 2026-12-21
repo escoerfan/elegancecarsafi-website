@@ -15,7 +15,7 @@ Zwei Sattelzüge, gleich schwer, gleiche Strecke, und trotzdem zahlt der eine de
 
 In diesem Beitrag erklären wir, was hinter Euro 3, Euro 4, Euro 5, EEV und Euro 6 steckt, wie Sie die Schadstoffklasse Ihres LKW oder Busses herausfinden und was Euro 7 für Fahrzeuge bedeutet, die schon auf der Straße sind.
 
-**Sie möchten einen LKW oder Bus verkaufen?** Wir kaufen von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen) und [Reisebus verkaufen](reisebus-verkaufen).
+**Sie möchten einen LKW oder Bus verkaufen?** Wir kaufen von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen) und [Bus verkaufen](reisebus-verkaufen).
 
 ## Was ist eine Euro-Norm?
 

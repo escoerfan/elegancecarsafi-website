@@ -1,7 +1,7 @@
 ---
 titel: Absetzkipper: Aufbau, Funktion und was beim Kauf und Verkauf zählt
-seitentitel: Absetzkipper: Funktion, Aufbau, Absetzmulden und Ankauf | ECS Exclusive Commerce Services GmbH
-beschreibung: Wie funktioniert ein Absetzkipper? Schwenkarme, Ketten und Absetzmulden nach DIN 30720 erklärt, der Unterschied zum Abrollkipper und Tipps zum Verkauf.
+seitentitel: Absetzkipper verkaufen: Funktion, Aufbau und Ankauf | ECS Exclusive Commerce Services GmbH
+beschreibung: Absetzkipper verkaufen? Schwenkarme, Ketten und Absetzmulden nach DIN 30720 erklärt, der Unterschied zum Abrollkipper und was den Wert bestimmt.
 datum: 2026-11-22
 zeit: 19:00
 kategorie: Wissen
@@ -15,6 +15,8 @@ stichworte: Absetzkipper, Absetzkipper Funktion, Absetzkipper Aufbau, Absetzkipp
 Wer seinen Keller entrümpelt oder ein Bad umbaut, bestellt meist einen Container. Gebracht wird er in vielen Fällen von einem Absetzkipper: einem LKW mit zwei Schwenkarmen, der die Mulde an Ketten anhebt und genau dort absetzt, wo sie gebraucht wird.
 
 In diesem Beitrag erklären wir mit einer Schnittgrafik, wie ein Absetzkipper aufgebaut ist und arbeitet, welche Absetzmulden es gibt, was ihn vom Abrollkipper unterscheidet und worauf es beim Kauf und Verkauf eines gebrauchten Absetzkippers ankommt.
+
+**Sie möchten einen Absetzkipper verkaufen?** Wir kaufen Absetzkipper von Unternehmen an, einzeln oder als ganze Flotte: [Kipper und Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
 
 ## Was ist ein Absetzkipper?
 

@@ -16,6 +16,8 @@ Eine Autobetonpumpe ist auf der Baustelle oft das teuerste Fahrzeug. Sie fährt 
 
 Wer eine gebrauchte Betonpumpe kaufen oder verkaufen will, merkt schnell, dass sie anders bewertet wird als ein normaler LKW. Kilometer sagen wenig, die Pumpe und der Mast fast alles. In diesem Beitrag erklären wir die Bauarten, die Bezeichnungen, die wichtigen Unterlagen und was den Wert einer gebrauchten Pumpe bestimmt.
 
+**Sie möchten eine Betonpumpe verkaufen?** Wir kaufen Autobetonpumpen und Baufahrzeuge von Unternehmen an, einzeln oder als ganze Flotte: [Baufahrzeuge verkaufen](bau-und-kommunalfahrzeuge-verkaufen).
+
 ## Was ist eine Autobetonpumpe?
 
 Eine Autobetonpumpe besteht aus drei Teilen auf einem LKW-Fahrgestell:
