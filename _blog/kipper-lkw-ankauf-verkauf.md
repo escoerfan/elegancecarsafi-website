@@ -112,7 +112,7 @@ Wenn Sie Ihren Kipper verkaufen möchten, bekommen Sie mit diesen Angaben schnel
 
 ![Roter MAN TGS Absetzkipper frontal mit weißer Stoßstange und MAN-Schriftzug am Kühlergrill, vor herbstlichen Bäumen](blog-man-tgs-absetzkipper-front.jpg "Derselbe MAN TGS von vorne. Ein Foto der Front gehört zu jeder Anfrage, ebenso beide Seiten und der Aufbau.")
 
-Was Sie vor der Übergabe selbst erledigen müssen, etwa beim Maut-Gerät und beim Fahrtenschreiber, steht in unserem Beitrag [Nutzfahrzeug verkaufen: Was Sie beachten müssen](blog-nutzfahrzeug-verkaufen). Wie ein Ankauf grundsätzlich abläuft, erklärt der Beitrag [LKW Ankauf](blog-lkw-ankauf).
+Was Sie vor der Übergabe selbst erledigen müssen, etwa beim Maut-Gerät und beim Fahrtenschreiber, steht in unserem Beitrag [Nutzfahrzeug verkaufen: Was Sie beachten müssen](blog-nutzfahrzeug-verkaufen). Wie ein Ankauf grundsätzlich abläuft, erklärt der Beitrag [Seriöser LKW Ankauf](blog-lkw-ankauf).
 
 ## Was ist ein gebrauchter Kipper wert? Oft weniger, als Verkäufer erwarten
 

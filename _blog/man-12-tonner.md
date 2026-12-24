@@ -16,7 +16,7 @@ Der 12-Tonner ist die Klasse zwischen dem 7,5-Tonner und dem schweren LKW. Er tr
 
 Uns werden regelmäßig MAN 12-Tonner zum Ankauf angeboten, oft mit der Frage, was die Zahlen und Buchstaben auf der Tür bedeuten. Hier erklären wir es, dazu die Unterschiede zwischen TGL und TGM und die Generationen seit 2005.
 
-**Sie möchten einen MAN 12-Tonner verkaufen?** Wir kaufen TGL und TGM von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten einen MAN 12-Tonner verkaufen?** Wir kaufen TGL und TGM von Unternehmen an, einzeln oder als ganze Flotte: [LKW Ankauf](lkw-verkaufen).
 
 ## TGL oder TGM: Wo liegt der Unterschied?
 

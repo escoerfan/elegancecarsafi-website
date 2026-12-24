@@ -16,7 +16,7 @@ Von vorne sehen sie sich ähnlich: dasselbe Fahrerhaus mit dem großen Stern, di
 
 Wir bringen langjährige Erfahrung im [Fahrzeughandel](lkw-handel) mit, und beide Baureihen kommen bei uns regelmäßig auf den Hof. In diesem Beitrag zeigen wir, woran Sie die beiden unterscheiden, was technisch dahintersteckt und worauf es beim Verkauf ankommt.
 
-**Sie möchten einen Arocs oder Actros verkaufen?** Wir kaufen beide von Bauunternehmen und Speditionen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten einen Arocs oder Actros verkaufen?** Wir kaufen beide von Bauunternehmen und Speditionen an, einzeln oder als ganze Flotte: [LKW Ankauf](lkw-verkaufen).
 
 ## Kurz gesagt
 

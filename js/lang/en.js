@@ -1714,5 +1714,23 @@
   /* ---- SEO nach GSC 24.12.2026 ---- */
   "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Sell your van: we buy Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Sell commercial vehicles: we buy trucks, buses, machinery | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge verkaufen & Ankauf": "Sell commercial vehicles & vehicle buying"
+  "Nutzfahrzeuge verkaufen & Ankauf": "Sell commercial vehicles & vehicle buying",
+
+  /* ---- LKW verkaufen + LKW Ankauf (24.12.2026) ---- */
+  "Seriöser LKW Ankauf: Käufer erkennen, LKW Wert einschätzen | ECS Exclusive Commerce Services GmbH": "Reputable Truck Buyers: How to Spot Them and Estimate Truck Value | ECS Exclusive Commerce Services GmbH",
+  "Wir kaufen LKW: aktuelle Gesuche im Überblick | ECS Exclusive Commerce Services GmbH": "We Buy Trucks: Current Wanted List | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: gebrauchte LKW kaufen beim Händler | ECS Exclusive Commerce Services GmbH": "Truck Trading: Buy Used Trucks From a Dealer | ECS Exclusive Commerce Services GmbH",
+  "Zum LKW Ankauf für alle Fahrzeuge": "Sell any other truck to us",
+  "LKW Wert": "Truck value",
+  "Was ist mein LKW wert?": "What is my truck worth?",
+  "LKW anbieten": "Offer your truck",
+  "Ratgeber: LKW Wert ermitteln": "Guide: estimating truck value",
+  "LKW verkaufen in fünf Schritten": "Sell your truck in five steps",
+  "Ohne Inserat und ohne Wartezeit: So verkaufen Sie Ihren LKW direkt an uns.": "No advert and no waiting: how to sell your truck directly to us.",
+  "LKW verkaufen: Checkliste vor der Übergabe": "Selling a truck: checklist before handover",
+  "Sie möchten einen gebrauchten LKW verkaufen? Wir kaufen LKW von Speditionen und Unternehmen an, deutschlandweit und in der Region Hannover.": "Would you like to sell a used truck? We buy trucks from haulage companies and businesses, all over Germany and in the Hanover region.",
+  "Ob Sattelzugmaschine, Verteiler-LKW oder Kipper: Bei unserem LKW Ankauf bekommen Sie ein klares Angebot, einen verbindlichen Kaufvertrag und die Abholung durch unsere Fahrer.": "Whether tractor unit, distribution truck or tipper: when we buy your truck, you get a clear offer, a binding purchase contract and collection by our drivers.",
+  "Unser LKW Ankauf gilt deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Unser Sitz liegt bei Hannover: Auch in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover kaufen wir LKW an. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "We buy trucks all over Germany, from Hamburg and Bremen via North Rhine-Westphalia to Bavaria and Berlin, as well as in Austria, Switzerland and the Czech Republic – from a single vehicle to the complete fleet of a haulage company. We are based near Hanover and also buy trucks in Hanover, Langenhagen, Garbsen, Laatzen and the whole Hanover region. Because we export ourselves, we also buy trucks for export.",
+  "Der Wert eines gebrauchten LKW hängt vor allem von Baujahr, Kilometerstand, Euro-Norm, Leistung und Aufbau ab. Auch die Nachfrage zählt: Gängige Sattelzugmaschinen und Verteiler-LKW finden leichter einen Käufer als Fahrzeuge mit seltenem Spezialaufbau.": "The value of a used truck depends mainly on its year of manufacture, mileage, Euro emission standard, power and body. Demand matters too: common tractor units and distribution trucks find a buyer more easily than vehicles with a rare special body.",
+  "Preise aus Inseraten sind nur ein Anhaltspunkt. Sie zeigen, was verlangt wird, und nicht, was am Ende bezahlt wurde. Was Ihr LKW im Ankauf bringt, sehen Sie an einem konkreten Angebot. Das bekommen Sie von uns in den meisten Fällen noch am selben Tag.": "Prices in adverts are only a guide. They show what is being asked, not what was paid in the end. A concrete offer shows you what your truck will fetch. In most cases, you will receive ours on the same day."
 };

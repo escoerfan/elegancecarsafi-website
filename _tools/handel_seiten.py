@@ -77,9 +77,9 @@ SEITEN = {
     ),
     'lkw-handel': dict(
         verkauf2='Ob Koffer, Plane, Kipper oder Zugmaschine: Nennen Sie uns Aufbau, Gewichtsklasse und Einsatz. Weil wir laufend LKW ankaufen, kommen passende Fahrzeuge regelmäßig nach.',
-        titel='LKW Handel: LKW Ankauf und LKW Verkauf',
-        beschreibung='LKW Handel der ECS Exclusive Commerce Services GmbH bei Hannover: LKW Verkauf und LKW Ankauf deutschlandweit, dazu Export. '
-                     'Gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger.',
+        titel='LKW Handel: gebrauchte LKW kaufen beim Händler',
+        beschreibung='LKW Handel bei Hannover: gebrauchte LKW, Sattelzugmaschinen, Kipper und Auflieger vom Händler kaufen, '
+                     'mit Besichtigung nach Termin und Export.',
         eyebrow='LKW Händler bei Hannover', h1='LKW Handel',
         lead='LKW Ankauf, LKW Verkauf und Export.',
         intro='Die ECS Exclusive Commerce Services GmbH handelt mit gebrauchten LKW: vom 7,5-Tonner über Kipper bis zur Sattelzugmaschine. '

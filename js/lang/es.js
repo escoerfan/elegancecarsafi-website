@@ -1698,5 +1698,23 @@
   /* ---- SEO nach GSC 24.12.2026 ---- */
   "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Vender furgoneta: compra de Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Vender vehículos industriales: compra de camiones, autobuses, maquinaria | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge verkaufen & Ankauf": "Vender vehículos industriales y compra"
+  "Nutzfahrzeuge verkaufen & Ankauf": "Vender vehículos industriales y compra",
+
+  /* ---- LKW verkaufen + LKW Ankauf (24.12.2026) ---- */
+  "Seriöser LKW Ankauf: Käufer erkennen, LKW Wert einschätzen | ECS Exclusive Commerce Services GmbH": "Compra seria de camiones: reconocer al comprador y estimar el valor | ECS Exclusive Commerce Services GmbH",
+  "Wir kaufen LKW: aktuelle Gesuche im Überblick | ECS Exclusive Commerce Services GmbH": "Compramos camiones: búsquedas actuales | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: gebrauchte LKW kaufen beim Händler | ECS Exclusive Commerce Services GmbH": "Comercio de camiones: camiones usados de concesionario | ECS Exclusive Commerce Services GmbH",
+  "Zum LKW Ankauf für alle Fahrzeuge": "Compra de todo tipo de camiones",
+  "LKW Wert": "Valor del camión",
+  "Was ist mein LKW wert?": "¿Cuánto vale mi camión?",
+  "LKW anbieten": "Ofrecer camión",
+  "Ratgeber: LKW Wert ermitteln": "Guía: calcular el valor de un camión",
+  "LKW verkaufen in fünf Schritten": "Vender su camión en cinco pasos",
+  "Ohne Inserat und ohne Wartezeit: So verkaufen Sie Ihren LKW direkt an uns.": "Sin anuncio y sin esperas: así nos vende su camión directamente.",
+  "LKW verkaufen: Checkliste vor der Übergabe": "Vender un camión: lista de comprobación antes de la entrega",
+  "Sie möchten einen gebrauchten LKW verkaufen? Wir kaufen LKW von Speditionen und Unternehmen an, deutschlandweit und in der Region Hannover.": "¿Quiere vender un camión usado? Compramos camiones a empresas de transporte y otras compañías en toda Alemania y en la región de Hannover.",
+  "Ob Sattelzugmaschine, Verteiler-LKW oder Kipper: Bei unserem LKW Ankauf bekommen Sie ein klares Angebot, einen verbindlichen Kaufvertrag und die Abholung durch unsere Fahrer.": "Ya sea cabeza tractora, camión de distribución o volquete: al vendernos su camión recibe una oferta clara, un contrato de compraventa vinculante y la recogida por nuestros conductores.",
+  "Unser LKW Ankauf gilt deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Unser Sitz liegt bei Hannover: Auch in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover kaufen wir LKW an. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Compramos camiones en toda Alemania, desde Hamburgo y Bremen, pasando por Renania del Norte-Westfalia, hasta Baviera y Berlín, además de en Austria, Suiza y la República Checa, desde un solo vehículo hasta la flota completa de una empresa de transporte. Nuestra sede está cerca de Hannover: también compramos camiones en Hannover, Langenhagen, Garbsen, Laatzen y toda la región de Hannover. Como exportamos nosotros mismos, también compramos camiones para la exportación.",
+  "Der Wert eines gebrauchten LKW hängt vor allem von Baujahr, Kilometerstand, Euro-Norm, Leistung und Aufbau ab. Auch die Nachfrage zählt: Gängige Sattelzugmaschinen und Verteiler-LKW finden leichter einen Käufer als Fahrzeuge mit seltenem Spezialaufbau.": "El valor de un camión usado depende sobre todo del año de fabricación, el kilometraje, la norma Euro, la potencia y la carrocería. También cuenta la demanda: las cabezas tractoras y los camiones de distribución habituales encuentran comprador con más facilidad que los vehículos con una carrocería especial poco común.",
+  "Preise aus Inseraten sind nur ein Anhaltspunkt. Sie zeigen, was verlangt wird, und nicht, was am Ende bezahlt wurde. Was Ihr LKW im Ankauf bringt, sehen Sie an einem konkreten Angebot. Das bekommen Sie von uns in den meisten Fällen noch am selben Tag.": "Los precios de los anuncios son solo una orientación. Muestran lo que se pide, no lo que se pagó al final. Lo que obtendrá por su camión lo verá en una oferta concreta. En la mayoría de los casos, la recibirá de nosotros el mismo día."
 };

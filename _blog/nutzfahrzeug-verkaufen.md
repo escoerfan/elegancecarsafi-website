@@ -24,7 +24,7 @@ In diesem Beitrag vergleichen wir die fünf Wege, ein gebrauchtes Nutzfahrzeug z
 
 ### 2. Ankauf durch einen Händler
 
-Beim Nutzfahrzeug Ankauf verkaufen Sie direkt an einen Händler. Sie bekommen schnell einen konkreten Preis und schließen einen Vertrag. Der Händler kalkuliert seinen Weiterverkauf mit ein, dafür sparen Sie Zeit und Aufwand. Wie das im Einzelnen abläuft und woran Sie einen seriösen Käufer erkennen, lesen Sie in unserem Beitrag zum [LKW Ankauf](blog-lkw-ankauf).
+Beim Nutzfahrzeug Ankauf verkaufen Sie direkt an einen Händler. Sie bekommen schnell einen konkreten Preis und schließen einen Vertrag. Der Händler kalkuliert seinen Weiterverkauf mit ein, dafür sparen Sie Zeit und Aufwand. Wie das im Einzelnen abläuft und woran Sie einen seriösen Käufer erkennen, lesen Sie in unserem Beitrag [Seriöser LKW Ankauf](blog-lkw-ankauf).
 
 ### 3. Inzahlungnahme beim Kauf eines anderen Fahrzeugs
 

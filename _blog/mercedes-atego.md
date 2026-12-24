@@ -16,7 +16,7 @@ Der Atego ist der LKW, den man jeden Tag sieht und selten bewusst wahrnimmt. Er 
 
 Wir bringen langjährige Erfahrung im Fahrzeughandel mit, und der Atego gehört zu den Fahrzeugen, die uns am häufigsten angeboten werden. In diesem Beitrag erklären wir, was die Zahlen auf der Tür bedeuten, wie Sie die Generation erkennen und was beim Verkauf zählt.
 
-**Sie möchten einen Atego verkaufen?** Wir kaufen Verteiler-LKW von Unternehmen an, einzeln oder als ganze Flotte: [LKW verkaufen](lkw-verkaufen).
+**Sie möchten einen Atego verkaufen?** Wir kaufen Verteiler-LKW von Unternehmen an, einzeln oder als ganze Flotte: [LKW Ankauf](lkw-verkaufen).
 
 ## Was ist der Atego?
 

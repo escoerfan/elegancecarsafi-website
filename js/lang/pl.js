@@ -1698,5 +1698,23 @@
   /* ---- SEO nach GSC 24.12.2026 ---- */
   "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Sprzedaj samochód dostawczy: skup Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Sprzedaj pojazdy użytkowe: skup ciężarówek, autobusów, maszyn | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge verkaufen & Ankauf": "Sprzedaż i skup pojazdów użytkowych"
+  "Nutzfahrzeuge verkaufen & Ankauf": "Sprzedaż i skup pojazdów użytkowych",
+
+  /* ---- LKW verkaufen + LKW Ankauf (24.12.2026) ---- */
+  "Seriöser LKW Ankauf: Käufer erkennen, LKW Wert einschätzen | ECS Exclusive Commerce Services GmbH": "Rzetelny skup ciężarówek: jak rozpoznać kupującego i ocenić wartość | ECS Exclusive Commerce Services GmbH",
+  "Wir kaufen LKW: aktuelle Gesuche im Überblick | ECS Exclusive Commerce Services GmbH": "Kupujemy ciężarówki: aktualnie poszukiwane pojazdy | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: gebrauchte LKW kaufen beim Händler | ECS Exclusive Commerce Services GmbH": "Handel ciężarówkami: używane ciężarówki od dealera | ECS Exclusive Commerce Services GmbH",
+  "Zum LKW Ankauf für alle Fahrzeuge": "Skup wszystkich ciężarówek",
+  "LKW Wert": "Wartość ciężarówki",
+  "Was ist mein LKW wert?": "Ile jest warta moja ciężarówka?",
+  "LKW anbieten": "Zaoferuj ciężarówkę",
+  "Ratgeber: LKW Wert ermitteln": "Poradnik: jak określić wartość ciężarówki",
+  "LKW verkaufen in fünf Schritten": "Sprzedaż ciężarówki w pięciu krokach",
+  "Ohne Inserat und ohne Wartezeit: So verkaufen Sie Ihren LKW direkt an uns.": "Bez ogłoszenia i bez czekania: tak sprzedasz ciężarówkę bezpośrednio nam.",
+  "LKW verkaufen: Checkliste vor der Übergabe": "Sprzedaż ciężarówki: lista kontrolna przed przekazaniem",
+  "Sie möchten einen gebrauchten LKW verkaufen? Wir kaufen LKW von Speditionen und Unternehmen an, deutschlandweit und in der Region Hannover.": "Chcesz sprzedać używaną ciężarówkę? Skupujemy ciężarówki od firm spedycyjnych i przedsiębiorstw w całych Niemczech i w regionie Hanoweru.",
+  "Ob Sattelzugmaschine, Verteiler-LKW oder Kipper: Bei unserem LKW Ankauf bekommen Sie ein klares Angebot, einen verbindlichen Kaufvertrag und die Abholung durch unsere Fahrer.": "Ciągnik siodłowy, ciężarówka dystrybucyjna czy wywrotka: w naszym skupie otrzymasz jasną ofertę, wiążącą umowę kupna i odbiór przez naszych kierowców.",
+  "Unser LKW Ankauf gilt deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Unser Sitz liegt bei Hannover: Auch in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover kaufen wir LKW an. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Skupujemy ciężarówki w całych Niemczech, od Hamburga i Bremy przez Nadrenię Północną-Westfalię po Bawarię i Berlin, a także w Austrii, Szwajcarii i Czechach – od pojedynczego pojazdu po kompletną flotę firmy spedycyjnej. Nasza siedziba znajduje się koło Hanoweru: skupujemy ciężarówki także w Hanowerze, Langenhagen, Garbsen, Laatzen i całym regionie Hanoweru. Ponieważ sami eksportujemy, skupujemy także ciężarówki na eksport.",
+  "Der Wert eines gebrauchten LKW hängt vor allem von Baujahr, Kilometerstand, Euro-Norm, Leistung und Aufbau ab. Auch die Nachfrage zählt: Gängige Sattelzugmaschinen und Verteiler-LKW finden leichter einen Käufer als Fahrzeuge mit seltenem Spezialaufbau.": "Wartość używanej ciężarówki zależy przede wszystkim od rocznika, przebiegu, normy Euro, mocy i zabudowy. Liczy się też popyt: popularne ciągniki siodłowe i ciężarówki dystrybucyjne łatwiej znajdują nabywcę niż pojazdy z rzadką zabudową specjalną.",
+  "Preise aus Inseraten sind nur ein Anhaltspunkt. Sie zeigen, was verlangt wird, und nicht, was am Ende bezahlt wurde. Was Ihr LKW im Ankauf bringt, sehen Sie an einem konkreten Angebot. Das bekommen Sie von uns in den meisten Fällen noch am selben Tag.": "Ceny z ogłoszeń to tylko punkt odniesienia. Pokazują, ile ktoś żąda, a nie ile ostatecznie zapłacono. Ile uzyskasz za swoją ciężarówkę, pokaże konkretna oferta. W większości przypadków otrzymasz ją od nas jeszcze tego samego dnia."
 };

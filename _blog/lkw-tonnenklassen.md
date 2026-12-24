@@ -150,4 +150,4 @@ So läuft es ab:
 4. Nach Ihrer Zusage erstellen wir den Kaufvertrag und schließen das Geschäft ab.
 5. Wir holen das Fahrzeug ab, deutschlandweit.
 
-Mehr zum Ablauf lesen Sie im Beitrag [LKW Ankauf](blog-lkw-ankauf), alle Fahrzeugtypen finden Sie unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf). Sie möchten Ihren LKW verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.
+Wie der Verkauf an uns abläuft, steht auf der Seite [LKW Ankauf](lkw-verkaufen), Hintergründe im Beitrag [So erkennen Sie einen seriösen Käufer](blog-lkw-ankauf). Alle Fahrzeugtypen finden Sie unter [Nutzfahrzeuge Ankauf](nutzfahrzeug-ankauf). Sie möchten Ihren LKW verkaufen? [Schreiben Sie uns](kontakt) oder rufen Sie an.

@@ -1698,5 +1698,23 @@
   /* ---- SEO nach GSC 24.12.2026 ---- */
   "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Продати фургон: викуп Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Продати комерційний транспорт: викуп вантажівок, автобусів, спецтехніки | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge verkaufen & Ankauf": "Продаж і викуп комерційного транспорту"
+  "Nutzfahrzeuge verkaufen & Ankauf": "Продаж і викуп комерційного транспорту",
+
+  /* ---- LKW verkaufen + LKW Ankauf (24.12.2026) ---- */
+  "Seriöser LKW Ankauf: Käufer erkennen, LKW Wert einschätzen | ECS Exclusive Commerce Services GmbH": "Надійний викуп вантажівок: як розпізнати покупця та оцінити вартість | ECS Exclusive Commerce Services GmbH",
+  "Wir kaufen LKW: aktuelle Gesuche im Überblick | ECS Exclusive Commerce Services GmbH": "Купуємо вантажівки: актуальні запити | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: gebrauchte LKW kaufen beim Händler | ECS Exclusive Commerce Services GmbH": "Торгівля вантажівками: вживані вантажівки від дилера | ECS Exclusive Commerce Services GmbH",
+  "Zum LKW Ankauf für alle Fahrzeuge": "Викуп усіх вантажівок",
+  "LKW Wert": "Вартість вантажівки",
+  "Was ist mein LKW wert?": "Скільки коштує моя вантажівка?",
+  "LKW anbieten": "Запропонувати вантажівку",
+  "Ratgeber: LKW Wert ermitteln": "Порадник: як визначити вартість вантажівки",
+  "LKW verkaufen in fünf Schritten": "Продаж вантажівки за п’ять кроків",
+  "Ohne Inserat und ohne Wartezeit: So verkaufen Sie Ihren LKW direkt an uns.": "Без оголошення та без очікування: як продати вантажівку безпосередньо нам.",
+  "LKW verkaufen: Checkliste vor der Übergabe": "Продаж вантажівки: перелік справ перед передачею",
+  "Sie möchten einen gebrauchten LKW verkaufen? Wir kaufen LKW von Speditionen und Unternehmen an, deutschlandweit und in der Region Hannover.": "Бажаєте продати вживану вантажівку? Ми викуповуємо вантажівки в транспортних компаній і підприємств по всій Німеччині та в регіоні Ганновер.",
+  "Ob Sattelzugmaschine, Verteiler-LKW oder Kipper: Bei unserem LKW Ankauf bekommen Sie ein klares Angebot, einen verbindlichen Kaufvertrag und die Abholung durch unsere Fahrer.": "Сідельний тягач, розвізна вантажівка чи самоскид: продаючи нам, ви отримуєте чітку пропозицію, обов’язковий договір купівлі-продажу та вивезення нашими водіями.",
+  "Unser LKW Ankauf gilt deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Unser Sitz liegt bei Hannover: Auch in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover kaufen wir LKW an. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "Ми викуповуємо вантажівки по всій Німеччині, від Гамбурга й Бремена через Північний Рейн-Вестфалію до Баварії та Берліна, а також в Австрії, Швейцарії та Чехії – від однієї машини до всього парку транспортної компанії. Ми розташовані поблизу Ганновера й викуповуємо вантажівки також у Ганновері, Лангенгагені, Гарбсені, Лаацені та по всьому регіону Ганновер. Оскільки ми самі займаємося експортом, ми викуповуємо й вантажівки на експорт.",
+  "Der Wert eines gebrauchten LKW hängt vor allem von Baujahr, Kilometerstand, Euro-Norm, Leistung und Aufbau ab. Auch die Nachfrage zählt: Gängige Sattelzugmaschinen und Verteiler-LKW finden leichter einen Käufer als Fahrzeuge mit seltenem Spezialaufbau.": "Вартість вживаної вантажівки залежить насамперед від року випуску, пробігу, норми Euro, потужності та кузова. Важливий і попит: поширені сідельні тягачі та розвізні вантажівки легше знаходять покупця, ніж машини з рідкісним спеціальним кузовом.",
+  "Preise aus Inseraten sind nur ein Anhaltspunkt. Sie zeigen, was verlangt wird, und nicht, was am Ende bezahlt wurde. Was Ihr LKW im Ankauf bringt, sehen Sie an einem konkreten Angebot. Das bekommen Sie von uns in den meisten Fällen noch am selben Tag.": "Ціни в оголошеннях – лише орієнтир. Вони показують, скільки просять, а не скільки зрештою заплатили. Скільки ви отримаєте за свою вантажівку, покаже конкретна пропозиція. Здебільшого ви отримаєте її від нас того самого дня."
 };

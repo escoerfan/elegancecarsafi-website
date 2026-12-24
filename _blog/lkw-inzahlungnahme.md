@@ -55,7 +55,7 @@ Händler B bietet für Ihr Altfahrzeug fast die Hälfte weniger und ist unter de
 ## Wann der getrennte Verkauf besser ist
 
 - **Der Händler hat keinen Absatz für Ihr Fahrzeug:** Das betrifft oft andere Marken, ältere Euro-Normen und Sonderaufbauten. Er verkauft es dann selbst an einen Großhändler weiter und rechnet dessen Spanne vorher ein.
-- **Sie brauchen keinen Ersatz:** Ohne Neukauf gibt es nichts zu verrechnen. Dann ist der [LKW Ankauf](blog-lkw-ankauf) der direkte Weg.
+- **Sie brauchen keinen Ersatz:** Ohne Neukauf gibt es nichts zu verrechnen. Dann ist der [LKW Ankauf](lkw-verkaufen) der direkte Weg.
 - **Die Lieferzeit ist lang:** Je länger die Übergabe entfernt liegt, desto unsicherer ist der vereinbarte Wert.
 - **Sie möchten mehrere Fahrzeuge abgeben:** Dann lohnt sich ein gemeinsames Angebot, wie wir es im Beitrag zum [Flottenverkauf im Paket](blog-flottenverkauf-im-paket) beschreiben.
 

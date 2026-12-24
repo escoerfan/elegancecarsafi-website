@@ -1698,5 +1698,23 @@
   /* ---- SEO nach GSC 24.12.2026 ---- */
   "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "بيع فان نقل: نشتري Sprinter وCrafter وTransit | ECS Exclusive Commerce Services GmbH",
   "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "بيع المركبات التجارية: شراء الشاحنات والحافلات ومعدات البناء | ECS Exclusive Commerce Services GmbH",
-  "Nutzfahrzeuge verkaufen & Ankauf": "بيع وشراء المركبات التجارية"
+  "Nutzfahrzeuge verkaufen & Ankauf": "بيع وشراء المركبات التجارية",
+
+  /* ---- LKW verkaufen + LKW Ankauf (24.12.2026) ---- */
+  "Seriöser LKW Ankauf: Käufer erkennen, LKW Wert einschätzen | ECS Exclusive Commerce Services GmbH": "شراء الشاحنات الموثوق: كيف تتعرّفون على المشتري وتقدّرون القيمة | ECS Exclusive Commerce Services GmbH",
+  "Wir kaufen LKW: aktuelle Gesuche im Überblick | ECS Exclusive Commerce Services GmbH": "نشتري الشاحنات: الطلبات الحالية | ECS Exclusive Commerce Services GmbH",
+  "LKW Handel: gebrauchte LKW kaufen beim Händler | ECS Exclusive Commerce Services GmbH": "تجارة الشاحنات: شاحنات مستعملة من التاجر | ECS Exclusive Commerce Services GmbH",
+  "Zum LKW Ankauf für alle Fahrzeuge": "شراء جميع أنواع الشاحنات",
+  "LKW Wert": "قيمة الشاحنة",
+  "Was ist mein LKW wert?": "كم تساوي شاحنتي؟",
+  "LKW anbieten": "اعرضوا شاحنتكم",
+  "Ratgeber: LKW Wert ermitteln": "دليل: تقدير قيمة الشاحنة",
+  "LKW verkaufen in fünf Schritten": "بيع الشاحنة في خمس خطوات",
+  "Ohne Inserat und ohne Wartezeit: So verkaufen Sie Ihren LKW direkt an uns.": "دون إعلان ودون انتظار: هكذا تبيعون شاحنتكم لنا مباشرة.",
+  "LKW verkaufen: Checkliste vor der Übergabe": "بيع الشاحنة: قائمة التحقق قبل التسليم",
+  "Sie möchten einen gebrauchten LKW verkaufen? Wir kaufen LKW von Speditionen und Unternehmen an, deutschlandweit und in der Region Hannover.": "هل ترغبون في بيع شاحنة مستعملة؟ نشتري الشاحنات من شركات الشحن والشركات في جميع أنحاء ألمانيا وفي منطقة هانوفر.",
+  "Ob Sattelzugmaschine, Verteiler-LKW oder Kipper: Bei unserem LKW Ankauf bekommen Sie ein klares Angebot, einen verbindlichen Kaufvertrag und die Abholung durch unsere Fahrer.": "سواء كانت شاحنة جرّ أو شاحنة توزيع أو قلّابًا: عند بيعها لنا تحصلون على عرض واضح وعقد شراء مُلزِم واستلام المركبة من قِبل سائقينا.",
+  "Unser LKW Ankauf gilt deutschlandweit, von Hamburg und Bremen über NRW bis Bayern und Berlin, außerdem in Österreich, der Schweiz und Tschechien – vom einzelnen Fahrzeug bis zur kompletten Flotte einer Spedition. Unser Sitz liegt bei Hannover: Auch in Hannover, Langenhagen, Garbsen, Laatzen und der ganzen Region Hannover kaufen wir LKW an. Weil wir selbst exportieren, kaufen wir auch LKW für den Export an.": "نشتري الشاحنات في جميع أنحاء ألمانيا، من هامبورغ وبريمن مرورًا بشمال الراين-وستفاليا حتى بافاريا وبرلين، وكذلك في النمسا وسويسرا والتشيك – من مركبة واحدة حتى الأسطول الكامل لشركة شحن. يقع مقرنا بالقرب من هانوفر، ونشتري الشاحنات أيضًا في هانوفر ولانغنهاغن وغاربسن ولاتسن وفي منطقة هانوفر بأكملها. ولأننا نصدّر بأنفسنا، نشتري أيضًا شاحنات للتصدير.",
+  "Der Wert eines gebrauchten LKW hängt vor allem von Baujahr, Kilometerstand, Euro-Norm, Leistung und Aufbau ab. Auch die Nachfrage zählt: Gängige Sattelzugmaschinen und Verteiler-LKW finden leichter einen Käufer als Fahrzeuge mit seltenem Spezialaufbau.": "تعتمد قيمة الشاحنة المستعملة أساسًا على سنة الصنع وعدد الكيلومترات ومعيار Euro والقدرة ونوع الهيكل. كما أن الطلب مهم: فرؤوس القاطرات وشاحنات التوزيع الشائعة تجد مشتريًا بسهولة أكبر من المركبات ذات الهياكل الخاصة النادرة.",
+  "Preise aus Inseraten sind nur ein Anhaltspunkt. Sie zeigen, was verlangt wird, und nicht, was am Ende bezahlt wurde. Was Ihr LKW im Ankauf bringt, sehen Sie an einem konkreten Angebot. Das bekommen Sie von uns in den meisten Fällen noch am selben Tag.": "الأسعار في الإعلانات مجرد مؤشر. فهي تُظهر السعر المطلوب، لا ما دُفع في النهاية. أما ما ستحصلون عليه مقابل شاحنتكم فيوضحه عرض محدد، وتتلقونه منا في معظم الحالات في اليوم نفسه."
 };
