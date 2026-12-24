@@ -171,6 +171,7 @@
   .kauf-card:hover .kauf-card__more { text-decoration-color: var(--ink); }
 }
 .kauf__item--cta { grid-column: span 2; }
+.kauf__item--single { grid-column: auto; }   /* /lkw-verkaufen: fünf Karten + Feld = 2 volle Reihen */
 .kauf-cta {
   display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start;
   padding: clamp(28px, 4vw, 56px);

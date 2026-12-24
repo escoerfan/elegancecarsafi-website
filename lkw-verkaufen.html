@@ -34,9 +34,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.min.css?v=20261220e">
-<link rel="stylesheet" href="css/fahrzeugtypen.min.css?v=20261217b">
+<link rel="stylesheet" href="css/fahrzeugtypen.min.css?v=20261224a">
 
-<script src="js/i18n.min.js?v=20261224b"></script>
+<script src="js/i18n.min.js?v=20261224c"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"conservative"}]}</script>
 <!-- schema:start -->
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -716,55 +716,89 @@
 </section>
 
 <!-- ========================================================= Fahrzeugtypen -->
-<section class="typo" id="fahrzeugtypen">
+<section class="kauf" id="fahrzeugtypen">
   <div class="container">
-    <div class="typo__head reveal">
-      <p class="eyebrow">Fahrzeugtypen</p>
-      <div>
-        <h2 class="h2">LKW Ankauf nach Fahrzeugart</h2>
-        <p class="lead">Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.</p>
-      </div>
-      <a class="btn btn--primary" href="#anfrage">Fahrzeug anbieten</a>
+    <div class="kauf__head reveal">
+      <p class="eyebrow eyebrow--center">Fahrzeugtypen</p>
+      <h2 class="h2">LKW Ankauf nach Fahrzeugart</h2>
+      <p class="lead">Je genauer Ihre Angaben sind, desto konkreter wird unser Angebot. Darauf kommt es je nach LKW an.</p>
     </div>
-    <ul class="typo__list">
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Sattelzugmaschinen</h3>
+    <ul class="kauf__grid">
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="#anfrage">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-actros-sattelzug-720.avif 720w, assets/img/opt/angebot-actros-sattelzug-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-actros-sattelzug-720.webp 720w, assets/img/opt/angebot-actros-sattelzug-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-actros-sattelzug-1320.jpg" srcset="assets/img/opt/angebot-actros-sattelzug-720.jpg 720w, assets/img/opt/angebot-actros-sattelzug-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchte Mercedes-Benz Actros 4x2 Sattelzugmaschine mit hohem Fahrerhaus und Lampenbügel" width="1320" height="685" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.</p>
-        </div>
+          <h3 class="kauf-card__title">Sattelzugmaschinen</h3>
+          <p class="kauf-card__text">Zugmaschinen mit zwei oder drei Achsen für Fernverkehr, Verteilerverkehr und Baustelle. Für das Angebot zählen Erstzulassung, Kilometerstand, Leistung, Euro-Norm und Fahrerhaus.</p>
+          <span class="kauf-card__more" aria-hidden="true">Fahrzeug anbieten</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Kipper und Baustellen-LKW</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="#anfrage">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/blog-actros-2646-kipper-front-720.avif 720w, assets/img/opt/blog-actros-2646-kipper-front-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/blog-actros-2646-kipper-front-720.webp 720w, assets/img/opt/blog-actros-2646-kipper-front-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/blog-actros-2646-kipper-front-1448.jpg" srcset="assets/img/opt/blog-actros-2646-kipper-front-720.jpg 720w, assets/img/opt/blog-actros-2646-kipper-front-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Silberner Mercedes-Benz Actros 2646 Dreiachs-Kipper mit angehobener Kippbrücke, frontal" width="1448" height="1086" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.</p>
-        </div>
+          <h3 class="kauf-card__title">Kipper und Baustellen-LKW</h3>
+          <p class="kauf-card__text">Dreiseitenkipper, Hinterkipper, Absetz- und Abrollkipper. Nennen Sie uns neben den Fahrzeugdaten auch Achskonfiguration, Hersteller und Baujahr des Aufbaus.</p>
+          <span class="kauf-card__more" aria-hidden="true">Fahrzeug anbieten</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Koffer- und Verteiler-LKW</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="#anfrage">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-atego-koffer-720.avif 720w, assets/img/opt/angebot-atego-koffer-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-atego-koffer-720.webp 720w, assets/img/opt/angebot-atego-koffer-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-atego-koffer-1320.jpg" srcset="assets/img/opt/angebot-atego-koffer-720.jpg 720w, assets/img/opt/angebot-atego-koffer-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter Mercedes-Benz Atego 1224 Verteiler-LKW mit Kofferaufbau und Lampenbügel" width="1320" height="945" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.</p>
-        </div>
+          <h3 class="kauf-card__title">Koffer- und Verteiler-LKW</h3>
+          <p class="kauf-card__text">Koffer, Kühlkoffer, Plane und Pritsche vom 7,5-Tonner bis zum 18-Tonner. Wichtig sind Aufbaumaße, Ladebordwand und bei Kühlkoffern die Betriebsstunden des Kühlaggregats.</p>
+          <span class="kauf-card__more" aria-hidden="true">Fahrzeug anbieten</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">LKW mit Ladekran</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="#anfrage">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/blog-man-tgx-kran-720.avif 720w, assets/img/opt/blog-man-tgx-kran-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/blog-man-tgx-kran-720.webp 720w, assets/img/opt/blog-man-tgx-kran-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/blog-man-tgx-kran-1448.jpg" srcset="assets/img/opt/blog-man-tgx-kran-720.jpg 720w, assets/img/opt/blog-man-tgx-kran-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Weißer MAN TGX Dreiachser mit Pritsche, Ladekran und Pritschen-Anhänger" width="1448" height="1086" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.</p>
-        </div>
+          <h3 class="kauf-card__title">LKW mit Ladekran</h3>
+          <p class="kauf-card__text">Pritschen-LKW und Zugmaschinen mit Ladekran. Hersteller, Reichweite und Betriebsstunden des Krans sowie die Prüfnachweise helfen uns bei der Bewertung.</p>
+          <span class="kauf-card__more" aria-hidden="true">Fahrzeug anbieten</span>
+        </a>
       </li>
-      <li class="typo__row typo__row--plain reveal">
-        <div class="typo__body">
-          <div class="typo__name">
-            <h3 class="typo__title">Sattelauflieger und Anhänger</h3>
+      <li class="kauf__item reveal">
+        <a class="kauf-card" href="#anfrage">
+          <div class="kauf-card__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/opt/angebot-auflieger-kippmulde-720.avif 720w, assets/img/opt/angebot-auflieger-kippmulde-960.avif 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <source type="image/webp" srcset="assets/img/opt/angebot-auflieger-kippmulde-720.webp 720w, assets/img/opt/angebot-auflieger-kippmulde-960.webp 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px">
+              <img src="assets/img/opt/angebot-auflieger-kippmulde-1024.jpg" srcset="assets/img/opt/angebot-auflieger-kippmulde-720.jpg 720w, assets/img/opt/angebot-auflieger-kippmulde-960.jpg 960w" sizes="(max-width: 640px) 88vw, (max-width: 991px) 44vw, 370px" alt="Gebrauchter dreiachsiger Kippsattelauflieger mit großer Mulde, angekuppelt an eine Sattelzugmaschine" width="1024" height="768" style="object-position: 50% 50%" loading="lazy" decoding="async">
+            </picture>
           </div>
-          <p class="typo__text">Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.</p>
+          <h3 class="kauf-card__title">Sattelauflieger und Anhänger</h3>
+          <p class="kauf-card__text">Planen-, Koffer- und Kippauflieger sowie Anhänger, am besten zusammen mit der Zugmaschine. Geben Sie nur den Auflieger ab, sprechen Sie uns an.</p>
+          <span class="kauf-card__more" aria-hidden="true">Fahrzeug anbieten</span>
+        </a>
+      </li>
+      <li class="kauf__item kauf__item--cta kauf__item--single reveal">
+        <div class="kauf-cta">
+          <h3 class="kauf-cta__title">Ihr LKW ist nicht dabei?</h3>
+          <p class="kauf-cta__text">Sprechen Sie uns an. Wir kaufen LKW aller Gewichtsklassen und Aufbauarten an.</p>
+          <a class="btn btn--dark" href="#anfrage">Fahrzeug anbieten</a>
         </div>
       </li>
     </ul>
