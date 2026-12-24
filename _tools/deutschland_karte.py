@@ -2,7 +2,9 @@
 """Deutschlandkarte für /nutzfahrzeug-ankauf: Linien nur zwischen den Bundesländern, kein Umriss außen (24.12.2026).
 
 Liest die Länderflächen aus assets/img/deutschland-karte.svg, zeichnet nur Linien mit Land auf beiden Seiten,
-schreibt die SVG neu und rastert sie nach deutschland-karte-600.webp und -1260.webp (transparent).
+Farben und Linien wie der Export-Globus (js/export-globe.js): Land flach #9c9d98 (globus-textur.webp),
+Bögen #d9d6cf mit 55 % Deckkraft, runde Enden, keine Punkte; Ländergrenzen dezent im Meer-Ton des Globus.
+Schreibt die SVG neu und rastert sie nach deutschland-karte-600.webp und -1260.webp (transparent).
 Aufruf:  python3 _tools/deutschland_karte.py [ausgabe-ordner]
 """
 import io, math, os, re, sys
@@ -11,6 +13,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SVG = os.path.join(ROOT, 'assets', 'img', 'deutschland-karte.svg')
+
+
+LAND, MEER, ROUTE = '#9c9d98', '#2d2e2b', '#d9d6cf'
 
 
 def grenzen(s, m=6, abstand=1.5):
@@ -55,10 +60,14 @@ def main():
     ziel = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(SVG)
     s = open(SVG, encoding='utf-8').read()
     kopf, rest = s.split('</defs>', 1)
-    linien = rest[rest.index('<g fill="none" stroke="#141514" stroke-opacity'):]
-    neu = (kopf + '</defs><use href="#de" fill="url(#land)" stroke="url(#land)" stroke-width=".6" stroke-linejoin="round"/>'
-           '<path id="grenzen" d="%s" fill="none" stroke="#141514" stroke-width="1.2" stroke-linejoin="round" '
-           'stroke-linecap="round"/>' % grenzen(s) + linien)
+    boegen = re.findall(r'<path d="(M[\d.]+ [\d.]+Q[^"]+)"', rest)
+    assert len(boegen) == 8
+    kopf = re.sub(r'<linearGradient[\s\S]*?</linearGradient>', '', kopf)
+    neu = (kopf + '</defs><use href="#de" fill="%s" stroke="%s" stroke-width=".6" stroke-linejoin="round"/>' % (LAND, LAND)
+           + '<path id="grenzen" d="%s" fill="none" stroke="%s" stroke-opacity=".5" stroke-width="1" '
+             'stroke-linejoin="round" stroke-linecap="round"/>' % (grenzen(s), MEER)
+           + '<g fill="none" stroke="%s" stroke-opacity=".55" stroke-width="4.4" stroke-linecap="round">' % ROUTE
+           + ''.join('<path d="%s"/>' % d for d in boegen) + '</g></svg>')
     open(os.path.join(ziel, 'deutschland-karte.svg'), 'w', encoding='utf-8').write(neu)
     with sync_playwright() as pw:
         br = pw.chromium.launch(channel='chrome')
