@@ -1686,5 +1686,17 @@
   "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "Продати вантажівку Mercedes Antos: купуємо в компаній | ECS Exclusive Commerce Services GmbH",
   "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "Продати тягач Volvo: купуємо FH і FM | ECS Exclusive Commerce Services GmbH",
   "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "Продати бетонозмішувач: купуємо вживані автобетонозмішувачі | ECS Exclusive Commerce Services GmbH",
-  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Продати вантажівку MAN: купуємо MAN із гаковим навантажувачем | ECS Exclusive Commerce Services GmbH"
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Продати вантажівку MAN: купуємо MAN із гаковим навантажувачем | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- SEO Ankaufseiten 24.12.2026 ---- */
+  "Transporter verkaufen & Transporter Ankauf": "Продаж і викуп фургонів",
+  "Linienbus verkaufen & Linienbus Ankauf": "Продаж і викуп міських автобусів",
+  "Baumaschinen & Kommunalfahrzeuge verkaufen": "Продати будівельну та комунальну техніку",
+  "Gebrauchten LKW verkaufen: aktuelle Gesuche": "Продати вживану вантажівку: що ми шукаємо",
+  "Betonmischer verkaufen": "Продати автобетонозмішувач",
+
+  /* ---- SEO nach GSC 24.12.2026 ---- */
+  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Продати фургон: викуп Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Продати комерційний транспорт: викуп вантажівок, автобусів, спецтехніки | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen & Ankauf": "Продаж і викуп комерційного транспорту"
 };

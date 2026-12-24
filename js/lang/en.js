@@ -1702,5 +1702,17 @@
   "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "Sell a Mercedes Antos Truck: We Buy from Companies | ECS Exclusive Commerce Services GmbH",
   "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "Sell a Volvo Tractor Unit: We Buy FH and FM Trucks | ECS Exclusive Commerce Services GmbH",
   "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "Sell a Concrete Mixer: We Buy Used Truck Mixers | ECS Exclusive Commerce Services GmbH",
-  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Sell a MAN Truck: We Buy MAN Hooklift Trucks | ECS Exclusive Commerce Services GmbH"
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "Sell a MAN Truck: We Buy MAN Hooklift Trucks | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- SEO Ankaufseiten 24.12.2026 ---- */
+  "Transporter verkaufen & Transporter Ankauf": "Sell your van & van buying",
+  "Linienbus verkaufen & Linienbus Ankauf": "Sell your city bus & city bus buying",
+  "Baumaschinen & Kommunalfahrzeuge verkaufen": "Sell construction machinery & municipal vehicles",
+  "Gebrauchten LKW verkaufen: aktuelle Gesuche": "Sell a used truck: what we are looking for",
+  "Betonmischer verkaufen": "Sell a concrete mixer",
+
+  /* ---- SEO nach GSC 24.12.2026 ---- */
+  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "Sell your van: we buy Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "Sell commercial vehicles: we buy trucks, buses, machinery | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen & Ankauf": "Sell commercial vehicles & vehicle buying"
 };

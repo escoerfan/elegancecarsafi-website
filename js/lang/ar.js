@@ -1686,5 +1686,17 @@
   "Mercedes Antos LKW verkaufen: Ankauf für Unternehmen | ECS Exclusive Commerce Services GmbH": "بيع شاحنة مرسيدس أنتوس: نشتري من الشركات | ECS Exclusive Commerce Services GmbH",
   "Volvo Zugmaschine verkaufen: Wir kaufen FH und FM LKW | ECS Exclusive Commerce Services GmbH": "بيع رأس قاطرة فولفو: نشتري FH وFM | ECS Exclusive Commerce Services GmbH",
   "Betonmischer verkaufen: Ankauf gebrauchter Fahrmischer | ECS Exclusive Commerce Services GmbH": "بيع خلاطة خرسانة: نشتري شاحنات الخلط المستعملة | ECS Exclusive Commerce Services GmbH",
-  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "بيع شاحنة MAN: نشتري شاحنات MAN بخطاف | ECS Exclusive Commerce Services GmbH"
+  "MAN LKW verkaufen: Ankauf von MAN Abrollkippern | ECS Exclusive Commerce Services GmbH": "بيع شاحنة MAN: نشتري شاحنات MAN بخطاف | ECS Exclusive Commerce Services GmbH",
+
+  /* ---- SEO Ankaufseiten 24.12.2026 ---- */
+  "Transporter verkaufen & Transporter Ankauf": "بيع وشراء الفانات",
+  "Linienbus verkaufen & Linienbus Ankauf": "بيع وشراء حافلات النقل العام",
+  "Baumaschinen & Kommunalfahrzeuge verkaufen": "بيع آلات البناء ومركبات البلديات",
+  "Gebrauchten LKW verkaufen: aktuelle Gesuche": "بيع شاحنة مستعملة: ما نبحث عنه حاليًا",
+  "Betonmischer verkaufen": "بيع خلاطة خرسانة",
+
+  /* ---- SEO nach GSC 24.12.2026 ---- */
+  "Transporter verkaufen: Ankauf von Sprinter, Crafter, Transit | ECS Exclusive Commerce Services GmbH": "بيع فان نقل: نشتري Sprinter وCrafter وTransit | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen: Ankauf von LKW, Bus, Baumaschinen | ECS Exclusive Commerce Services GmbH": "بيع المركبات التجارية: شراء الشاحنات والحافلات ومعدات البناء | ECS Exclusive Commerce Services GmbH",
+  "Nutzfahrzeuge verkaufen & Ankauf": "بيع وشراء المركبات التجارية"
 };
