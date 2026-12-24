@@ -786,6 +786,11 @@
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "بصفتنا تاجر مركبات تجارية من منطقة هانوفر، نبيع الحافلات السياحية وحافلات المدن والشاحنات والقاطرات وسيارات النقل المستعملة، وكذلك للتصدير. اتصلوا بنا اليوم. يسعد فريقنا مساعدتكم في العثور على المركبة المناسبة أو بيع مركباتكم الحالية. كما يمكننا قبول مركبتكم كجزء من الثمن.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | تجارة المركبات التجارية والشراء والتصدير بالقرب من هانوفر",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit festen Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "يقع مقرنا في منطقة هانوفر بولاية سكسونيا السفلى. من هنا نعمل مع شركاء دائمين ونمارس تجارة المركبات التجارية والاستيراد والتصدير في جميع أنحاء أوروبا وخارجها.",
+  "Unser Standort: Region Hannover": "موقعنا: منطقة هانوفر",
+  "Dort ist unser Sitz.": "هناك يقع مقر شركتنا.",
+  "Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH": "خريطة منطقة هانوفر مع مدن هانوفر وغاربسن ولانغنهاغن ولاتسن وبارسينغهاوزن – هنا مقر شركة ECS Exclusive Commerce Services GmbH",
+  "Kartendaten: ©": "بيانات الخريطة: ©",
+  "OpenStreetMap-Mitwirkende": "المساهمون في OpenStreetMap",
 
   /* ---- Ablauf-Fotos ---- */
   "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "رأس قاطرة MAN TGX سوداء في ساحة ECS Exclusive Commerce Services GmbH",

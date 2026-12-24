@@ -802,6 +802,11 @@
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "As a commercial vehicle dealer from the Hanover region, we sell used coaches, city buses, trucks, tractor units and vans, also for export. Call us today. Our team will be happy to help you find the right vehicle or sell your current fleet. We also accept your vehicle as a trade-in.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Commercial vehicle trading, buying & export near Hanover",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit festen Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "We are based in the Hanover region, Lower Saxony. From here we work with established partners and handle commercial vehicle trading, import and export throughout Europe and beyond.",
+  "Unser Standort: Region Hannover": "Our location: Hanover region",
+  "Dort ist unser Sitz.": "This is where we are based.",
+  "Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH": "Map of the Hanover region with Hanover, Garbsen, Langenhagen, Laatzen and Barsinghausen – home of ECS Exclusive Commerce Services GmbH",
+  "Kartendaten: ©": "Map data: ©",
+  "OpenStreetMap-Mitwirkende": "OpenStreetMap contributors",
 
   /* ---- Ablauf-Fotos ---- */
   "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Black MAN TGX tractor unit in the ECS Exclusive Commerce Services GmbH yard",

@@ -786,6 +786,11 @@
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "Como concesionario de vehículos industriales de la región de Hannover, vendemos autocares, autobuses urbanos, camiones, cabezas tractoras y furgonetas de ocasión, también para la exportación. Llámenos hoy mismo. Nuestro equipo le ayudará a encontrar el vehículo adecuado o a vender su flota actual. También aceptamos su vehículo como parte del pago.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Comercio de vehículos industriales, compra y exportación cerca de Hannover",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit festen Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "Nuestra sede está en la región de Hannover, Baja Sajonia. Desde aquí trabajamos con socios de confianza y gestionamos comercio, importación y exportación de vehículos industriales en toda Europa y más allá.",
+  "Unser Standort: Region Hannover": "Nuestra ubicación: región de Hannover",
+  "Dort ist unser Sitz.": "Allí tenemos nuestra sede.",
+  "Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH": "Mapa de la región de Hannover con Hannover, Garbsen, Langenhagen, Laatzen y Barsinghausen: aquí tiene su sede ECS Exclusive Commerce Services GmbH",
+  "Kartendaten: ©": "Datos del mapa: ©",
+  "OpenStreetMap-Mitwirkende": "colaboradores de OpenStreetMap",
 
   /* ---- Ablauf-Fotos ---- */
   "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Cabeza tractora MAN TGX negra en el patio de ECS Exclusive Commerce Services GmbH",

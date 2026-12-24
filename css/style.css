@@ -2034,6 +2034,14 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
   .film__icon { width: 60px; height: 60px; margin: -30px 0 0 -30px; }
   .film__icon svg { width: 24px; height: 24px; margin-left: 3px; }
 }
+/* Über uns: Karte Region Hannover (Bild, ohne Markierung) */
+.region { margin-bottom: 90px; }
+.region__head { display: grid; gap: 14px; margin-bottom: 36px; }
+.region__map { margin: 0; }
+.region__map img { display: block; width: 100%; height: auto; border: 1px solid var(--line-dark); }
+.region__map figcaption { margin-top: 10px; font-size: 13px; color: var(--muted-light); }
+.region__map figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 767px) { .region { margin-bottom: 64px; } .region__head { margin-bottom: 28px; } }
 .stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

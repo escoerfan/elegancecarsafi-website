@@ -786,6 +786,11 @@
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "Як дилер комерційного транспорту з регіону Ганновер ми продаємо вживані туристичні та міські автобуси, вантажівки, сідельні тягачі та фургони, зокрема на експорт. Зателефонуйте нам сьогодні. Наша команда допоможе підібрати відповідну техніку або продати ваш поточний автопарк. Також можливе прийняття вашої техніки в залік.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Торгівля комерційним транспортом, викуп і експорт поблизу Ганновера",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit festen Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "Наша компанія розташована в регіоні Ганновер, Нижня Саксонія. Звідси ми співпрацюємо з постійними партнерами та ведемо торгівлю комерційним транспортом, імпорт і експорт по всій Європі та за її межами.",
+  "Unser Standort: Region Hannover": "Наше розташування: регіон Ганновер",
+  "Dort ist unser Sitz.": "Там розташований наш офіс.",
+  "Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH": "Карта регіону Ганновер із містами Ганновер, Гарбсен, Лангенгаген, Латцен і Барсінггаузен – тут розташована компанія ECS Exclusive Commerce Services GmbH",
+  "Kartendaten: ©": "Дані карти: ©",
+  "OpenStreetMap-Mitwirkende": "учасники OpenStreetMap",
 
   /* ---- Ablauf-Fotos ---- */
   "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Чорний сідельний тягач MAN TGX на майданчику ECS Exclusive Commerce Services GmbH",

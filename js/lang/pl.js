@@ -786,6 +786,11 @@
   "Als Nutzfahrzeughändler aus der Region Hannover verkaufen wir gebrauchte Reisebusse, Linienbusse, LKW, Sattelzugmaschinen und Transporter, auch für den Export. Rufen Sie uns noch heute an. Unser Team hilft Ihnen gerne bei der Suche nach dem richtigen Fahrzeug oder beim Verkauf Ihres aktuellen Bestands. Auch eine Inzahlungnahme Ihres Fahrzeugs ist möglich.": "Jako handlarz pojazdów użytkowych z regionu Hanoweru sprzedajemy używane autokary, autobusy miejskie, ciężarówki, ciągniki siodłowe i dostawczaki, również na eksport. Zadzwoń do nas jeszcze dziś. Nasz zespół chętnie pomoże Ci znaleźć odpowiedni pojazd lub sprzedać Twoją obecną flotę. Możemy też przyjąć Twój pojazd w rozliczeniu.",
   "ECS Exclusive Commerce Services GmbH | Nutzfahrzeughandel, Ankauf & Export bei Hannover": "ECS Exclusive Commerce Services GmbH | Handel pojazdami użytkowymi, skup i eksport koło Hanoweru",
   "Unser Sitz liegt in der Region Hannover, Niedersachsen. Von hier aus arbeiten wir mit festen Partnern zusammen und wickeln Nutzfahrzeughandel, Import und Export in ganz Europa und darüber hinaus ab.": "Nasza siedziba znajduje się w regionie Hanoweru, w Dolnej Saksonii. Stąd współpracujemy ze stałymi partnerami i prowadzimy handel pojazdami użytkowymi, import i eksport w całej Europie i poza nią.",
+  "Unser Standort: Region Hannover": "Nasza lokalizacja: region Hanoweru",
+  "Dort ist unser Sitz.": "Tam mieści się nasza siedziba.",
+  "Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH": "Mapa regionu Hanoweru z miastami Hannover, Garbsen, Langenhagen, Laatzen i Barsinghausen – tu ma siedzibę ECS Exclusive Commerce Services GmbH",
+  "Kartendaten: ©": "Dane mapy: ©",
+  "OpenStreetMap-Mitwirkende": "współtwórcy OpenStreetMap",
 
   /* ---- Ablauf-Fotos ---- */
   "Schwarze Sattelzugmaschine MAN TGX auf dem Hof der ECS Exclusive Commerce Services GmbH": "Czarny ciągnik siodłowy MAN TGX na placu ECS Exclusive Commerce Services GmbH",
