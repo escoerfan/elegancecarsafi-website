@@ -3,7 +3,7 @@ titel: Lieferzeiten für neue LKW und Busse: Warum junge Gebrauchte gefragt sind
 seitentitel: Lieferzeit neuer LKW und Busse Ende 2026: Junge Gebrauchte gefragt | ECS Exclusive Commerce Services GmbH
 beschreibung: Wie lange dauert ein neuer LKW oder Reisebus? Lieferzeiten Ende 2026 und warum junge gebrauchte Nutzfahrzeuge gefragt sind, ältere aber nicht.
 datum: 2026-12-02
-aktualisiert: 2026-12-21
+aktualisiert: 2026-12-24
 zeit: 12:00
 kategorie: Aktuelles
 bild: export-eu-actros-rot.webp
@@ -48,7 +48,7 @@ Wie lang die Planung bei Linienbussen ist, zeigen öffentliche Ausschreibungen. 
 
 Wenn neue Fahrzeuge lange auf sich warten lassen, steigt die Nachfrage nach jungen Gebrauchten. Auf der Plattform TrucksNL kamen im Januar und Februar 2026 aus Deutschland 115 Prozent mehr Anfragen nach gebrauchten LKW als ein Jahr zuvor. Bei Volvo waren es 263 Prozent mehr, bei MAN 197 Prozent. Die Volvo FH 500 Sattelzugmaschine war das meistgefragte Gebrauchtmodell in Europa ([Verkehrsrundschau](https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/gebraucht-lkw-markt-in-deutschland-stark-im-wandel-3797710)). Gezählt wurden Anfragen auf der Plattform, keine Verkäufe, aber die Richtung ist klar.
 
-**Wichtig: Das gilt für neuere Fahrzeuge, nicht für alte.** Wer statt eines neuen LKW oder Busses einen gebrauchten kauft, sucht nach unserer Einschätzung ein möglichst junges Fahrzeug mit aktueller Abgasnorm. Bei älteren Fahrzeugen ist die Nachfrage deutlich schwächer. Bei Bussen kommt dazu, dass das Angebot zurzeit groß ist und die Angebotspreise nachgeben, mehr dazu im Beitrag [Gebrauchte Busse: Großes Angebot, sinkende Angebotspreise](blog-gebrauchte-busse-preise-dezember-2026).
+**Wichtig: Das gilt für neuere Fahrzeuge, nicht für alte.** Wer statt eines neuen LKW oder Busses einen gebrauchten kauft, sucht nach unserer Einschätzung ein möglichst junges Fahrzeug mit aktueller Abgasnorm. Bei älteren Fahrzeugen ist die Nachfrage deutlich schwächer.
 
 Für junge Gebrauchte spricht:
 

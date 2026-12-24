@@ -1695,9 +1695,6 @@
   "Viele Jahre im Nutzfahrzeughandel": "Many years in commercial vehicle trading",
   "Feste Partner, die uns vertrauen": "Established partners who trust us",
 
-  /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
-  "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "Selling a Bus in Late 2026: High Supply, Prices Falling | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "Red Scania coach seen from the front at an angle on a paved depot yard, used bus for sale in December 2026",
 
   /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
   "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "We Buy Trucks: Sell Your Used Truck to a Dealer | ECS Exclusive Commerce Services GmbH",

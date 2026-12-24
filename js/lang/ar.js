@@ -1679,9 +1679,6 @@
   "Viele Jahre im Nutzfahrzeughandel": "سنوات طويلة في تجارة المركبات التجارية",
   "Feste Partner, die uns vertrauen": "شركاء دائمون يثقون بنا",
 
-  /* ---- Aktuelles: Gebrauchte Busse, Angebotspreise (21.12.2026) ---- */
-  "Bus verkaufen Ende 2026: Viel Angebot, Preise sinken | ECS Exclusive Commerce Services GmbH": "بيع حافلة نهاية 2026: عرض كبير وأسعار متراجعة | ECS Exclusive Commerce Services GmbH",
-  "Roter Scania Reisebus schräg von vorne auf einem gepflasterten Betriebshof, gebrauchter Bus zum Verkauf im Dezember 2026": "حافلة سياحية سكانيا حمراء من الأمام بزاوية مائلة في ساحة مرصوفة، حافلة مستعملة معروضة للبيع في ديسمبر 2026",
 
   /* ---- Unterblog Wir suchen / kaufen (21.12.2026) ---- */
   "Wir kaufen LKW: gebrauchten LKW an Händler verkaufen | ECS Exclusive Commerce Services GmbH": "نشتري الشاحنات: بِع شاحنتك المستعملة | ECS Exclusive Commerce Services GmbH",
