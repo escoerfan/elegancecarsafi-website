@@ -74,9 +74,9 @@ PHOTOS = {
     'blog-atego-1624-kuehlkoffer.jpg': [720, 960, 1600],     # Blog Atego: Wert/Aufbau
     'blog-sprinter-kleinbus-cibro.jpg': [720, 960, 1600],    # Blog Linienbus/Überlandbus: „Und der Kleinbus?“
     'transporter-crafter-koffer.jpg': [720, 960, 1448],      # Transporter verkaufen „Was wir ankaufen“ (VW Crafter Koffer, Chat 29.11.)
-    # Über uns: Karte Region Hannover (_tools/region_karte.py, Daten © OpenStreetMap-Mitwirkende)
-    'region-hannover-karte.png': [960, 1320, 2640],
-    'region-hannover-karte-hoch.png': [720, 1440],
+    # Über uns: Karte Region Hannover + Seehäfen (_tools/region_karte.py, Daten © OpenStreetMap-Mitwirkende)
+    'standort-nord-karte.png': [720, 1440],
+    'standort-nord-karte-handy.png': [720, 1080],
 }
 # Hochformat-Ausschnitte für Handys: Datei -> (Seitenverhältnis B/H, Anker X, Breiten).
 # Anker X = object-position im CSS; so bleibt bei object-fit: cover auf Bildschirmen

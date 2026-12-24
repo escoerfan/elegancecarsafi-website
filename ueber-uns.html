@@ -33,9 +33,9 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.min.css?v=20261224d">
+<link rel="stylesheet" href="css/style.min.css?v=20261224e">
 
-<script src="js/i18n.min.js?v=20261224d"></script>
+<script src="js/i18n.min.js?v=20261224e"></script>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/*\\?*"]}},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"conservative"}]}</script>
 <!-- schema:start -->
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -451,20 +451,26 @@
     </div>
   </div>
 
-  <!-- Karte Region Hannover: Bild aus _tools/region_karte.py, bewusst ohne Pin und ohne markierte Fläche.
+  <!-- Karte links, Text rechts. Bild aus _tools/region_karte.py: Pin auf der Region Hannover und auf den Seehäfen.
        Der Quellenhinweis ist Pflicht (OpenStreetMap, ODbL). -->
   <div class="container region reveal">
-    <div class="region__head">
+    <div class="region__text">
       <h2 class="h2">Unser Standort: Region Hannover</h2>
-      <p class="lead">Dort ist unser Sitz.</p>
+      <p class="lead">Dort ist unser Sitz. Unser Vorteil ist die Nähe zum Norden: Die Seehäfen Hamburg und Bremerhaven erreichen wir in rund zwei Stunden.</p>
+      <p class="lead">Für den Export heißt das: kurze Wege zum Schiff, weniger Kilometer und mehr Spielraum bei Terminen.</p>
+      <dl class="region__ports">
+        <div><dt>Hafen Hamburg</dt><dd>rund 160 km</dd></div>
+        <div><dt>Hafen Bremerhaven</dt><dd>rund 190 km</dd></div>
+      </dl>
+      <p class="region__more"><a href="blog-standort-hannover">Mehr zu unserem Standort</a></p>
     </div>
     <figure class="region__map">
       <picture>
-        <source media="(max-width: 767px)" type="image/avif" srcset="assets/img/opt/region-hannover-karte-hoch-720.avif 720w, assets/img/opt/region-hannover-karte-hoch-1440.avif 1440w" sizes="94vw" width="720" height="900">
-        <source media="(max-width: 767px)" type="image/webp" srcset="assets/img/opt/region-hannover-karte-hoch-720.webp 720w, assets/img/opt/region-hannover-karte-hoch-1440.webp 1440w" sizes="94vw" width="720" height="900">
-        <source type="image/avif" srcset="assets/img/opt/region-hannover-karte-960.avif 960w, assets/img/opt/region-hannover-karte-1320.avif 1320w, assets/img/opt/region-hannover-karte-2640.avif 2640w" sizes="(max-width: 1400px) 94vw, 1342px">
-        <source type="image/webp" srcset="assets/img/opt/region-hannover-karte-960.webp 960w, assets/img/opt/region-hannover-karte-1320.webp 1320w, assets/img/opt/region-hannover-karte-2640.webp 2640w" sizes="(max-width: 1400px) 94vw, 1342px">
-        <img src="assets/img/opt/region-hannover-karte-1320.jpg" alt="Karte der Region Hannover mit Hannover, Garbsen, Langenhagen, Laatzen und Barsinghausen – hier sitzt die ECS Exclusive Commerce Services GmbH" width="1320" height="660" loading="lazy" decoding="async">
+        <source media="(max-width: 640px)" type="image/avif" srcset="assets/img/opt/standort-nord-karte-handy-720.avif 720w, assets/img/opt/standort-nord-karte-handy-1080.avif 1080w" sizes="90vw">
+        <source media="(max-width: 640px)" type="image/webp" srcset="assets/img/opt/standort-nord-karte-handy-720.webp 720w, assets/img/opt/standort-nord-karte-handy-1080.webp 1080w" sizes="90vw">
+        <source type="image/avif" srcset="assets/img/opt/standort-nord-karte-720.avif 720w, assets/img/opt/standort-nord-karte-1440.avif 1440w" sizes="(max-width: 991px) 640px, 46vw">
+        <source type="image/webp" srcset="assets/img/opt/standort-nord-karte-720.webp 720w, assets/img/opt/standort-nord-karte-1440.webp 1440w" sizes="(max-width: 991px) 640px, 46vw">
+        <img src="assets/img/opt/standort-nord-karte-720.jpg" alt="Karte von Norddeutschland mit dem Standort der ECS Exclusive Commerce Services GmbH in der Region Hannover und den Seehäfen Hamburg und Bremerhaven" width="720" height="900" loading="lazy" decoding="async">
       </picture>
       <figcaption>Kartendaten: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a></figcaption>
     </figure>

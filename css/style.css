@@ -2034,14 +2034,29 @@ form[aria-busy="true"] button[type="submit"] { opacity: 0.6; cursor: progress; }
   .film__icon { width: 60px; height: 60px; margin: -30px 0 0 -30px; }
   .film__icon svg { width: 24px; height: 24px; margin-left: 3px; }
 }
-/* Über uns: Karte Region Hannover (Bild, ohne Markierung) */
-.region { margin-bottom: 90px; }
-.region__head { display: grid; gap: 14px; margin-bottom: 36px; }
-.region__map { margin: 0; }
+/* Über uns: Karte Region Hannover + Seehäfen links, Text rechts (Handy: Text zuerst, Karte darunter) */
+.region {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+  margin-bottom: 90px;
+}
+.region__map { order: -1; margin: 0; }
 .region__map img { display: block; width: 100%; height: auto; border: 1px solid var(--line-dark); }
 .region__map figcaption { margin-top: 10px; font-size: 13px; color: var(--muted-light); }
 .region__map figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-@media (max-width: 767px) { .region { margin-bottom: 64px; } .region__head { margin-bottom: 28px; } }
+.region__text .lead { margin-top: 22px; }
+.region__ports { margin: 36px 0 0; border-bottom: 1px solid var(--line-dark); }
+.region__ports div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-block: 18px; border-top: 1px solid var(--line-dark); font-size: 18px; }
+.region__ports dt { color: var(--ink); }
+.region__ports dd { margin: 0; color: var(--ink-soft); }
+.region__more { margin-top: 28px; font-size: 16px; }
+.region__more a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+@media (max-width: 991px) {
+  .region { grid-template-columns: minmax(0, 1fr); gap: 40px; margin-bottom: 64px; }
+  .region__map { order: 0; max-width: 640px; }
+}
 .stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
