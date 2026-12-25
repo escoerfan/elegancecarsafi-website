@@ -46,7 +46,7 @@ PHOTOS = {
     # Gebrauchte Nutzfahrzeuge: Sattelauflieger mit Kippmulde (Foto aus dem Chat, nur 1024 px)
     'angebot-auflieger-kippmulde.webp': [720, 1024],
     'angebot-kleinbus-sprinter.webp': [720, 960, 1448],
-    'angebot-radlader-cat.webp': [720, 877],        # nur 877 px aus dem Chat
+    'baumaschinen-radlader-gelb.webp': [720, 960, 1448],   # Baumaschinenhandel „Bagger und Radlader“ (Papas Laptop/New/11-fahrzeug)
     'angebot-linienbus-citaro.webp': [720, 889],    # nur 889 px aus dem Chat
     'angebot-spezial-econic.webp': [720, 960, 1448],
     # Nutzfahrzeug-Ankauf: Karten-Raster (Fotos aus dem Chat, 17.12.2026, unbearbeitet)

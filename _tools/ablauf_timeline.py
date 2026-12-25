@@ -72,7 +72,7 @@ def widths(name):
 ALT = {
     'ablauf-man-tgx': 'Schwarze MAN TGX Sattelzugmaschine bei der Bewertung für den LKW-Ankauf',
     'ablauf-axor-gruen': 'Grüner Mercedes-Benz Axor LKW von vorne bei der Abholung nach dem Ankauf',
-    'angebot-radlader-cat': 'Caterpillar 924H Radlader auf einem Tieflader bei der Bewertung für den Ankauf',
+    'baumaschinen-kubota-radlader': 'Kubota R090 Radlader bei der Bewertung für den Ankauf',
     'angebot-linienbus-citaro': 'Weißer Mercedes-Benz Citaro Linienbus bei der Bewertung für den Ankauf',
     'bewertung-sprinter': 'Schwarze Mercedes-Benz Sprinter bei der Bewertung für den Transporter-Ankauf',
     'reisebus-setra-silber': 'Silberner Setra Reisebus bei der Bewertung für den Ankauf',
@@ -284,7 +284,7 @@ PAGES = {
     'reisebus-verkaufen.html': ankauf('reisebus-magelys', 'Iveco Magelys · 2017 · 610.000 km', '50% 50%'),
     'linienbus-verkaufen.html': ankauf('angebot-linienbus-citaro', 'Mercedes-Benz Citaro · 2015 · 720.000 km', '50% 50%'),
     'transporter-verkaufen.html': ankauf('bewertung-sprinter', 'Mercedes-Benz Sprinter · 2020 · 180.000 km', '50% 50%'),
-    'bau-und-kommunalfahrzeuge-verkaufen.html': ankauf('angebot-radlader-cat', 'Caterpillar 950 · 2016 · 9.800 h', '50% 50%',
+    'bau-und-kommunalfahrzeuge-verkaufen.html': ankauf('baumaschinen-kubota-radlader', 'Kubota R090 · 2016 · 9.800 h', '50% 50%',
                                  pick='ablauf-axor-gruen', ppos='50% 60%'),
     'unsere-arbeit.html': ankauf('ablauf-man-tgx', 'MAN TGX 18.510 · 2019 · 540.000 km', '33% 50%',
                                  pick='ablauf-axor-gruen', ppos='50% 60%'),
